@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-freemarker",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.freemarker",
+          "module": "freemarker",
+          "version": {
+            "requires": "2.3.34"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context-support",
+          "version": {
+            "requires": "7.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-freemarker-4.0.2.jar",
+          "url": "spring-boot-freemarker-4.0.2.jar",
+          "size": 21979,
+          "sha512": "fd24cfa3c0513fc56a5e52c8c62796a9ab8e4c26768d580eff12839371b55a15831cda26a3dc175c79e4010644e5d30f3e793fd12528af473d957ab83661de10",
+          "sha256": "b0fe59bf5dad62d8c07ee068bb48af37aac469c052771008c68e710bc0f344d5",
+          "sha1": "9e2fb5486f2b6400f68ec9c4f3d5ff38e32cab8c",
+          "md5": "20f618b6d55405664c5d03d6b44b3a61"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.freemarker",
+          "module": "freemarker",
+          "version": {
+            "requires": "2.3.34"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context-support",
+          "version": {
+            "requires": "7.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-freemarker-4.0.2.jar",
+          "url": "spring-boot-freemarker-4.0.2.jar",
+          "size": 21979,
+          "sha512": "fd24cfa3c0513fc56a5e52c8c62796a9ab8e4c26768d580eff12839371b55a15831cda26a3dc175c79e4010644e5d30f3e793fd12528af473d957ab83661de10",
+          "sha256": "b0fe59bf5dad62d8c07ee068bb48af37aac469c052771008c68e710bc0f344d5",
+          "sha1": "9e2fb5486f2b6400f68ec9c4f3d5ff38e32cab8c",
+          "md5": "20f618b6d55405664c5d03d6b44b3a61"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-freemarker-4.0.2-javadoc.jar",
+          "url": "spring-boot-freemarker-4.0.2-javadoc.jar",
+          "size": 121475,
+          "sha512": "a89145db744d1bd8d0a180dd57c965c943b70b3d42ab75938b09b88c50f32d40d61bef8b8e347faf5e2b967d07bfdb3fbe4dc503823c4095b43d663eb2bdc2e6",
+          "sha256": "d0401cde6f5d04c9f72f3d4abace770ba75194bbf0f858e4f6a62c404e2152d6",
+          "sha1": "eb724434eb9561a81027cb1c0486c96762050c9d",
+          "md5": "d9b2080cdf3da79f24fdb62a2de8112e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-freemarker-4.0.2-sources.jar",
+          "url": "spring-boot-freemarker-4.0.2-sources.jar",
+          "size": 17097,
+          "sha512": "399476c46d4ff2f3e49040164af6d914c2708d702016fcaf166a90c795e613ada1b1b6d96f9b17393f621e16e9336f306acf01ef93e0180d9c5ef99714640228",
+          "sha256": "98456e3cd7dec9e4680428ba58812bb34e99d9188ba74427658a5b1c68f0bf04",
+          "sha1": "9cc475ea2871061c08d7cd45ba462a0a443426c1",
+          "md5": "9ba94267bc28eff1afc4f29f5094a6ac"
+        }
+      ]
+    }
+  ]
+}

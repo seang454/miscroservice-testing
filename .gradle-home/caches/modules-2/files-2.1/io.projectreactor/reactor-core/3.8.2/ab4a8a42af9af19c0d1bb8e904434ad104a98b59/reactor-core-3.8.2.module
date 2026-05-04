@@ -1,0 +1,92 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.projectreactor",
+    "module": "reactor-core",
+    "version": "3.8.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.reactivestreams",
+          "module": "reactive-streams",
+          "version": {
+            "requires": "1.0.4"
+          }
+        },
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "reactor-core-3.8.2.jar",
+          "url": "reactor-core-3.8.2.jar",
+          "size": 1937041,
+          "sha512": "5976b999ef564db300086e65126e1cf61066ee87ee855cc6f587e6c30fcec90179cf8fd41a909d66ad2decb9e7fe6e323ff5469736255fca9051045712b33962",
+          "sha256": "e800681657a370c6416ae66b3060bf2fe87d3a3107bd7ce932acac0c2e002d97",
+          "sha1": "874cfa3a39b93eb74e21f13ce9dba537ccc49726",
+          "md5": "5ef6d5981cf77ffbb22a3ae480989db5"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.reactivestreams",
+          "module": "reactive-streams",
+          "version": {
+            "requires": "1.0.4"
+          }
+        },
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "reactor-core-3.8.2.jar",
+          "url": "reactor-core-3.8.2.jar",
+          "size": 1937041,
+          "sha512": "5976b999ef564db300086e65126e1cf61066ee87ee855cc6f587e6c30fcec90179cf8fd41a909d66ad2decb9e7fe6e323ff5469736255fca9051045712b33962",
+          "sha256": "e800681657a370c6416ae66b3060bf2fe87d3a3107bd7ce932acac0c2e002d97",
+          "sha1": "874cfa3a39b93eb74e21f13ce9dba537ccc49726",
+          "md5": "5ef6d5981cf77ffbb22a3ae480989db5"
+        }
+      ]
+    }
+  ]
+}

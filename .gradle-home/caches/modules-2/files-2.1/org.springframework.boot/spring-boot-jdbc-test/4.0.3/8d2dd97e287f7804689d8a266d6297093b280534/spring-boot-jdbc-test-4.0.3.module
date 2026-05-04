@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-jdbc-test",
+    "version": "4.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-test-autoconfigure",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-jdbc",
+          "version": {
+            "requires": "4.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-jdbc-test-4.0.3.jar",
+          "url": "spring-boot-jdbc-test-4.0.3.jar",
+          "size": 21141,
+          "sha512": "178a86eba6bf8d1db3e9bb2bc14cc6e04fb3cb29f1a0b4d4e9b09bd0739fcf812d70f8af15036949422a700aa536ad6feb53cdf2d5339620eb97a17f1ae6557d",
+          "sha256": "f7a1cba07a53dabbb02480aa2c64299aefe8b6ac4064e93c718991850ec4d136",
+          "sha1": "59c8e003ed7cac4768361d81dcd432db310d0f83",
+          "md5": "dfbda09e877bb059562f32a1dff1755b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-test-autoconfigure",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-jdbc",
+          "version": {
+            "requires": "4.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-jdbc-test-4.0.3.jar",
+          "url": "spring-boot-jdbc-test-4.0.3.jar",
+          "size": 21141,
+          "sha512": "178a86eba6bf8d1db3e9bb2bc14cc6e04fb3cb29f1a0b4d4e9b09bd0739fcf812d70f8af15036949422a700aa536ad6feb53cdf2d5339620eb97a17f1ae6557d",
+          "sha256": "f7a1cba07a53dabbb02480aa2c64299aefe8b6ac4064e93c718991850ec4d136",
+          "sha1": "59c8e003ed7cac4768361d81dcd432db310d0f83",
+          "md5": "dfbda09e877bb059562f32a1dff1755b"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-jdbc-test-4.0.3-javadoc.jar",
+          "url": "spring-boot-jdbc-test-4.0.3-javadoc.jar",
+          "size": 121469,
+          "sha512": "92b1aaec9cecce02739bf97ddf5b44e29ad4fb746342eb1d9c30c3e0085e389e14e9ecb0721ae2ce27e02330db4a0d470be2ab82cb40119a5109323d1e09dfe2",
+          "sha256": "1764a4f87cd702385e3a1cde816bab649eacd4937c928ad9ea45ef1e18d7bb08",
+          "sha1": "c467548c433c32eb4360e48724384b97c57b6774",
+          "md5": "b59bd9353fae5eb5038045d67b5e4a81"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-jdbc-test-4.0.3-sources.jar",
+          "url": "spring-boot-jdbc-test-4.0.3-sources.jar",
+          "size": 17184,
+          "sha512": "5805acf93cd2bbdbfd6e196a0a842bce5975bf6c1ec4e57e5e46b23fcc55bd4534ee38ffbe1874f0e7bb6d93fa7b80e963a35eb81fdf3e86885bc65b04bb1f49",
+          "sha256": "259bd26351bb903eb9f170ef51f1a07a2276b39bcc55ffa87f6abe771b94616b",
+          "sha1": "8b294c98d37d6feac0daf3530f4a388a379cb8e9",
+          "md5": "641b2825a0a4200a9c2bfec6bded8440"
+        }
+      ]
+    }
+  ]
+}

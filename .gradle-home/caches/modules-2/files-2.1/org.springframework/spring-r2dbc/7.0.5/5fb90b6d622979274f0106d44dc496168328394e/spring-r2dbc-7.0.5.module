@@ -1,0 +1,138 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-r2dbc",
+    "version": "7.0.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "7.0.5"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.5"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-tx",
+          "version": {
+            "requires": "7.0.5"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.3"
+          }
+        },
+        {
+          "group": "io.r2dbc",
+          "module": "r2dbc-spi",
+          "version": {
+            "requires": "1.0.0.RELEASE"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-r2dbc-7.0.5.jar",
+          "url": "spring-r2dbc-7.0.5.jar",
+          "size": 150290,
+          "sha512": "6a7eae50104d87f719397ea77744a831adbb59eeb4919f0ea9395463f657fbecfb1dbbb6fec88f1cb88caec8d9622b5013792eda47cff3473068d2dd73ec8fbc",
+          "sha256": "c9c14891d7cfd1ae90dea2276d37af8c0229ba22108fcf6efd4f6f1d6ccf4600",
+          "sha1": "a40bbb01b9ae2fe4bfed7f4901f7f3a250ffbf28",
+          "md5": "f7759a8522183bc3f54b3f83a8e44b3e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "7.0.5"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.5"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-tx",
+          "version": {
+            "requires": "7.0.5"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.3"
+          }
+        },
+        {
+          "group": "io.r2dbc",
+          "module": "r2dbc-spi",
+          "version": {
+            "requires": "1.0.0.RELEASE"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-r2dbc-7.0.5.jar",
+          "url": "spring-r2dbc-7.0.5.jar",
+          "size": 150290,
+          "sha512": "6a7eae50104d87f719397ea77744a831adbb59eeb4919f0ea9395463f657fbecfb1dbbb6fec88f1cb88caec8d9622b5013792eda47cff3473068d2dd73ec8fbc",
+          "sha256": "c9c14891d7cfd1ae90dea2276d37af8c0229ba22108fcf6efd4f6f1d6ccf4600",
+          "sha1": "a40bbb01b9ae2fe4bfed7f4901f7f3a250ffbf28",
+          "md5": "f7759a8522183bc3f54b3f83a8e44b3e"
+        }
+      ]
+    }
+  ]
+}

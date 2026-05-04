@@ -1,0 +1,198 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.integration",
+    "module": "spring-integration-kafka",
+    "version": "7.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.integration",
+          "module": "spring-integration-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.kafka",
+          "module": "spring-kafka",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-integration-kafka-7.0.2.jar",
+          "url": "spring-integration-kafka-7.0.2.jar",
+          "size": 130467,
+          "sha512": "fb7f142e6cbecb79ce49f6c3ec10766871edf10e7675e095cfeb158aad162e437e90b442190cc300ee4437639d13facbd92e1ee5305055cc557e8581eb25f793",
+          "sha256": "3aa30116415c3e7f30bdc2243cc78713fcbecb91f60b4626a61c843331084f1c",
+          "sha1": "c74f50570d730236b4077babaa028361b497e3f6",
+          "md5": "e50e7e7bbbf522c120dfe816f009140d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.integration",
+          "module": "spring-integration-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.kafka",
+          "module": "spring-kafka",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-integration-kafka-7.0.2.jar",
+          "url": "spring-integration-kafka-7.0.2.jar",
+          "size": 130467,
+          "sha512": "fb7f142e6cbecb79ce49f6c3ec10766871edf10e7675e095cfeb158aad162e437e90b442190cc300ee4437639d13facbd92e1ee5305055cc557e8581eb25f793",
+          "sha256": "3aa30116415c3e7f30bdc2243cc78713fcbecb91f60b4626a61c843331084f1c",
+          "sha1": "c74f50570d730236b4077babaa028361b497e3f6",
+          "md5": "e50e7e7bbbf522c120dfe816f009140d"
+        }
+      ]
+    },
+    {
+      "name": "provided",
+      "attributes": {
+        "dependency.scope": "provided"
+      }
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-integration-kafka-7.0.2-javadoc.jar",
+          "url": "spring-integration-kafka-7.0.2-javadoc.jar",
+          "size": 4384552,
+          "sha512": "6a359b6a931ca5fa84ef1ee758b3e905265e6c544675f2d6f455c2c55338d3dafa174b7009751ebb8bd3431c8314f66494ab614a29d972bbd9f927d4c23eab07",
+          "sha256": "fefdd8ee8be8cba388489922c504b42c41fa5e99f7193db8df03fd1b1ebfd04e",
+          "sha1": "154966e8df67c7ea685ef83ac19616b6fc148ddf",
+          "md5": "96a51c8614e3e82bc64956498d825283"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-integration-kafka-7.0.2-sources.jar",
+          "url": "spring-integration-kafka-7.0.2-sources.jar",
+          "size": 81053,
+          "sha512": "fbcb75259e2745782f89cd3af09ca96aa0011cbcf0cfe4efd04f4d97e3186bdc192bbd90d05b1134dd8b0a5a5489d9c2f1fe1fae18e40ba15f79a5b78486340c",
+          "sha256": "219f2e462fc1587fc8798621ef5a47df924fe1ba7312152f6af98ff1f2d13471",
+          "sha1": "bf37761df023cf97f69a7e1dc240cb1d80e115c5",
+          "md5": "447497e67f1862547c6b9547ca154c57"
+        }
+      ]
+    },
+    {
+      "name": "optionalApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "spring-integration-kafka-7.0.2.jar",
+          "url": "spring-integration-kafka-7.0.2.jar",
+          "size": 130467,
+          "sha512": "fb7f142e6cbecb79ce49f6c3ec10766871edf10e7675e095cfeb158aad162e437e90b442190cc300ee4437639d13facbd92e1ee5305055cc557e8581eb25f793",
+          "sha256": "3aa30116415c3e7f30bdc2243cc78713fcbecb91f60b4626a61c843331084f1c",
+          "sha1": "c74f50570d730236b4077babaa028361b497e3f6",
+          "md5": "e50e7e7bbbf522c120dfe816f009140d"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.integration",
+          "name": "spring-integration-kafka-optional",
+          "version": "7.0.2"
+        }
+      ]
+    },
+    {
+      "name": "optionalRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-integration-kafka-7.0.2.jar",
+          "url": "spring-integration-kafka-7.0.2.jar",
+          "size": 130467,
+          "sha512": "fb7f142e6cbecb79ce49f6c3ec10766871edf10e7675e095cfeb158aad162e437e90b442190cc300ee4437639d13facbd92e1ee5305055cc557e8581eb25f793",
+          "sha256": "3aa30116415c3e7f30bdc2243cc78713fcbecb91f60b4626a61c843331084f1c",
+          "sha1": "c74f50570d730236b4077babaa028361b497e3f6",
+          "md5": "e50e7e7bbbf522c120dfe816f009140d"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.integration",
+          "name": "spring-integration-kafka-optional",
+          "version": "7.0.2"
+        }
+      ]
+    }
+  ]
+}

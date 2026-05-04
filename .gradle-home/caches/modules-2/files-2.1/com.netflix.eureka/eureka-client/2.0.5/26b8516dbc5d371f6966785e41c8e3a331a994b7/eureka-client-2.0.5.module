@@ -1,0 +1,507 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.netflix.eureka",
+    "module": "eureka-client",
+    "version": "2.0.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.thoughtworks.xstream",
+          "module": "xstream",
+          "version": {
+            "requires": "1.4.21"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.netflix.archaius",
+          "module": "archaius-core",
+          "version": {
+            "requires": "0.7.6"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "jakarta.ws.rs",
+          "module": "jakarta.ws.rs-api",
+          "version": {
+            "requires": "3.0.0"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "jakarta.inject",
+          "module": "jakarta.inject-api",
+          "version": {
+            "requires": "2.0.1"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "jakarta.annotation",
+          "module": "jakarta.annotation-api",
+          "version": {
+            "requires": "2.1.0"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.netflix.spectator",
+          "module": "spectator-api",
+          "version": {
+            "requires": "1.7.3"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "1.7.36"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.httpcomponents",
+          "module": "httpclient",
+          "version": {
+            "requires": "4.5.3"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.google.code.findbugs",
+          "module": "jsr305",
+          "version": {
+            "requires": "3.0.2"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "commons-configuration",
+          "module": "commons-configuration",
+          "version": {
+            "requires": "1.10"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.github.vlsi.compactmap",
+          "module": "compactmap",
+          "version": {
+            "requires": "2.0"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-annotations",
+          "version": {
+            "requires": "2.13.5"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.13.5"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.13.5"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "eureka-client-2.0.5.jar",
+          "url": "eureka-client-2.0.5.jar",
+          "size": 408231,
+          "sha512": "4a3b7954ce88b024eb5069b803a3e1eb16963d265f251efa1a54995e1db71aedc76267e73472be8579fb9f3a0aa518d02e0ea9207f3d8ed29c8a18f54d5a2857",
+          "sha256": "8a6d151fde98de6199bf832dc333a3e7b8b31fa2174bbcf81978eadf3d1c3b08",
+          "sha1": "605be6e2e046ec5944b9d9e0b8253cdaa3f73809",
+          "md5": "8be1d86e0ea71cfd96b14db6553041fc"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.netflix.netflix-commons",
+          "module": "netflix-eventbus",
+          "version": {
+            "requires": "0.3.0"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "javax.annotation",
+          "module": "javax.annotation-api",
+          "version": {
+            "requires": "1.2"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.thoughtworks.xstream",
+          "module": "xstream",
+          "version": {
+            "requires": "1.4.21"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.netflix.archaius",
+          "module": "archaius-core",
+          "version": {
+            "requires": "0.7.6"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "jakarta.ws.rs",
+          "module": "jakarta.ws.rs-api",
+          "version": {
+            "requires": "3.0.0"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "jakarta.inject",
+          "module": "jakarta.inject-api",
+          "version": {
+            "requires": "2.0.1"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "jakarta.annotation",
+          "module": "jakarta.annotation-api",
+          "version": {
+            "requires": "2.1.0"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.netflix.spectator",
+          "module": "spectator-api",
+          "version": {
+            "requires": "1.7.3"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "1.7.36"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.httpcomponents",
+          "module": "httpclient",
+          "version": {
+            "requires": "4.5.3"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.google.code.findbugs",
+          "module": "jsr305",
+          "version": {
+            "requires": "3.0.2"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "commons-configuration",
+          "module": "commons-configuration",
+          "version": {
+            "requires": "1.10"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.github.vlsi.compactmap",
+          "module": "compactmap",
+          "version": {
+            "requires": "2.0"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-annotations",
+          "version": {
+            "requires": "2.13.5"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.13.5"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.13.5"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.codehaus.jettison",
+          "module": "jettison",
+          "version": {
+            "requires": "1.5.4"
+          },
+          "excludes": [
+            {
+              "group": "org.glassfish.jersey",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "eureka-client-2.0.5.jar",
+          "url": "eureka-client-2.0.5.jar",
+          "size": 408231,
+          "sha512": "4a3b7954ce88b024eb5069b803a3e1eb16963d265f251efa1a54995e1db71aedc76267e73472be8579fb9f3a0aa518d02e0ea9207f3d8ed29c8a18f54d5a2857",
+          "sha256": "8a6d151fde98de6199bf832dc333a3e7b8b31fa2174bbcf81978eadf3d1c3b08",
+          "sha1": "605be6e2e046ec5944b9d9e0b8253cdaa3f73809",
+          "md5": "8be1d86e0ea71cfd96b14db6553041fc"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "eureka-client-2.0.5-javadoc.jar",
+          "url": "eureka-client-2.0.5-javadoc.jar",
+          "size": 1130420,
+          "sha512": "7114f75be7f6f2f5b8eaed4a2da79190a6726a689b6bed6dfdb4cb3656537eb83f853bd8b4baf5a4744efc9d1a5f462bc1d1239e1260f17c3347a915a08c5ca8",
+          "sha256": "830425e16a29a98485de44ccd037a14498cbab82d8af75d44ffca08356ebe9fc",
+          "sha1": "7065af76b7180cdc9fdd1e94707199052c96747d",
+          "md5": "31baa2977a0009c52b1a82060129a01f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "eureka-client-2.0.5-sources.jar",
+          "url": "eureka-client-2.0.5-sources.jar",
+          "size": 233226,
+          "sha512": "ee81a49b356353614e25eddce84d395ece2045830d4a0c67bfdce336939c2eebbda6da70d5919cec8fa17f19cd4cd9ed31d32099256c61613bcd5b57f7ad068e",
+          "sha256": "e02b941853bb3697c410bfdf8610c4ad8ebb946a81809198a351fcd275a3e5cf",
+          "sha1": "5f5f13a3bd8bfb27457848da7e7ec4fccd4811cc",
+          "md5": "d2e1e6fb8dedf659ad5908668bc0c411"
+        }
+      ]
+    }
+  ]
+}

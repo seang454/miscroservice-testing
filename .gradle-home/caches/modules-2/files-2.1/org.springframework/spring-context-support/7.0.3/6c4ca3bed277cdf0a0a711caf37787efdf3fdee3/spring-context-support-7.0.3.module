@@ -1,0 +1,106 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-context-support",
+    "version": "7.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-context-support-7.0.3.jar",
+          "url": "spring-context-support-7.0.3.jar",
+          "size": 177710,
+          "sha512": "11a44a8e62e7d5a459f4595a886cbb88c6621eba8bed908d9b336e757c1c7135c6f93f4bc6e65106118f0c063189a9cefed0e409cd58acc0b7497b9fe0ae60d6",
+          "sha256": "eb7b2636355b63153468e7b7a468fbdeae2ed2a7d1b125822bcad1d86703a832",
+          "sha1": "ef445ce1bdebf20ca15f71859a6168f0bdcd50ae",
+          "md5": "111c2406a9492134a3fe2211fb6067ac"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-context-support-7.0.3.jar",
+          "url": "spring-context-support-7.0.3.jar",
+          "size": 177710,
+          "sha512": "11a44a8e62e7d5a459f4595a886cbb88c6621eba8bed908d9b336e757c1c7135c6f93f4bc6e65106118f0c063189a9cefed0e409cd58acc0b7497b9fe0ae60d6",
+          "sha256": "eb7b2636355b63153468e7b7a468fbdeae2ed2a7d1b125822bcad1d86703a832",
+          "sha1": "ef445ce1bdebf20ca15f71859a6168f0bdcd50ae",
+          "md5": "111c2406a9492134a3fe2211fb6067ac"
+        }
+      ]
+    }
+  ]
+}

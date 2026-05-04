@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-data-redis-reactive",
+    "version": "4.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-data-redis",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-reactor",
+          "version": {
+            "requires": "4.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-data-redis-reactive-4.0.1.jar",
+          "url": "spring-boot-starter-data-redis-reactive-4.0.1.jar",
+          "size": 4794,
+          "sha512": "f3a42ffa497a1f0d55d1c49ac955f9425531920e3838bf0621529d09ac768c8e072cc8e8550664d8654c8d8fa9915a50691cef870ab8c6a200052944a4999bb2",
+          "sha256": "cfb919060177c7168aa3b0c75bd39d3157d12a97389b4493699bceb42529cd3d",
+          "sha1": "faae0ac948422544ced3d7cbfa9b9d9d6900a716",
+          "md5": "f9f59c6c3d6480aa2ac245c114865de1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-data-redis",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-reactor",
+          "version": {
+            "requires": "4.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-data-redis-reactive-4.0.1.jar",
+          "url": "spring-boot-starter-data-redis-reactive-4.0.1.jar",
+          "size": 4794,
+          "sha512": "f3a42ffa497a1f0d55d1c49ac955f9425531920e3838bf0621529d09ac768c8e072cc8e8550664d8654c8d8fa9915a50691cef870ab8c6a200052944a4999bb2",
+          "sha256": "cfb919060177c7168aa3b0c75bd39d3157d12a97389b4493699bceb42529cd3d",
+          "sha1": "faae0ac948422544ced3d7cbfa9b9d9d6900a716",
+          "md5": "f9f59c6c3d6480aa2ac245c114865de1"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-data-redis-reactive-4.0.1-javadoc.jar",
+          "url": "spring-boot-starter-data-redis-reactive-4.0.1-javadoc.jar",
+          "size": 4794,
+          "sha512": "f3a42ffa497a1f0d55d1c49ac955f9425531920e3838bf0621529d09ac768c8e072cc8e8550664d8654c8d8fa9915a50691cef870ab8c6a200052944a4999bb2",
+          "sha256": "cfb919060177c7168aa3b0c75bd39d3157d12a97389b4493699bceb42529cd3d",
+          "sha1": "faae0ac948422544ced3d7cbfa9b9d9d6900a716",
+          "md5": "f9f59c6c3d6480aa2ac245c114865de1"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-data-redis-reactive-4.0.1-sources.jar",
+          "url": "spring-boot-starter-data-redis-reactive-4.0.1-sources.jar",
+          "size": 4794,
+          "sha512": "f3a42ffa497a1f0d55d1c49ac955f9425531920e3838bf0621529d09ac768c8e072cc8e8550664d8654c8d8fa9915a50691cef870ab8c6a200052944a4999bb2",
+          "sha256": "cfb919060177c7168aa3b0c75bd39d3157d12a97389b4493699bceb42529cd3d",
+          "sha1": "faae0ac948422544ced3d7cbfa9b9d9d6900a716",
+          "md5": "f9f59c6c3d6480aa2ac245c114865de1"
+        }
+      ]
+    }
+  ]
+}

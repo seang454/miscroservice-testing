@@ -1,0 +1,78 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.projectreactor.addons",
+    "module": "reactor-extra",
+    "version": "3.6.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "reactor-extra-3.6.0.jar",
+          "url": "reactor-extra-3.6.0.jar",
+          "size": 111364,
+          "sha512": "0426053f287c880cd582be8d967559c458288173c827a6671e4fe7d45959c4a2e8ba7f21d24f425995bd7ed2e96b0439db133b21e19214a6573034cce8882d90",
+          "sha256": "c5a85dcc376847b8324a634b353b6a56dde96ae35dfef068cf66d0eaa8edf5f6",
+          "sha1": "f7ab081d5428bb03993150bc66e34f81c7b39398",
+          "md5": "1df4444d47293be46baa54db55e0759c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "reactor-extra-3.6.0.jar",
+          "url": "reactor-extra-3.6.0.jar",
+          "size": 111364,
+          "sha512": "0426053f287c880cd582be8d967559c458288173c827a6671e4fe7d45959c4a2e8ba7f21d24f425995bd7ed2e96b0439db133b21e19214a6573034cce8882d90",
+          "sha256": "c5a85dcc376847b8324a634b353b6a56dde96ae35dfef068cf66d0eaa8edf5f6",
+          "sha1": "f7ab081d5428bb03993150bc66e34f81c7b39398",
+          "md5": "1df4444d47293be46baa54db55e0759c"
+        }
+      ]
+    }
+  ]
+}

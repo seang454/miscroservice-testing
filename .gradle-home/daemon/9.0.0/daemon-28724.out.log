@@ -1,0 +1,824 @@
+2026-04-08T12:18:56.485+0700 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonMain] Assuming the daemon was started with following jvm opts: [-XX:MaxMetaspaceSize=384m, -XX:+HeapDumpOnOutOfMemoryError, -Xms256m, -Xmx512m, -Dfile.encoding=UTF-8, -Duser.country=US, -Duser.language=en, -Duser.variant]
+2026-04-08T12:18:56.576+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Ethernet Adapter-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.576+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.576+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Ethernet Adapter-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T12:18:56.577+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.577+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.577+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.577+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter #2-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.577+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.578+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T12:18:56.578+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.578+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter #2-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T12:18:56.578+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.578+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter #2-QoS Packet Scheduler-0000
+2026-04-08T12:18:56.578+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.579+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter-QoS Packet Scheduler-0000
+2026-04-08T12:18:56.579+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.579+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.579+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.579+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter #2-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.579+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.579+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.580+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.580+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T12:18:56.581+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.582+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller-VirtualBox NDIS Light-Weight Filter-0000
+2026-04-08T12:18:56.582+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.583+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller-QoS Packet Scheduler-0000
+2026-04-08T12:18:56.583+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.584+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.584+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.585+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Bluetooth Device (Personal Area Network)-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T12:18:56.585+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.585+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.585+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.585+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T12:18:56.585+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.585+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)-QoS Packet Scheduler-0000
+2026-04-08T12:18:56.585+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.585+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.586+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.586+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T12:18:56.586+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.586+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)-QoS Packet Scheduler-0000
+2026-04-08T12:18:56.586+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.586+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.586+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.586+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T12:18:56.586+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.586+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)-QoS Packet Scheduler-0000
+2026-04-08T12:18:56.586+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.587+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Ethernet Adapter-VirtualBox NDIS Light-Weight Filter-0000
+2026-04-08T12:18:56.587+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.587+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Ethernet Adapter-QoS Packet Scheduler-0000
+2026-04-08T12:18:56.587+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.587+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Ethernet Adapter-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.587+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.587+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Switch Extension Adapter-Hyper-V Virtual Switch Extension Filter-0000
+2026-04-08T12:18:56.588+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.588+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Switch Extension Adapter-Virtual Filtering Platform VMSwitch Extension-0000
+2026-04-08T12:18:56.588+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.588+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VMware Virtual Ethernet Adapter for VMnet1-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T12:18:56.588+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.588+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VMware Virtual Ethernet Adapter for VMnet8-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T12:18:56.589+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.589+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Kernel Debug Network Adapter
+2026-04-08T12:18:56.589+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.589+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller
+2026-04-08T12:18:56.590+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.590+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:30f:6471:a7da:2355%ethernet_32769
+2026-04-08T12:18:56.590+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter
+2026-04-08T12:18:56.590+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.590+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:a098:f695:f507:8507%ethernet_32770
+2026-04-08T12:18:56.591+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.56.1
+2026-04-08T12:18:56.591+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)
+2026-04-08T12:18:56.591+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.591+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)
+2026-04-08T12:18:56.591+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.591+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)
+2026-04-08T12:18:56.591+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.591+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VMware Virtual Ethernet Adapter for VMnet1
+2026-04-08T12:18:56.591+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.591+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:beed:be58:53cf:269%ethernet_32774
+2026-04-08T12:18:56.591+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.127.1
+2026-04-08T12:18:56.591+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VMware Virtual Ethernet Adapter for VMnet8
+2026-04-08T12:18:56.592+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.592+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:1d41:3601:48ae:2d1d%ethernet_32775
+2026-04-08T12:18:56.592+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.42.1
+2026-04-08T12:18:56.592+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Switch Extension Adapter
+2026-04-08T12:18:56.592+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.592+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Ethernet Adapter
+2026-04-08T12:18:56.592+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.592+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:c37b:75e1:adbc:b3d0%ethernet_32777
+2026-04-08T12:18:56.592+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /172.21.240.1
+2026-04-08T12:18:56.592+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Bluetooth Device (Personal Area Network)
+2026-04-08T12:18:56.592+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:6ae4:46d6:beaa:f907%ethernet_32778
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter #2
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:f173:586c:1eee:caf6%ethernet_32779
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.33.1
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (PPPOE)
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Software Loopback Interface 1
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? true
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /0:0:0:0:0:0:0:1
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /127.0.0.1
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.593+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-Virtual WiFi Filter Driver-0000
+2026-04-08T12:18:56.594+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.594+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-Native WiFi Filter Driver-0000
+2026-04-08T12:18:56.594+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.594+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T12:18:56.594+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.594+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-VirtualBox NDIS Light-Weight Filter-0000
+2026-04-08T12:18:56.594+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.594+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-QoS Packet Scheduler-0000
+2026-04-08T12:18:56.594+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.594+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.594+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.594+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.594+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.595+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-Native WiFi Filter Driver-0000
+2026-04-08T12:18:56.595+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.595+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T12:18:56.595+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.595+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-VirtualBox NDIS Light-Weight Filter-0000
+2026-04-08T12:18:56.595+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.595+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-QoS Packet Scheduler-0000
+2026-04-08T12:18:56.595+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.595+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.595+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.596+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.596+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.596+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-Native WiFi Filter Driver-0000
+2026-04-08T12:18:56.596+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.596+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T12:18:56.596+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.596+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-VirtualBox NDIS Light-Weight Filter-0000
+2026-04-08T12:18:56.596+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.596+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-QoS Packet Scheduler-0000
+2026-04-08T12:18:56.596+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.596+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T12:18:56.597+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.597+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz
+2026-04-08T12:18:56.597+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.597+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:15a9:5670:15de:58f9%wireless_32768
+2026-04-08T12:18:56.597+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.18.78
+2026-04-08T12:18:56.597+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter
+2026-04-08T12:18:56.597+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.597+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:e756:cf4f:f0ec:7f42%wireless_32769
+2026-04-08T12:18:56.597+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2
+2026-04-08T12:18:56.597+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.597+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:11c7:ad53:843f:3d3d%wireless_32770
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Teredo Tunneling Adapter
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft IP-HTTPS Platform Adapter
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft 6to4 Adapter
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (SSTP)
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IKEv2)
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (L2TP)
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (PPTP)
+2026-04-08T12:18:56.598+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T12:18:56.609+0700 [DEBUG] [org.gradle.internal.nativeintegration.services.NativeServices] Native-platform posix files integration is not available. Continuing with fallback.
+2026-04-08T12:18:56.625+0700 [INFO] [org.gradle.launcher.daemon.server.Daemon] start() called on daemon - DefaultDaemonContext[uid=226148d0-0aa6-4478-bc9f-a4b60652d9b7,javaHome=C:\Program Files\Java\jdk-21,javaVersion=21,javaVendor=Oracle Corporation,daemonRegistryDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\daemon,pid=28724,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2026-04-08T12:18:56.660+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Listening on [b41420e8-3c9b-4d00-bac8-8f1288a59be6 port:49786, addresses:[localhost/127.0.0.1]].
+2026-04-08T12:18:56.669+0700 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] Daemon starting at: Wed Apr 08 12:18:56 ICT 2026, with address: [b41420e8-3c9b-4d00-bac8-8f1288a59be6 port:49786, addresses:[localhost/127.0.0.1]]
+2026-04-08T12:18:56.669+0700 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertising the daemon address to the clients: [b41420e8-3c9b-4d00-bac8-8f1288a59be6 port:49786, addresses:[localhost/127.0.0.1]]
+2026-04-08T12:18:56.669+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertised daemon context: DefaultDaemonContext[uid=226148d0-0aa6-4478-bc9f-a4b60652d9b7,javaHome=C:\Program Files\Java\jdk-21,javaVersion=21,javaVendor=Oracle Corporation,daemonRegistryDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\daemon,pid=28724,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2026-04-08T12:18:56.669+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Storing daemon address: [b41420e8-3c9b-4d00-bac8-8f1288a59be6 port:49786, addresses:[localhost/127.0.0.1]], context: DefaultDaemonContext[uid=226148d0-0aa6-4478-bc9f-a4b60652d9b7,javaHome=C:\Program Files\Java\jdk-21,javaVersion=21,javaVendor=Oracle Corporation,daemonRegistryDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\daemon,pid=28724,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2026-04-08T12:18:56.676+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-04-08T12:18:56.679+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-04-08T12:18:56.682+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-04-08T12:18:56.682+0700 [LIFECYCLE] [org.gradle.launcher.daemon.server.Daemon] Daemon server started.
+2026-04-08T12:18:56.683+0700 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonStartupCommunication] Completed writing the daemon greeting. Closing streams...
+2026-04-08T12:18:56.689+0700 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stopOnExpiration() called on daemon
+2026-04-08T12:18:56.690+0700 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] awaitExpiration() called on daemon
+2026-04-08T12:18:56.690+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2026-04-08T12:18:56.696+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:49787 to /127.0.0.1:49786.
+2026-04-08T12:18:56.737+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 44: received class org.gradle.launcher.daemon.protocol.Build
+2026-04-08T12:18:56.737+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 44: Received non-IO message from client: Build{id=a882dd04-b2a9-45fb-b2c3-1f2fdb51f2f4, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking}
+2026-04-08T12:18:56.738+0700 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=a882dd04-b2a9-45fb-b2c3-1f2fdb51f2f4, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking}.
+2026-04-08T12:18:56.738+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=a882dd04-b2a9-45fb-b2c3-1f2fdb51f2f4, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking} with connection: socket connection from /127.0.0.1:49786 to /127.0.0.1:49787.
+2026-04-08T12:18:56.739+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=a882dd04-b2a9-45fb-b2c3-1f2fdb51f2f4, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:49786 to /127.0.0.1:49787] after 0.00135 minutes of idle
+2026-04-08T12:18:56.739+0700 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [b41420e8-3c9b-4d00-bac8-8f1288a59be6 port:49786, addresses:[localhost/127.0.0.1]]
+2026-04-08T12:18:56.739+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [b41420e8-3c9b-4d00-bac8-8f1288a59be6 port:49786, addresses:[localhost/127.0.0.1]]
+2026-04-08T12:18:56.740+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-04-08T12:18:56.741+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-04-08T12:18:56.741+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-04-08T12:18:56.742+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2026-04-08T12:18:56.742+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2026-04-08T12:18:56.742+0700 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=a882dd04-b2a9-45fb-b2c3-1f2fdb51f2f4, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking}. Dispatching build started information...
+2026-04-08T12:18:56.743+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 46: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@212855e
+2026-04-08T12:18:56.744+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [USERDOMAIN_ROAMINGPROFILE, NVM_SYMLINK, PROCESSOR_LEVEL, SESSIONNAME, ALLUSERSPROFILE, INTEL_DEV_REDIST, PROCESSOR_ARCHITECTURE, MIC_LD_LIBRARY_PATH, PSModulePath, SystemDrive, MVN_HOME, PT8HOME, ACSvcPort, DIRNAME, USERNAME, ProgramFiles(x86), ACSetupSvcPort, FPS_BROWSER_USER_PROFILE_STRING, APP_HOME, EFC_21888_3789132940, DEFAULT_JVM_OPTS, PATHEXT, DriverData, IntelliJ IDEA Community Edition, ProgramData, ProgramW6432, HOMEPATH, PROCESSOR_IDENTIFIER, PUBLIC, ProgramFiles, windir, =::, ZES_ENABLE_SYSMAN, IGCCSVC_DB, EFC_21888_1262719628, LOCALAPPDATA, ChocolateyLastPathUpdate, USERDOMAIN, FPS_BROWSER_APP_PROFILE_STRING, LOGONSERVER, PROMPT, JAVA_HOME, WebStorm, JETBRAINS_INTELLIJ_COMMAND_END_MARKER, RlsSvcPort, OneDrive, GRADLE_USER_HOME, APPDATA, JAVA_EXE, ChocolateyInstall, VBOX_MSI_INSTALL_PATH, Path, CommonProgramFiles, OS, COMPUTERNAME, EnableLog, EFC_21888_1592913036, PROCESSOR_REVISION, NVM_HOME, CommonProgramW6432, ComSpec, APP_BASE_NAME, TERMINAL_EMULATOR, PSExecutionPolicyPreference, EFC_21888_2283032206, =D:, SystemRoot, TEMP, USERPROFILE, HOMEDRIVE, TMP, CommonProgramFiles(x86), NUMBER_OF_PROCESSORS, EFC_21888_2775293581]
+2026-04-08T12:18:56.747+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2026-04-08T12:18:56.748+0700 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 28724). The daemon log file: D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\daemon\9.0.0\daemon-28724.out.log
+2026-04-08T12:18:56.748+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.RequestStopIfSingleUsedDaemon] Requesting daemon stop after processing Build{id=a882dd04-b2a9-45fb-b2c3-1f2fdb51f2f4, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking}
+2026-04-08T12:18:56.749+0700 [LIFECYCLE] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Daemon will be stopped at the end of the build 
+2026-04-08T12:18:56.749+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Stop as soon as idle requested. The daemon is busy
+2026-04-08T12:18:56.749+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon stop has been requested. Sleeping until state changes.
+2026-04-08T12:18:56.751+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2026-04-08T12:18:56.751+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=226148d0-0aa6-4478-bc9f-a4b60652d9b7,javaHome=C:\Program Files\Java\jdk-21,javaVersion=21,javaVendor=Oracle Corporation,daemonRegistryDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\daemon,pid=28724,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.1)
+
+2026-04-08T12:19:04.959+07:00  INFO 8372 --- [iam-service] [           main] c.i.i.IamServiceApplication              : Starting IamServiceApplication using Java 21.0.6 with PID 8372 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\spring-cloud\iam-service\build\classes\java\main started by M in D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\spring-cloud\iam-service)
+2026-04-08T12:19:04.961+07:00  INFO 8372 --- [iam-service] [           main] c.i.i.IamServiceApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-04-08T12:19:04.993+07:00  INFO 8372 --- [iam-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-04-08T12:19:04.993+07:00  INFO 8372 --- [iam-service] [           main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=iam-service, profiles=[default], label=null, version=null, state=null
+2026-04-08T12:19:05.400+07:00  INFO 8372 --- [iam-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-08T12:19:05.486+07:00  INFO 8372 --- [iam-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 80 ms. Found 5 JPA repository interfaces.
+2026-04-08T12:19:05.619+07:00  INFO 8372 --- [iam-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=736795b3-31de-3018-8141-3ccebb461aab
+2026-04-08T12:19:05.968+07:00  INFO 8372 --- [iam-service] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 9090 (http)
+2026-04-08T12:19:05.978+07:00  INFO 8372 --- [iam-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-08T12:19:05.978+07:00  INFO 8372 --- [iam-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-04-08T12:19:06.013+07:00  INFO 8372 --- [iam-service] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1019 ms
+2026-04-08T12:19:06.139+07:00  INFO 8372 --- [iam-service] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-04-08T12:19:06.187+07:00  INFO 8372 --- [iam-service] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-04-08T12:19:06.498+07:00  INFO 8372 --- [iam-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-08T12:19:06.521+07:00  INFO 8372 --- [iam-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-08T12:19:06.654+07:00  INFO 8372 --- [iam-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1ae23815
+2026-04-08T12:19:06.655+07:00  INFO 8372 --- [iam-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-08T12:19:06.718+07:00  INFO 8372 --- [iam-service] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:16852/db_iam]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.5
+	Default catalog/schema: db_iam/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-08T12:19:07.379+07:00  INFO 8372 --- [iam-service] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    set client_min_messages = WARNING
+Hibernate: 
+    alter table if exists roles_permissions 
+       drop constraint if exists FKbx9r9uw77p58gsq4mus0mec0o
+Hibernate: 
+    alter table if exists roles_permissions 
+       drop constraint if exists FKqi9odri6c1o81vjox54eedwyh
+Hibernate: 
+    alter table if exists users_permissions 
+       drop constraint if exists FKratfh9vckun1eq8dktpbmdbsj
+Hibernate: 
+    alter table if exists users_permissions 
+       drop constraint if exists FK69cfatgplsb0u6rxkfn14fv5b
+Hibernate: 
+    alter table if exists users_roles 
+       drop constraint if exists FKj6m8fwv7oqv74fcehir1a9ffy
+Hibernate: 
+    alter table if exists users_roles 
+       drop constraint if exists FK2o0jvgh89lemvvo17cbqvdxaa
+Hibernate: 
+    drop table if exists authorization_consents cascade
+Hibernate: 
+    drop table if exists authorizations cascade
+Hibernate: 
+    drop table if exists clients cascade
+Hibernate: 
+    drop table if exists permissions cascade
+Hibernate: 
+    drop table if exists roles cascade
+Hibernate: 
+    drop table if exists roles_permissions cascade
+Hibernate: 
+    drop table if exists users cascade
+Hibernate: 
+    drop table if exists users_permissions cascade
+Hibernate: 
+    drop table if exists users_roles cascade
+Hibernate: 
+    create table authorization_consents (
+        authorities varchar(1000),
+        principal_name varchar(255) not null,
+        registered_client_id varchar(255) not null,
+        primary key (principal_name, registered_client_id)
+    )
+Hibernate: 
+    create table authorizations (
+        access_token_expires_at timestamp(6) with time zone,
+        access_token_issued_at timestamp(6) with time zone,
+        authorization_code_expires_at timestamp(6) with time zone,
+        authorization_code_issued_at timestamp(6) with time zone,
+        device_code_expires_at timestamp(6) with time zone,
+        device_code_issued_at timestamp(6) with time zone,
+        oidc_id_token_expires_at timestamp(6) with time zone,
+        oidc_id_token_issued_at timestamp(6) with time zone,
+        refresh_token_expires_at timestamp(6) with time zone,
+        refresh_token_issued_at timestamp(6) with time zone,
+        user_code_expires_at timestamp(6) with time zone,
+        user_code_issued_at timestamp(6) with time zone,
+        state varchar(500),
+        access_token_scopes varchar(1000),
+        authorized_scopes varchar(1000),
+        access_token_metadata varchar(2000),
+        device_code_metadata varchar(2000),
+        oidc_id_token_claims varchar(2000),
+        oidc_id_token_metadata varchar(2000),
+        refresh_token_metadata varchar(2000),
+        user_code_metadata varchar(2000),
+        access_token_value varchar(4000),
+        attributes varchar(4000),
+        authorization_code_value varchar(4000),
+        device_code_value varchar(4000),
+        oidc_id_token_value varchar(4000),
+        refresh_token_value varchar(4000),
+        user_code_value varchar(4000),
+        access_token_type varchar(255),
+        authorization_code_metadata varchar(255),
+        authorization_grant_type varchar(255),
+        id varchar(255) not null,
+        principal_name varchar(255),
+        registered_client_id varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table clients (
+        client_id_issued_at timestamp(6) with time zone,
+        client_secret_expires_at timestamp(6) with time zone,
+        authorization_grant_types varchar(1000),
+        client_authentication_methods varchar(1000),
+        post_logout_redirect_uris varchar(1000),
+        redirect_uris varchar(1000),
+        scopes varchar(1000),
+        client_settings varchar(2000),
+        token_settings varchar(2000),
+        client_id varchar(255),
+        client_name varchar(255),
+        client_secret varchar(255),
+        id varchar(255) not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table permissions (
+        id integer generated by default as identity,
+        name varchar(255) not null unique,
+        primary key (id)
+    )
+Hibernate: 
+    create table roles (
+        id integer generated by default as identity,
+        name varchar(255) not null unique,
+        primary key (id)
+    )
+Hibernate: 
+    create table roles_permissions (
+        permission_id integer not null,
+        role_id integer not null,
+        primary key (permission_id, role_id)
+    )
+Hibernate: 
+    create table users (
+        account_non_expired BOOLEAN DEFAULT TRUE,
+        account_non_locked BOOLEAN DEFAULT TRUE,
+        credentials_non_expired BOOLEAN DEFAULT TRUE,
+        dob date,
+        is_enabled BOOLEAN DEFAULT FALSE,
+        created_date timestamp(6),
+        id bigint generated by default as identity,
+        last_modified_date timestamp(6),
+        username varchar(64) not null unique,
+        cover_image varchar(256),
+        email varchar(256) not null unique,
+        password varchar(256) not null,
+        profile_image varchar(256),
+        created_by varchar(255),
+        family_name Text not null,
+        gender varchar(255),
+        given_name Text not null,
+        last_modified_by varchar(255),
+        phone_number varchar(255) unique,
+        uuid varchar(255) not null unique,
+        primary key (id)
+    )
+Hibernate: 
+    create table users_permissions (
+        permission_id integer not null,
+        user_id bigint not null,
+        primary key (permission_id, user_id)
+    )
+Hibernate: 
+    create table users_roles (
+        role_id integer not null,
+        user_id bigint not null,
+        primary key (role_id, user_id)
+    )
+Hibernate: 
+    alter table if exists roles_permissions 
+       add constraint FKbx9r9uw77p58gsq4mus0mec0o 
+       foreign key (permission_id) 
+       references permissions
+Hibernate: 
+    alter table if exists roles_permissions 
+       add constraint FKqi9odri6c1o81vjox54eedwyh 
+       foreign key (role_id) 
+       references roles
+Hibernate: 
+    alter table if exists users_permissions 
+       add constraint FKratfh9vckun1eq8dktpbmdbsj 
+       foreign key (permission_id) 
+       references permissions
+Hibernate: 
+    alter table if exists users_permissions 
+       add constraint FK69cfatgplsb0u6rxkfn14fv5b 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists users_roles 
+       add constraint FKj6m8fwv7oqv74fcehir1a9ffy 
+       foreign key (role_id) 
+       references roles
+Hibernate: 
+    alter table if exists users_roles 
+       add constraint FK2o0jvgh89lemvvo17cbqvdxaa 
+       foreign key (user_id) 
+       references users
+2026-04-08T12:19:07.519+07:00  INFO 8372 --- [iam-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-08T12:19:07.577+07:00  INFO 8372 --- [iam-service] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-08T12:19:07.704+07:00 DEBUG 8372 --- [iam-service] [           main] o.s.s.jackson.SecurityJacksonModules     : Loaded module org.springframework.security.jackson.CoreJacksonModule, now registering
+2026-04-08T12:19:07.705+07:00 DEBUG 8372 --- [iam-service] [           main] o.s.s.jackson.SecurityJacksonModules     : Loaded module org.springframework.security.web.jackson.WebJacksonModule, now registering
+2026-04-08T12:19:07.705+07:00 DEBUG 8372 --- [iam-service] [           main] o.s.s.jackson.SecurityJacksonModules     : Loaded module org.springframework.security.web.server.jackson.WebServerJacksonModule, now registering
+2026-04-08T12:19:07.705+07:00 DEBUG 8372 --- [iam-service] [           main] o.s.s.jackson.SecurityJacksonModules     : Loaded module org.springframework.security.web.jackson.WebServletJacksonModule, now registering
+2026-04-08T12:19:07.705+07:00 DEBUG 8372 --- [iam-service] [           main] o.s.s.jackson.SecurityJacksonModules     : Loaded module org.springframework.security.oauth2.server.authorization.jackson.OAuth2AuthorizationServerJacksonModule, now registering
+2026-04-08T12:19:08.064+07:00 DEBUG 8372 --- [iam-service] [           main] o.s.s.jackson.SecurityJacksonModules     : Loaded module org.springframework.security.jackson.CoreJacksonModule, now registering
+2026-04-08T12:19:08.064+07:00 DEBUG 8372 --- [iam-service] [           main] o.s.s.jackson.SecurityJacksonModules     : Loaded module org.springframework.security.web.jackson.WebJacksonModule, now registering
+2026-04-08T12:19:08.064+07:00 DEBUG 8372 --- [iam-service] [           main] o.s.s.jackson.SecurityJacksonModules     : Loaded module org.springframework.security.web.server.jackson.WebServerJacksonModule, now registering
+2026-04-08T12:19:08.064+07:00 DEBUG 8372 --- [iam-service] [           main] o.s.s.jackson.SecurityJacksonModules     : Loaded module org.springframework.security.web.jackson.WebServletJacksonModule, now registering
+2026-04-08T12:19:08.064+07:00 DEBUG 8372 --- [iam-service] [           main] o.s.s.jackson.SecurityJacksonModules     : Loaded module org.springframework.security.oauth2.server.authorization.jackson.OAuth2AuthorizationServerJacksonModule, now registering
+Hibernate: 
+    select
+        count(*) 
+    from
+        users u1_0
+Hibernate: 
+    select
+        r1_0.id,
+        r1_0.name 
+    from
+        roles r1_0 
+    where
+        r1_0.name=?
+Hibernate: 
+    select
+        r1_0.id,
+        r1_0.name 
+    from
+        roles r1_0 
+    where
+        r1_0.name=?
+Hibernate: 
+    select
+        r1_0.id,
+        r1_0.name 
+    from
+        roles r1_0 
+    where
+        r1_0.name=?
+Hibernate: 
+    select
+        r1_0.id,
+        r1_0.name 
+    from
+        roles r1_0 
+    where
+        r1_0.name=?
+Hibernate: 
+    insert 
+    into
+        users
+        (account_non_expired, account_non_locked, cover_image, created_by, created_date, credentials_non_expired, dob, email, family_name, gender, given_name, is_enabled, last_modified_by, last_modified_date, password, phone_number, profile_image, username, uuid) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        users
+        (account_non_expired, account_non_locked, cover_image, created_by, created_date, credentials_non_expired, dob, email, family_name, gender, given_name, is_enabled, last_modified_by, last_modified_date, password, phone_number, profile_image, username, uuid) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-04-08T12:19:08.389+07:00  INFO 8372 --- [iam-service] [           main] c.i.i.security.SecurityInit              : Users have been saved: 1, 2
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.authorization_grant_types,
+        c1_0.client_authentication_methods,
+        c1_0.client_id,
+        c1_0.client_id_issued_at,
+        c1_0.client_name,
+        c1_0.client_secret,
+        c1_0.client_secret_expires_at,
+        c1_0.client_settings,
+        c1_0.post_logout_redirect_uris,
+        c1_0.redirect_uris,
+        c1_0.scopes,
+        c1_0.token_settings 
+    from
+        clients c1_0 
+    where
+        c1_0.client_id=?
+2026-04-08T12:19:08.552+07:00  INFO 8372 --- [iam-service] [           main] c.i.i.security.SecurityInit              : Registered client: null
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.authorization_grant_types,
+        c1_0.client_authentication_methods,
+        c1_0.client_id,
+        c1_0.client_id_issued_at,
+        c1_0.client_name,
+        c1_0.client_secret,
+        c1_0.client_secret_expires_at,
+        c1_0.client_settings,
+        c1_0.post_logout_redirect_uris,
+        c1_0.redirect_uris,
+        c1_0.scopes,
+        c1_0.token_settings 
+    from
+        clients c1_0 
+    where
+        c1_0.client_id=?
+2026-04-08T12:19:08.554+07:00  INFO 8372 --- [iam-service] [           main] c.i.i.security.SecurityInit              : Registered client 2: null
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.authorization_grant_types,
+        c1_0.client_authentication_methods,
+        c1_0.client_id,
+        c1_0.client_id_issued_at,
+        c1_0.client_name,
+        c1_0.client_secret,
+        c1_0.client_secret_expires_at,
+        c1_0.client_settings,
+        c1_0.post_logout_redirect_uris,
+        c1_0.redirect_uris,
+        c1_0.scopes,
+        c1_0.token_settings 
+    from
+        clients c1_0 
+    where
+        c1_0.client_id=?
+2026-04-08T12:19:08.555+07:00  INFO 8372 --- [iam-service] [           main] c.i.i.security.SecurityInit              : Registered client 3: null
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.authorization_grant_types,
+        c1_0.client_authentication_methods,
+        c1_0.client_id,
+        c1_0.client_id_issued_at,
+        c1_0.client_name,
+        c1_0.client_secret,
+        c1_0.client_secret_expires_at,
+        c1_0.client_settings,
+        c1_0.post_logout_redirect_uris,
+        c1_0.redirect_uris,
+        c1_0.scopes,
+        c1_0.token_settings 
+    from
+        clients c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    insert 
+    into
+        clients
+        (authorization_grant_types, client_authentication_methods, client_id, client_id_issued_at, client_name, client_secret, client_secret_expires_at, client_settings, post_logout_redirect_uris, redirect_uris, scopes, token_settings, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.authorization_grant_types,
+        c1_0.client_authentication_methods,
+        c1_0.client_id,
+        c1_0.client_id_issued_at,
+        c1_0.client_name,
+        c1_0.client_secret,
+        c1_0.client_secret_expires_at,
+        c1_0.client_settings,
+        c1_0.post_logout_redirect_uris,
+        c1_0.redirect_uris,
+        c1_0.scopes,
+        c1_0.token_settings 
+    from
+        clients c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    insert 
+    into
+        clients
+        (authorization_grant_types, client_authentication_methods, client_id, client_id_issued_at, client_name, client_secret, client_secret_expires_at, client_settings, post_logout_redirect_uris, redirect_uris, scopes, token_settings, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.authorization_grant_types,
+        c1_0.client_authentication_methods,
+        c1_0.client_id,
+        c1_0.client_id_issued_at,
+        c1_0.client_name,
+        c1_0.client_secret,
+        c1_0.client_secret_expires_at,
+        c1_0.client_settings,
+        c1_0.post_logout_redirect_uris,
+        c1_0.redirect_uris,
+        c1_0.scopes,
+        c1_0.token_settings 
+    from
+        clients c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    insert 
+    into
+        clients
+        (authorization_grant_types, client_authentication_methods, client_id, client_id_issued_at, client_name, client_secret, client_secret_expires_at, client_settings, post_logout_redirect_uris, redirect_uris, scopes, token_settings, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-04-08T12:19:08.629+07:00  WARN 8372 --- [iam-service] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-08T12:19:08.700+07:00  INFO 8372 --- [iam-service] [           main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name daoAuthenticationProvider
+2026-04-08T12:19:08.700+07:00  WARN 8372 --- [iam-service] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-04-08T12:19:09.221+07:00 DEBUG 8372 --- [iam-service] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure org.springframework.security.config.annotation.web.configurers.oauth2.server.authorization.OAuth2AuthorizationServerConfigurer$$Lambda/0x0000020d15cee3d8@171dbfa0 with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, AuthorizationServerContextFilter, HeaderWriterFilter, CsrfFilter, OidcLogoutEndpointFilter, LogoutFilter, OAuth2AuthorizationServerMetadataEndpointFilter, OAuth2AuthorizationCodeRequestValidatingFilter, OidcProviderConfigurationEndpointFilter, NimbusJwkSetEndpointFilter, OAuth2ProtectedResourceMetadataFilter, OAuth2ClientAuthenticationFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, ExceptionTranslationFilter, AuthorizationFilter, OAuth2AuthorizationEndpointFilter, OAuth2TokenEndpointFilter, OAuth2TokenIntrospectionEndpointFilter, OAuth2TokenRevocationEndpointFilter, OidcUserInfoEndpointFilter
+2026-04-08T12:19:09.264+07:00 DEBUG 8372 --- [iam-service] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CsrfFilter, LogoutFilter, UsernamePasswordAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-08T12:19:10.480+07:00  INFO 8372 --- [iam-service] [           main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-04-08T12:19:11.520+07:00  INFO 8372 --- [iam-service] [           main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-04-08T12:19:11.536+07:00  INFO 8372 --- [iam-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestClient.
+2026-04-08T12:19:11.557+07:00  WARN 8372 --- [iam-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-04-08T12:19:11.568+07:00  INFO 8372 --- [iam-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-04-08T12:19:11.581+07:00  INFO 8372 --- [iam-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-04-08T12:19:11.582+07:00  INFO 8372 --- [iam-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-04-08T12:19:11.586+07:00  INFO 8372 --- [iam-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-04-08T12:19:11.586+07:00  INFO 8372 --- [iam-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-04-08T12:19:11.586+07:00  INFO 8372 --- [iam-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-04-08T12:19:11.586+07:00  INFO 8372 --- [iam-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-04-08T12:19:11.586+07:00  INFO 8372 --- [iam-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-04-08T12:19:11.586+07:00  INFO 8372 --- [iam-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-04-08T12:19:11.586+07:00  INFO 8372 --- [iam-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-04-08T12:19:11.761+07:00  INFO 8372 --- [iam-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-04-08T12:19:11.762+07:00  INFO 8372 --- [iam-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-04-08T12:19:11.763+07:00  INFO 8372 --- [iam-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-04-08T12:19:11.764+07:00  INFO 8372 --- [iam-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1775625551763 with initial instances count: 1
+2026-04-08T12:19:11.766+07:00  INFO 8372 --- [iam-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application IAM-SERVICE with eureka with status UP
+2026-04-08T12:19:11.766+07:00  INFO 8372 --- [iam-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1775625551766, current=UP, previous=STARTING]
+2026-04-08T12:19:11.767+07:00  INFO 8372 --- [iam-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IAM-SERVICE/localhost:iam-service:9090: registering service...
+2026-04-08T12:19:11.781+07:00  INFO 8372 --- [iam-service] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 9090 (http) with context path '/'
+2026-04-08T12:19:11.781+07:00  INFO 8372 --- [iam-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 9090
+2026-04-08T12:19:11.787+07:00  INFO 8372 --- [iam-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IAM-SERVICE/localhost:iam-service:9090 - registration status: 204
+2026-04-08T12:19:12.805+07:00  INFO 8372 --- [iam-service] [           main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-04-08T12:19:12.808+07:00  INFO 8372 --- [iam-service] [           main] c.i.i.IamServiceApplication              : Started IamServiceApplication in 9.422 seconds (process running for 9.752)
+2026-04-08T12:19:39.670+07:00  INFO 8372 --- [iam-service] [nio-9090-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-08T12:19:39.671+07:00  INFO 8372 --- [iam-service] [nio-9090-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-08T12:19:39.672+07:00  INFO 8372 --- [iam-service] [nio-9090-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-08T12:19:39.680+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /.well-known/openid-configuration
+2026-04-08T12:19:39.711+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /.well-known/openid-configuration
+2026-04-08T12:19:53.104+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /.well-known/openid-configuration
+2026-04-08T12:19:56.854+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /.well-known/openid-configuration
+2026-04-08T12:20:02.954+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /.well-known/openid-configuration
+2026-04-08T12:22:15.668+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /
+2026-04-08T12:22:15.754+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-04-08T12:22:16.067+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-1] o.s.s.w.s.HttpSessionRequestCache        : Saved request http://localhost:9090/?continue to session
+2026-04-08T12:22:16.068+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-1] o.s.s.web.DefaultRedirectStrategy        : Redirecting to /login
+2026-04-08T12:22:16.068+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /login
+2026-04-08T12:22:16.084+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /login
+2026-04-08T12:22:16.995+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-04-08T12:23:03.411+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /login
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.account_non_expired,
+        u1_0.account_non_locked,
+        u1_0.cover_image,
+        u1_0.created_by,
+        u1_0.created_date,
+        u1_0.credentials_non_expired,
+        u1_0.dob,
+        u1_0.email,
+        u1_0.family_name,
+        u1_0.gender,
+        u1_0.given_name,
+        u1_0.is_enabled,
+        u1_0.last_modified_by,
+        u1_0.last_modified_date,
+        u1_0.password,
+        u1_0.phone_number,
+        u1_0.profile_image,
+        u1_0.username,
+        u1_0.uuid 
+    from
+        users u1_0 
+    where
+        u1_0.username=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.name,
+        p1_0.role_id,
+        p1_1.id,
+        p1_1.name 
+    from
+        users_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    left join
+        roles_permissions p1_0 
+            on r1_1.id=p1_0.role_id 
+    left join
+        permissions p1_1 
+            on p1_1.id=p1_0.permission_id 
+    where
+        r1_0.user_id=?
+2026-04-08T12:23:03.603+07:00  INFO 8372 --- [iam-service] [nio-9090-exec-4] c.i.i.security.UserDetailServiceImpl     : CustomUserDetails loaded for user: seang
+2026-04-08T12:23:03.603+07:00  INFO 8372 --- [iam-service] [nio-9090-exec-4] c.i.i.security.UserDetailServiceImpl     : User authorities: []
+2026-04-08T12:23:03.663+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-4] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+2026-04-08T12:23:03.663+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-4] .s.ChangeSessionIdAuthenticationStrategy : Changed session id from 027E1DC90E680F37C5681CD66F785545
+2026-04-08T12:23:03.668+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-4] o.s.s.w.csrf.CsrfAuthenticationStrategy  : Replaced CSRF Token
+2026-04-08T12:23:03.669+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-4] w.c.HttpSessionSecurityContextRepository : Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=co.istad.itpidentityservice.security.CustomUserDetails [Username=seang, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=027E1DC90E680F37C5681CD66F785545], Granted Authorities=[FactorGrantedAuthority [authority=FACTOR_PASSWORD, issuedAt=2026-04-08T05:23:03.663263100Z]]]] to HttpSession [org.apache.catalina.session.StandardSessionFacade@3f389000]
+2026-04-08T12:23:03.669+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-4] w.a.UsernamePasswordAuthenticationFilter : Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=co.istad.itpidentityservice.security.CustomUserDetails [Username=seang, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=027E1DC90E680F37C5681CD66F785545], Granted Authorities=[FactorGrantedAuthority [authority=FACTOR_PASSWORD, issuedAt=2026-04-08T05:23:03.663263100Z]]]
+2026-04-08T12:23:03.669+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-4] o.s.s.web.DefaultRedirectStrategy        : Redirecting to http://localhost:9090/?continue
+2026-04-08T12:23:03.674+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /?continue
+2026-04-08T12:23:03.676+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-7] o.s.s.w.s.HttpSessionRequestCache        : Loaded matching saved request http://localhost:9090/?continue
+2026-04-08T12:23:03.677+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-7] w.c.HttpSessionSecurityContextRepository : Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=co.istad.itpidentityservice.security.CustomUserDetails [Username=seang, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=027E1DC90E680F37C5681CD66F785545], Granted Authorities=[FactorGrantedAuthority [authority=FACTOR_PASSWORD, issuedAt=2026-04-08T05:23:03.663263100Z]]]]
+2026-04-08T12:23:03.677+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-7] o.s.security.web.FilterChainProxy        : Secured GET /?continue
+2026-04-08T12:23:08.100+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /?continue
+2026-04-08T12:23:08.100+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-5] w.c.HttpSessionSecurityContextRepository : Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=co.istad.itpidentityservice.security.CustomUserDetails [Username=seang, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=027E1DC90E680F37C5681CD66F785545], Granted Authorities=[FactorGrantedAuthority [authority=FACTOR_PASSWORD, issuedAt=2026-04-08T05:23:03.663263100Z]]]]
+2026-04-08T12:23:08.100+07:00 DEBUG 8372 --- [iam-service] [nio-9090-exec-5] o.s.security.web.FilterChainProxy        : Secured GET /?continue
+2026-04-08T12:24:11.593+07:00  INFO 8372 --- [iam-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-04-08T12:29:11.599+07:00  INFO 8372 --- [iam-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+thread 44: client disconnection detected, canceling the build
+Daemon is stopping immediately the build was canceled after a stop was requested
+Unable to execute command Build{id=a882dd04-b2a9-45fb-b2c3-1f2fdb51f2f4, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking} from socket connection from /127.0.0.1:49786 to /127.0.0.1:49787. Dispatching the failure to the daemon client
+org.gradle.internal.remote.internal.MessageIOException: Could not write message Failure[value=org.gradle.launcher.daemon.server.api.DaemonStoppedException: Gradle build daemon has been stopped: the build was canceled after a stop was requested] to '/127.0.0.1:49787'.
+	at org.gradle.internal.remote.internal.inet.SocketConnection.dispatch(SocketConnection.java:132)
+	at org.gradle.launcher.daemon.server.SynchronizedDispatchConnection.dispatchAndFlush(SynchronizedDispatchConnection.java:56)
+	at org.gradle.launcher.daemon.server.DefaultDaemonConnection.completed(DefaultDaemonConnection.java:150)
+	at org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy.doBuild(StartBuildOrRespondWithBusy.java:61)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildCommandOnly.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.ReturnResult.execute(ReturnResult.java:36)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.CleanUpVirtualFileSystemAfterBuild.doBuild(CleanUpVirtualFileSystemAfterBuild.java:58)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildCommandOnly.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.api.HandleReportStatus.execute(HandleReportStatus.java:35)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.HandleCancel.execute(HandleCancel.java:39)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.api.HandleInvalidateVirtualFileSystem.execute(HandleInvalidateVirtualFileSystem.java:46)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.api.HandleStop.execute(HandleStop.java:46)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.DaemonCommandExecuter.executeCommand(DaemonCommandExecuter.java:55)
+	at org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler$ConnectionWorker.handleCommand(DefaultIncomingConnectionHandler.java:161)
+	at org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler$ConnectionWorker.receiveAndHandleCommand(DefaultIncomingConnectionHandler.java:134)
+	at org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler$ConnectionWorker.run(DefaultIncomingConnectionHandler.java:122)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.esotericsoftware.kryo.KryoException: java.io.IOException: Connection reset by peer
+	at com.esotericsoftware.kryo.io.Output.flush(Output.java:165)
+	at com.esotericsoftware.kryo.io.Output.require(Output.java:142)
+	at com.esotericsoftware.kryo.io.Output.writeBytes(Output.java:228)
+	at org.gradle.internal.serialize.kryo.KryoBackedEncoder.writeBytes(KryoBackedEncoder.java:49)
+	at org.gradle.internal.serialize.AbstractEncoder$EncoderStream.write(AbstractEncoder.java:94)
+	at java.base/java.io.ObjectOutputStream$BlockDataOutputStream.drain(ObjectOutputStream.java:1899)
+	at java.base/java.io.ObjectOutputStream$BlockDataOutputStream.flush(ObjectOutputStream.java:1844)
+	at java.base/java.io.ObjectOutputStream.flush(ObjectOutputStream.java:736)
+	at org.gradle.internal.serialize.Message.send(Message.java:38)
+	at org.gradle.internal.serialize.BaseSerializerFactory$ThrowableSerializer.write(BaseSerializerFactory.java:314)
+	at org.gradle.internal.serialize.BaseSerializerFactory$ThrowableSerializer.write(BaseSerializerFactory.java:306)
+	at org.gradle.launcher.daemon.protocol.DaemonMessageSerializer$FailureSerializer.write(DaemonMessageSerializer.java:199)
+	at org.gradle.launcher.daemon.protocol.DaemonMessageSerializer$FailureSerializer.write(DaemonMessageSerializer.java:190)
+	at org.gradle.internal.serialize.DefaultSerializerRegistry$TaggedTypeSerializer.write(DefaultSerializerRegistry.java:171)
+	at org.gradle.internal.serialize.Serializers$StatefulSerializerAdapter$2.write(Serializers.java:46)
+	at org.gradle.internal.remote.internal.inet.SocketConnection.dispatch(SocketConnection.java:124)
+	... 27 more
+Caused by: java.io.IOException: Connection reset by peer
+	at java.base/sun.nio.ch.SocketDispatcher.write0(Native Method)
+	at java.base/sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:54)
+	at java.base/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137)
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:81)
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:58)
+	at java.base/sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:542)
+	at org.gradle.internal.remote.internal.inet.SocketConnection$SocketOutputStream.writeWithNonBlockingRetry(SocketConnection.java:282)
+	at org.gradle.internal.remote.internal.inet.SocketConnection$SocketOutputStream.writeBufferToChannel(SocketConnection.java:269)
+	at org.gradle.internal.remote.internal.inet.SocketConnection$SocketOutputStream.write(SocketConnection.java:255)
+	at com.esotericsoftware.kryo.io.Output.flush(Output.java:163)
+	... 42 more
+Daemon vm is shutting down... The daemon has exited normally or was terminated in response to a user interrupt.
+Remove shutdown hook failed
+java.lang.IllegalStateException: Shutdown in progress
+	at java.base/java.lang.ApplicationShutdownHooks.remove(ApplicationShutdownHooks.java:83)
+	at java.base/java.lang.Runtime.removeShutdownHook(Runtime.java:281)
+	at org.gradle.process.internal.shutdown.ShutdownHooks.removeShutdownHook(ShutdownHooks.java:38)
+	at org.gradle.process.internal.DefaultExecHandle.setEndStateInfo(DefaultExecHandle.java:209)
+	at org.gradle.process.internal.DefaultExecHandle.aborted(DefaultExecHandle.java:393)
+	at org.gradle.process.internal.ExecHandleRunner.completed(ExecHandleRunner.java:132)
+	at org.gradle.process.internal.ExecHandleRunner.lambda$run$2(ExecHandleRunner.java:97)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
+	at org.gradle.process.internal.ExecHandleRunner.run(ExecHandleRunner.java:95)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)

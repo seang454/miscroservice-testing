@@ -1,0 +1,504 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.integration",
+    "module": "spring-integration-core",
+    "version": "7.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-messaging",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-tx",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.2"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-observation",
+          "version": {
+            "requires": "1.16.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-integration-core-7.0.2.jar",
+          "url": "spring-integration-core-7.0.2.jar",
+          "size": 1747044,
+          "sha512": "992fef21d1b50709be3cace8a9a588c5a8b44348ec250a9cbe09b30c1bf1ec756a8e54e2a980aa12e185792f39f2573d1209e214856ea5ce2bb5909d4b75e20a",
+          "sha256": "6cc0baf9fa51a72486387b6ef34997c8f65750a9347fe4ddc1fc8faeb119c620",
+          "sha1": "07574ba7b8244d0640519b06fc143ece90719b24",
+          "md5": "11462e78435788a05aff5c0fce21f6d6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-messaging",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-tx",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.2"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-observation",
+          "version": {
+            "requires": "1.16.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-integration-core-7.0.2.jar",
+          "url": "spring-integration-core-7.0.2.jar",
+          "size": 1747044,
+          "sha512": "992fef21d1b50709be3cace8a9a588c5a8b44348ec250a9cbe09b30c1bf1ec756a8e54e2a980aa12e185792f39f2573d1209e214856ea5ce2bb5909d4b75e20a",
+          "sha256": "6cc0baf9fa51a72486387b6ef34997c8f65750a9347fe4ddc1fc8faeb119c620",
+          "sha1": "07574ba7b8244d0640519b06fc143ece90719b24",
+          "md5": "11462e78435788a05aff5c0fce21f6d6"
+        }
+      ]
+    },
+    {
+      "name": "provided",
+      "attributes": {
+        "dependency.scope": "provided"
+      }
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-integration-core-7.0.2-javadoc.jar",
+          "url": "spring-integration-core-7.0.2-javadoc.jar",
+          "size": 7900599,
+          "sha512": "4463d2415651f56ed08244024103218955e2628ef16d536c631cd55561d603cb96b758801d97f1c6074ecdf65f29304b772132095852fcac579de516be486bb8",
+          "sha256": "debb621ec00b6b6a2433e066e9cdb4b61d2c347e420392fe0e0b9d11664ab1cd",
+          "sha1": "6a32847434f715ef3287bd0bc9416f95087df15c",
+          "md5": "6c327d20030e265b95d59390b3a1a8d9"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-integration-core-7.0.2-sources.jar",
+          "url": "spring-integration-core-7.0.2-sources.jar",
+          "size": 1297930,
+          "sha512": "acf52d3bf799ff0698941ffae3119fd26d4d6619e399556766b7c95de430feae397b90b6edaf1a0609d823822e11155e96c11d9fa1fd1da26259444e149a38a5",
+          "sha256": "4a91e4cb8ef3c4f73f2dbf93751541e9a5a1da5a70f6b7fa131833257526b414",
+          "sha1": "5cede9a41a0406b56f1036e338659b0379ea04a7",
+          "md5": "a7ba5b1726c140a6ca2b70b7ee7e37db"
+        }
+      ]
+    },
+    {
+      "name": "optionalApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "3.0.3"
+          }
+        },
+        {
+          "group": "tools.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "3.0.3"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jdk8",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jsr310",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-joda",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "2.20.2"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-java",
+          "version": {
+            "requires": "4.33.4"
+          }
+        },
+        {
+          "group": "com.jayway.jsonpath",
+          "module": "json-path",
+          "version": {
+            "requires": "2.10.0"
+          }
+        },
+        {
+          "group": "com.esotericsoftware",
+          "module": "kryo",
+          "version": {
+            "requires": "5.6.2"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-core",
+          "version": {
+            "requires": "1.16.2"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-tracing",
+          "version": {
+            "requires": "1.6.2"
+          },
+          "excludes": [
+            {
+              "group": "aopalliance",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "io.github.resilience4j",
+          "module": "resilience4j-ratelimiter",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.apache.avro",
+          "module": "avro",
+          "version": {
+            "requires": "1.12.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-reactor",
+          "version": {
+            "requires": "1.10.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-integration-core-7.0.2.jar",
+          "url": "spring-integration-core-7.0.2.jar",
+          "size": 1747044,
+          "sha512": "992fef21d1b50709be3cace8a9a588c5a8b44348ec250a9cbe09b30c1bf1ec756a8e54e2a980aa12e185792f39f2573d1209e214856ea5ce2bb5909d4b75e20a",
+          "sha256": "6cc0baf9fa51a72486387b6ef34997c8f65750a9347fe4ddc1fc8faeb119c620",
+          "sha1": "07574ba7b8244d0640519b06fc143ece90719b24",
+          "md5": "11462e78435788a05aff5c0fce21f6d6"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.integration",
+          "name": "spring-integration-core-optional",
+          "version": "7.0.2"
+        }
+      ]
+    },
+    {
+      "name": "optionalRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "3.0.3"
+          }
+        },
+        {
+          "group": "tools.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "3.0.3"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jdk8",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jsr310",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-joda",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "2.20.2"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-java",
+          "version": {
+            "requires": "4.33.4"
+          }
+        },
+        {
+          "group": "com.jayway.jsonpath",
+          "module": "json-path",
+          "version": {
+            "requires": "2.10.0"
+          }
+        },
+        {
+          "group": "com.esotericsoftware",
+          "module": "kryo",
+          "version": {
+            "requires": "5.6.2"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-core",
+          "version": {
+            "requires": "1.16.2"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-tracing",
+          "version": {
+            "requires": "1.6.2"
+          },
+          "excludes": [
+            {
+              "group": "aopalliance",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "io.github.resilience4j",
+          "module": "resilience4j-ratelimiter",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.apache.avro",
+          "module": "avro",
+          "version": {
+            "requires": "1.12.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-reactor",
+          "version": {
+            "requires": "1.10.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-integration-core-7.0.2.jar",
+          "url": "spring-integration-core-7.0.2.jar",
+          "size": 1747044,
+          "sha512": "992fef21d1b50709be3cace8a9a588c5a8b44348ec250a9cbe09b30c1bf1ec756a8e54e2a980aa12e185792f39f2573d1209e214856ea5ce2bb5909d4b75e20a",
+          "sha256": "6cc0baf9fa51a72486387b6ef34997c8f65750a9347fe4ddc1fc8faeb119c620",
+          "sha1": "07574ba7b8244d0640519b06fc143ece90719b24",
+          "md5": "11462e78435788a05aff5c0fce21f6d6"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.integration",
+          "name": "spring-integration-core-optional",
+          "version": "7.0.2"
+        }
+      ]
+    }
+  ]
+}

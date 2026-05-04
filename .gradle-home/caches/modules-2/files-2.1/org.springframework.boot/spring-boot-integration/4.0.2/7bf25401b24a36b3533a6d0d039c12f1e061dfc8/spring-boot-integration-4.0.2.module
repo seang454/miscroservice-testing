@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-integration",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-transaction",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.integration",
+          "module": "spring-integration-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-integration-4.0.2.jar",
+          "url": "spring-boot-integration-4.0.2.jar",
+          "size": 49734,
+          "sha512": "77ce8898a2ae27e59dc086acec395027efb59c8f3ad4b41adb0729d98ec851e0b47f1374f5cd02e83011aec1fdfce5d16abdf76e7a3c6ab4ba173c926cf5164d",
+          "sha256": "136efbfada30a7b498e841caa9ddafc30c4700a90ba256940fb48d7e1061f39d",
+          "sha1": "5425bb53c5bd2f5790f35a23656c0e1000fed19c",
+          "md5": "91cb343220d8c2a06aae1e6ef42b5ee1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-transaction",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.integration",
+          "module": "spring-integration-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-integration-4.0.2.jar",
+          "url": "spring-boot-integration-4.0.2.jar",
+          "size": 49734,
+          "sha512": "77ce8898a2ae27e59dc086acec395027efb59c8f3ad4b41adb0729d98ec851e0b47f1374f5cd02e83011aec1fdfce5d16abdf76e7a3c6ab4ba173c926cf5164d",
+          "sha256": "136efbfada30a7b498e841caa9ddafc30c4700a90ba256940fb48d7e1061f39d",
+          "sha1": "5425bb53c5bd2f5790f35a23656c0e1000fed19c",
+          "md5": "91cb343220d8c2a06aae1e6ef42b5ee1"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-integration-4.0.2-javadoc.jar",
+          "url": "spring-boot-integration-4.0.2-javadoc.jar",
+          "size": 192975,
+          "sha512": "a36f62b219850dcdc22b2c91273e957ca664689396c3060f0ddc798762d4c5325678e3599da1de077b8a40d90ba9b275f97053f60c703ba75e4a2017c87e3038",
+          "sha256": "81e9f3de4751d8a34ae518d0311bcad6064776870c1617069cd0dc8b3187a4af",
+          "sha1": "0e1842e503c1b9ddc68f74c060ce5b06242cb82e",
+          "md5": "780a441476f9482b35f847f377dffcaf"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-integration-4.0.2-sources.jar",
+          "url": "spring-boot-integration-4.0.2-sources.jar",
+          "size": 21926,
+          "sha512": "460cad7978be155f9bf8c16a996d3420bab757c6800e0c41986c039978ac9acbb1e1b8cfb26cd9f3dcf88a32fb084b0517f6ebde582a0753fb71e4a89481de7f",
+          "sha256": "cc76314cc77ba9b0818d5e0e95efe11bc71829b9bff5fbb590b12447e0aeb457",
+          "sha1": "5eb51aed7a4723ec2f63e62c3dcbfac868600eab",
+          "md5": "612c8cb8b82610670173f724520bbc30"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.fasterxml.jackson.dataformat",
+    "module": "jackson-dataformat-csv",
+    "version": "2.20.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-annotations",
+          "version": {
+            "requires": "2.20"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "2.20.2"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        }
+      ],
+      "files": [
+        {
+          "name": "jackson-dataformat-csv-2.20.2.jar",
+          "url": "jackson-dataformat-csv-2.20.2.jar",
+          "size": 107293,
+          "sha512": "6799999431d47e069e85109efabd20fb329a088095e8f4684839ef080234bbe3b208170c85a91a33444210156eb322eadfa2bed5f4bf7ea22fef2680c8403cc4",
+          "sha256": "16d816988c649c8c56663279d9f3ca3d664090f4ea498a8f3ca593ad94714097",
+          "sha1": "c1695eca5f05a17080ea28b9142c95af271e853e",
+          "md5": "e197f2ac455ff7abea366c5c53543648"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-annotations",
+          "version": {
+            "requires": "2.20"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "2.20.2"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        }
+      ],
+      "files": [
+        {
+          "name": "jackson-dataformat-csv-2.20.2.jar",
+          "url": "jackson-dataformat-csv-2.20.2.jar",
+          "size": 107293,
+          "sha512": "6799999431d47e069e85109efabd20fb329a088095e8f4684839ef080234bbe3b208170c85a91a33444210156eb322eadfa2bed5f4bf7ea22fef2680c8403cc4",
+          "sha256": "16d816988c649c8c56663279d9f3ca3d664090f4ea498a8f3ca593ad94714097",
+          "sha1": "c1695eca5f05a17080ea28b9142c95af271e853e",
+          "md5": "e197f2ac455ff7abea366c5c53543648"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "name": "jackson-dataformat-csv-2.20.2-javadoc.jar",
+          "url": "jackson-dataformat-csv-2.20.2-javadoc.jar",
+          "size": 342537,
+          "sha512": "e031089b00df814ff29b334dcc663bce658bbcb4f8bcd3895c45919989a649287adbe82db32df0f1e943950c2d3fe359f88587867541b126c90264e7644d9695",
+          "sha256": "823cb0088098830685e555c314555da4b909ade74e94d69d02310ca01f20049f",
+          "sha1": "5fc45e7d9bd88218a4a40bbda5fbedbe76e66e35",
+          "md5": "22604351c4f4347222313884b0f0409a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "name": "jackson-dataformat-csv-2.20.2-sources.jar",
+          "url": "jackson-dataformat-csv-2.20.2-sources.jar",
+          "size": 86219,
+          "sha512": "214c01b58c8b05a859a363c3c733e13b871fb2811b7a613b02d19895f0575ea17a461e4b6a45458eed72e4b6139f45df99e9af2db1095b64f7bad1994e058a9b",
+          "sha256": "4a7451b1d83353aa368feb61fd7916e786f08aa1b0b77e07e5d666a3f95810f0",
+          "sha1": "8641422af9a567465c6e4aaf016db2c771c97c73",
+          "md5": "5390ba7120dd5a3cca3d1e54ddcefb99"
+        }
+      ]
+    }
+  ]
+}

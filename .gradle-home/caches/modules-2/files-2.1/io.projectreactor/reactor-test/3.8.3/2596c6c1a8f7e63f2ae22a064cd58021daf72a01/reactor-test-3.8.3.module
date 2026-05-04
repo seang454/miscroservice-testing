@@ -1,0 +1,92 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.projectreactor",
+    "module": "reactor-test",
+    "version": "3.8.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.3"
+          }
+        },
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "reactor-test-3.8.3.jar",
+          "url": "reactor-test-3.8.3.jar",
+          "size": 143670,
+          "sha512": "2c33d3e1186cb9500ce8d2ce6da62fb897d62311d495833f577414356c1a4b785cc14990b89951897ee1c73a08dade4a45ff110cdeb493c8428abf92178a45d7",
+          "sha256": "8d8eacab668c52992f3f28014e3db9062a191c07caca40605d5eef8da8d789cb",
+          "sha1": "57c244a55cbdc404c2e8eec8fd7f792a2d2361e1",
+          "md5": "1bcfa02b7d17471535936f63727fd977"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.3"
+          }
+        },
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "reactor-test-3.8.3.jar",
+          "url": "reactor-test-3.8.3.jar",
+          "size": 143670,
+          "sha512": "2c33d3e1186cb9500ce8d2ce6da62fb897d62311d495833f577414356c1a4b785cc14990b89951897ee1c73a08dade4a45ff110cdeb493c8428abf92178a45d7",
+          "sha256": "8d8eacab668c52992f3f28014e3db9062a191c07caca40605d5eef8da8d789cb",
+          "sha1": "57c244a55cbdc404c2e8eec8fd7f792a2d2361e1",
+          "md5": "1bcfa02b7d17471535936f63727fd977"
+        }
+      ]
+    }
+  ]
+}

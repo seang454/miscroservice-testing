@@ -1,0 +1,109 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.netflix.spectator",
+    "module": "spectator-api",
+    "version": "1.7.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "spectator-api-1.7.3.jar",
+          "url": "spectator-api-1.7.3.jar",
+          "size": 245624,
+          "sha512": "eb50c160e8b66ecd0ed508d514112a2ebcb204668d40cb9e6045eb6ccc8d180ba6df149f30c375f7e83d68eb1fc172295e69bff3f3584a1a28cb8250db8a0624",
+          "sha256": "97e9847bed4f889dac288e7dbc1ae7ca6dde5563bd9072f84524b35e4c99c6fb",
+          "sha1": "d7d62fc0559b4de07c99a8072896b4abb0c4124d",
+          "md5": "d116d4e5920f1ccb7479bc6dd705bf6b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "1.7.36"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spectator-api-1.7.3.jar",
+          "url": "spectator-api-1.7.3.jar",
+          "size": 245624,
+          "sha512": "eb50c160e8b66ecd0ed508d514112a2ebcb204668d40cb9e6045eb6ccc8d180ba6df149f30c375f7e83d68eb1fc172295e69bff3f3584a1a28cb8250db8a0624",
+          "sha256": "97e9847bed4f889dac288e7dbc1ae7ca6dde5563bd9072f84524b35e4c99c6fb",
+          "sha1": "d7d62fc0559b4de07c99a8072896b4abb0c4124d",
+          "md5": "d116d4e5920f1ccb7479bc6dd705bf6b"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spectator-api-1.7.3-javadoc.jar",
+          "url": "spectator-api-1.7.3-javadoc.jar",
+          "size": 330149,
+          "sha512": "145a4b3b2b35b3f01b85077d4e2e153733b40fecba02cf64c51db315b96c1ee33b01dc9fd2fe8864a97137dccd052c0c80ea477b75c662d5f75da1639d5819f4",
+          "sha256": "abadde11f17d7fe985244d06859cd867e657def7d03ddc07286c918de3f87733",
+          "sha1": "d74734ff08fd884773f4344f7ce773031d509328",
+          "md5": "c7c3674c0f8aa20918e4062849ea42ab"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spectator-api-1.7.3-sources.jar",
+          "url": "spectator-api-1.7.3-sources.jar",
+          "size": 180809,
+          "sha512": "3c43e6ef42439205ab59addb1d947766f27702ff5be5bc122d78538b6314373db9dca9dcc049c8d09adb7d84b654f6d6918036eff719cebc030da619fdfd0f4f",
+          "sha256": "eb3476f94fd7115c5d23c4fb392a08864407a330aab474a84aea63e9caf85087",
+          "sha1": "72fab31804231ea1178c2f1efccdc0fad1016b33",
+          "md5": "ba13f707fc89c758ab5dc6cbd6354148"
+        }
+      ]
+    }
+  ]
+}

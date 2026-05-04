@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1a00bb1b-5209-4332-b948-2c5ff7d67d7b" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+    <projectState path="$PROJECT_DIR$/microservices/account-query-service">
+      <ProjectState />
+    </projectState>
+    <projectState path="$PROJECT_DIR$/microservices/customer-service">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="itp-ebanking" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="itp-ebanking" type="f1a62948:ProjectNode" />
+                <item name="microservices" type="2d1252cf:ModuleNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Exception" />
+        <option value="com.intellij.jpb.JpaLiquibaseChangeLog" />
+        <option value="package-info" />
+        <option value="Record" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="39s5MRJZqoijRT8lUPLL0nwdgTJ" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.Build itp-banking.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Build itp-ebanking.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Download Sources.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.AccountQueryServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.AccountServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.AdminBffApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.ConfigserverApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.CustomerServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.EurekaserverApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.FrontBffApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.GatewayServerApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.IamServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.PipelineServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/CSTADPreUniversityTraining/ITP/spring/itp-banking&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
+    ]
+  }
+}</component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/microservices/account-service/src/main/resources/db/changelog/data" />
+      <recent name="$PROJECT_DIR$/microservices/account-service/src/main/java/co/istad/dara/account_service" />
+      <recent name="$PROJECT_DIR$/microservices/account-service/src/main/resources/db/changelog/ddl" />
+      <recent name="$PROJECT_DIR$/microservices/account-query-service/src/main/resources/db/changelog/ddl" />
+      <recent name="$PROJECT_DIR$/microservices/account-query-service/src/main/java/dara/istad/co/account_query_service" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/microservices/account-query-service/src/main/resources/db/changelog" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="dara.istad.co.account_query_service" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="dara.istad.co.account_query_service.message.config" />
+      <recent name="co.istad.dara.common.domain.event" />
+      <recent name="co.istad.dara.account_service.data.init" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="KtorApplicationConfigurationType" />
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.AccountServiceApplication">
+    <configuration name="AccountQueryServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="itp-banking.microservices.account-query-service.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="dara.istad.co.account_query_service.AccountQueryServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AccountServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="itp-banking.microservices.account-service.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.account_service.AccountServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AdminBffApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="itp-banking.spring-cloud.admin-bff.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.admin_bff.AdminBffApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CommonApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="itp-ebanking.common.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.common.CommonApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ConfigserverApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="itp-banking.spring-cloud.configserver.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.configserver.ConfigserverApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CustomerServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="itp-banking.microservices.customer-service.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.customer_service.CustomerServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EurekaserverApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="itp-banking.spring-cloud.eurekaserver.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.eurekaserver.EurekaserverApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FrontBffApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="itp-banking.spring-cloud.front-bff.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.ebanking.FrontBffApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GatewayServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="itp-banking.spring-cloud.gateway-server.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.itp_gateway.GatewayServerApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="IamServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="itp-banking.spring-cloud.iam-service.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.itpidentityservice.IamServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PipelineServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="itp-banking.microservices.pipeline-service.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.pipeline_service.PipelineServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-a94e463ab2e7-intellij.indexing.shared.core-IU-243.26574.91" />
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-IU-243.26574.91" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1a00bb1b-5209-4332-b948-2c5ff7d67d7b" name="Changes" comment="" />
+      <created>1771471889635</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1771471889635</updated>
+      <workItem from="1771471890699" duration="67000" />
+      <workItem from="1771471966814" duration="3678000" />
+      <workItem from="1771817356710" duration="6523000" />
+      <workItem from="1771833324886" duration="5076000" />
+      <workItem from="1771845379339" duration="9655000" />
+      <workItem from="1771856250836" duration="3028000" />
+      <workItem from="1771859297508" duration="641000" />
+      <workItem from="1771859987216" duration="214000" />
+      <workItem from="1771896165422" duration="3962000" />
+      <workItem from="1771902659300" duration="7114000" />
+      <workItem from="1771909840370" duration="88000" />
+      <workItem from="1771910291724" duration="211000" />
+      <workItem from="1771933629687" duration="7757000" />
+      <workItem from="1771984206723" duration="1838000" />
+      <workItem from="1771986645567" duration="4044000" />
+      <workItem from="1771993042998" duration="2524000" />
+      <workItem from="1772024917997" duration="6106000" />
+      <workItem from="1772069489331" duration="6107000" />
+      <workItem from="1772075626453" duration="6837000" />
+      <workItem from="1772421684848" duration="5928000" />
+      <workItem from="1772501848254" duration="23000" />
+      <workItem from="1772507227153" duration="7757000" />
+      <workItem from="1772520928656" duration="283000" />
+      <workItem from="1772548000805" duration="6088000" />
+      <workItem from="1772554483697" duration="207000" />
+      <workItem from="1772554702502" duration="5816000" />
+      <workItem from="1772587139556" duration="10884000" />
+      <workItem from="1772624269414" duration="702000" />
+      <workItem from="1772674312760" duration="2431000" />
+      <workItem from="1772681039833" duration="6058000" />
+      <workItem from="1772693549089" duration="5558000" />
+      <workItem from="1772704195439" duration="4593000" />
+      <workItem from="1772723223795" duration="5270000" />
+      <workItem from="1772761393589" duration="6118000" />
+      <workItem from="1772795580078" duration="1671000" />
+      <workItem from="1772860075287" duration="1952000" />
+      <workItem from="1773025147684" duration="4515000" />
+      <workItem from="1773029676349" duration="4180000" />
+      <workItem from="1773038701741" duration="107000" />
+      <workItem from="1773038849009" duration="13000" />
+      <workItem from="1773105881590" duration="9915000" />
+      <workItem from="1773136384699" duration="13264000" />
+      <workItem from="1773153042451" duration="3919000" />
+      <workItem from="1773157138251" duration="79000" />
+      <workItem from="1773193286843" duration="10841000" />
+      <workItem from="1773283032178" duration="1664000" />
+      <workItem from="1773286809282" duration="4452000" />
+      <workItem from="1773298412817" duration="3442000" />
+      <workItem from="1773323906520" duration="2229000" />
+      <workItem from="1773365412050" duration="3841000" />
+      <workItem from="1773459316290" duration="674000" />
+      <workItem from="1773460663012" duration="4406000" />
+      <workItem from="1775576454384" duration="28056000" />
+      <workItem from="1775625469233" duration="845000" />
+      <workItem from="1775655128036" duration="23000" />
+      <workItem from="1776655816231" duration="3778000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

@@ -1,0 +1,184 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.integration",
+    "module": "spring-integration-jmx",
+    "version": "7.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.integration",
+          "module": "spring-integration-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-integration-jmx-7.0.2.jar",
+          "url": "spring-integration-jmx-7.0.2.jar",
+          "size": 79017,
+          "sha512": "cf5b3f89c8f4b6d9507dae9822f85641c6b1cb83334f8250072fd733e23afd0018241bb1608d02d57f264fec95854a530a9bb2d3e20faa47bb9fcaaefe02eefe",
+          "sha256": "782d49139e9e9d1ecfc4fe375f9bea531b610bcc5dcc4495d49672cf14768c32",
+          "sha1": "98e679acd8a3367f9ac6d7883493ec68986f6569",
+          "md5": "6e6d23b9c2306d76015c207f1f4f4154"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.integration",
+          "module": "spring-integration-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-integration-jmx-7.0.2.jar",
+          "url": "spring-integration-jmx-7.0.2.jar",
+          "size": 79017,
+          "sha512": "cf5b3f89c8f4b6d9507dae9822f85641c6b1cb83334f8250072fd733e23afd0018241bb1608d02d57f264fec95854a530a9bb2d3e20faa47bb9fcaaefe02eefe",
+          "sha256": "782d49139e9e9d1ecfc4fe375f9bea531b610bcc5dcc4495d49672cf14768c32",
+          "sha1": "98e679acd8a3367f9ac6d7883493ec68986f6569",
+          "md5": "6e6d23b9c2306d76015c207f1f4f4154"
+        }
+      ]
+    },
+    {
+      "name": "provided",
+      "attributes": {
+        "dependency.scope": "provided"
+      }
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-integration-jmx-7.0.2-javadoc.jar",
+          "url": "spring-integration-jmx-7.0.2-javadoc.jar",
+          "size": 4306306,
+          "sha512": "003a2e998c2abd18f44e71b23b142f95bdbd5411abdb209dc92d1c5ae72598b633b623db451273a8d4ecd1059d8e6064ab400e26fcc6a7d1bd2f54219346a3c2",
+          "sha256": "70ba0cfc7d75c03be7994c9907aca350f610b73ffc41647f14b976d394a9f6f9",
+          "sha1": "6f9c5317bfc41d646766611766e28416dc1be2f3",
+          "md5": "306b66c24e50ad4366a15d5a07843110"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-integration-jmx-7.0.2-sources.jar",
+          "url": "spring-integration-jmx-7.0.2-sources.jar",
+          "size": 63639,
+          "sha512": "7e9128ce445fb7cccad37150500c08edf21e62f8cb7900b18a1d98959480dc67e389c8460af6c88c40e78b9f3a622f8f3973b96175d7e8eb6c564b6a33d97e7c",
+          "sha256": "5dbc0f074c646303cff81ae2b049035bfb2f683ea7ee0731b093fa190d81afe7",
+          "sha1": "e55b37a53f534e78f71687be0df4939e49fa90bc",
+          "md5": "f8b52911d83b65791f891523686becc8"
+        }
+      ]
+    },
+    {
+      "name": "optionalApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "spring-integration-jmx-7.0.2.jar",
+          "url": "spring-integration-jmx-7.0.2.jar",
+          "size": 79017,
+          "sha512": "cf5b3f89c8f4b6d9507dae9822f85641c6b1cb83334f8250072fd733e23afd0018241bb1608d02d57f264fec95854a530a9bb2d3e20faa47bb9fcaaefe02eefe",
+          "sha256": "782d49139e9e9d1ecfc4fe375f9bea531b610bcc5dcc4495d49672cf14768c32",
+          "sha1": "98e679acd8a3367f9ac6d7883493ec68986f6569",
+          "md5": "6e6d23b9c2306d76015c207f1f4f4154"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.integration",
+          "name": "spring-integration-jmx-optional",
+          "version": "7.0.2"
+        }
+      ]
+    },
+    {
+      "name": "optionalRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-integration-jmx-7.0.2.jar",
+          "url": "spring-integration-jmx-7.0.2.jar",
+          "size": 79017,
+          "sha512": "cf5b3f89c8f4b6d9507dae9822f85641c6b1cb83334f8250072fd733e23afd0018241bb1608d02d57f264fec95854a530a9bb2d3e20faa47bb9fcaaefe02eefe",
+          "sha256": "782d49139e9e9d1ecfc4fe375f9bea531b610bcc5dcc4495d49672cf14768c32",
+          "sha1": "98e679acd8a3367f9ac6d7883493ec68986f6569",
+          "md5": "6e6d23b9c2306d76015c207f1f4f4154"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.integration",
+          "name": "spring-integration-jmx-optional",
+          "version": "7.0.2"
+        }
+      ]
+    }
+  ]
+}

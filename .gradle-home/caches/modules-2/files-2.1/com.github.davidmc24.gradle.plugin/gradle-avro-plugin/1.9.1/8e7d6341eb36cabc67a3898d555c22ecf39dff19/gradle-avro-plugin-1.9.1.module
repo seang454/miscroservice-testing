@@ -1,0 +1,135 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.davidmc24.gradle.plugin",
+    "module": "gradle-avro-plugin",
+    "version": "1.9.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.6"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "gradle-avro-plugin-1.9.1.jar",
+          "url": "gradle-avro-plugin-1.9.1.jar",
+          "size": 60900,
+          "sha512": "ca719c04cea7a39e563894980bc10727d73d088c9b0576ade0c3377e660363cc049ed88113e82a4c2e5a32cab315b5594bf5faf48c8218753827a294d966cc29",
+          "sha256": "dca8bdc020b20102ebd660a1d8a8c0ea434eee74436dd4c2b2289142aa61020c",
+          "sha1": "c86c4bc106fb9ec3940c7d60ed894654f5d90e5a",
+          "md5": "09d8cf8c718be6faaeb9c7612b0f406e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.apache.avro",
+          "module": "avro-compiler",
+          "version": {
+            "requires": "1.11.3"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.12.7.1"
+          },
+          "reason": "previous versions have vulnerabilities: CVE-2022-42004, CVE-2022-42003"
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-text",
+          "version": {
+            "requires": "1.10.0"
+          },
+          "reason": "previous versions have vulnerability: CVE-2022-42889"
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-compress",
+          "version": {
+            "requires": "1.24.0"
+          },
+          "reason": "previous versions have vulnerability: CVE-2023-42503"
+        }
+      ],
+      "files": [
+        {
+          "name": "gradle-avro-plugin-1.9.1.jar",
+          "url": "gradle-avro-plugin-1.9.1.jar",
+          "size": 60900,
+          "sha512": "ca719c04cea7a39e563894980bc10727d73d088c9b0576ade0c3377e660363cc049ed88113e82a4c2e5a32cab315b5594bf5faf48c8218753827a294d966cc29",
+          "sha256": "dca8bdc020b20102ebd660a1d8a8c0ea434eee74436dd4c2b2289142aa61020c",
+          "sha1": "c86c4bc106fb9ec3940c7d60ed894654f5d90e5a",
+          "md5": "09d8cf8c718be6faaeb9c7612b0f406e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "gradle-avro-plugin-1.9.1-javadoc.jar",
+          "url": "gradle-avro-plugin-1.9.1-javadoc.jar",
+          "size": 52314,
+          "sha512": "ed3d504b90b28b14207c69961c5f76207a0ef3d0d77a20ce10db1916dbba860849d6cace8e8742a8b29059fee773e4e8a90820829326d1b617668973c2a4144e",
+          "sha256": "3ea3c2d793c426d49a90ebf65a76b4aa0f292b66e6646c3f923f770efe783fac",
+          "sha1": "f0de8d43ea564b74fc49c37564c69020e66953af",
+          "md5": "01d66ce7260121f4efea9b00422153f9"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "gradle-avro-plugin-1.9.1-sources.jar",
+          "url": "gradle-avro-plugin-1.9.1-sources.jar",
+          "size": 38137,
+          "sha512": "ed8570b93706f7053256248d3c80b16cc845c12f9b1d54cb1b6e1e1ab13eec4a3bd53c87916936fb0ac60adf2fa0fc60b4e58ec31ba8fbc21879a6b3b07ea5c7",
+          "sha256": "9833fef6e2fce18f127665195cae7fc10abfe2c72ab57b148518a9cd50a1bf3a",
+          "sha1": "c2347ba86245599145b5ed8b66f40382f77fb78b",
+          "md5": "3f93e920d0a91e6ed7a15585ba0bec4f"
+        }
+      ]
+    }
+  ]
+}

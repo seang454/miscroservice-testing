@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-micrometer-metrics",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-micrometer-observation",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-core",
+          "version": {
+            "requires": "1.16.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-micrometer-metrics-4.0.2.jar",
+          "url": "spring-boot-micrometer-metrics-4.0.2.jar",
+          "size": 239325,
+          "sha512": "1c815f95e531429c785b7da68860230c58cc9714f4cf4bd6af1a3a8e5457aedb31b5d5b7352b112d66de298eac2870dfc314d20f3b4f5827cc5a804fbce7a451",
+          "sha256": "84bf5f6ec7062f75382c0799ea42c3851f91a8b523d652fd1b30ad98c044b33f",
+          "sha1": "c5dec0508c303a8b0f024bfcc4d2a7d0036d8d74",
+          "md5": "56ac1c046a7b40cafd24a4c900b4c7b4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-micrometer-observation",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-core",
+          "version": {
+            "requires": "1.16.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-micrometer-metrics-4.0.2.jar",
+          "url": "spring-boot-micrometer-metrics-4.0.2.jar",
+          "size": 239325,
+          "sha512": "1c815f95e531429c785b7da68860230c58cc9714f4cf4bd6af1a3a8e5457aedb31b5d5b7352b112d66de298eac2870dfc314d20f3b4f5827cc5a804fbce7a451",
+          "sha256": "84bf5f6ec7062f75382c0799ea42c3851f91a8b523d652fd1b30ad98c044b33f",
+          "sha1": "c5dec0508c303a8b0f024bfcc4d2a7d0036d8d74",
+          "md5": "56ac1c046a7b40cafd24a4c900b4c7b4"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-micrometer-metrics-4.0.2-javadoc.jar",
+          "url": "spring-boot-micrometer-metrics-4.0.2-javadoc.jar",
+          "size": 525878,
+          "sha512": "598f06d48c11b7075d03d15d3ed449b46eb4a3a521aebd726375a202d63c557bcf253920f7304b7ac03cb8cdb918739cc1ff8bb7394775c5a3f8dd860f8af67c",
+          "sha256": "dc5588336a7298652eccf00d8ed714c6f6cc2e022d4da3cf68e037005689cc0f",
+          "sha1": "2bc40f9342f53203152bfb509b725d7dea8b428c",
+          "md5": "27ef2098009a1cbbe3affde7315e93fc"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-micrometer-metrics-4.0.2-sources.jar",
+          "url": "spring-boot-micrometer-metrics-4.0.2-sources.jar",
+          "size": 166338,
+          "sha512": "ae5e186d1a51e1486f5a5d43eca31cd26c129bb899d9785a98d8193c81ddedc9ad7c4e26018b89116561592577e514cf623a029302ca44c9079e5a6121e9aa9f",
+          "sha256": "4581a4a37010fc0e557a92ef326e384e9a3c061c2f6ffb363f0ac17f23c19219",
+          "sha1": "961b9256b842f458226c43463158eb9ea09ecd3b",
+          "md5": "50c37fddfcb8095f886d0dd7f57276b4"
+        }
+      ]
+    }
+  ]
+}

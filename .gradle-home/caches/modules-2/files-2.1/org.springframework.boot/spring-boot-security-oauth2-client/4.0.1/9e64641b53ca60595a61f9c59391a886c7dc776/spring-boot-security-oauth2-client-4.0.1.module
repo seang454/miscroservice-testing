@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-security-oauth2-client",
+    "version": "4.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-client",
+          "version": {
+            "requires": "7.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-security-oauth2-client-4.0.1.jar",
+          "url": "spring-boot-security-oauth2-client-4.0.1.jar",
+          "size": 36003,
+          "sha512": "536797a87fbfba39d533ce32a437be0a1f025a1b5bcedc4c5657a83c3b49e9c038e9878416be952cf1ac881aad0b979de7a3593d168611a71b2e06c87d4f64b8",
+          "sha256": "6bb18b895fc0408ee72652fea116b90f104058e993c8674c4ca478210941b96d",
+          "sha1": "d31d251847765a6fcd82f5a5fa056f31e37ba339",
+          "md5": "02def82c5104b43e8f669ee4d45045bd"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-security",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-client",
+          "version": {
+            "requires": "7.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-security-oauth2-client-4.0.1.jar",
+          "url": "spring-boot-security-oauth2-client-4.0.1.jar",
+          "size": 36003,
+          "sha512": "536797a87fbfba39d533ce32a437be0a1f025a1b5bcedc4c5657a83c3b49e9c038e9878416be952cf1ac881aad0b979de7a3593d168611a71b2e06c87d4f64b8",
+          "sha256": "6bb18b895fc0408ee72652fea116b90f104058e993c8674c4ca478210941b96d",
+          "sha1": "d31d251847765a6fcd82f5a5fa056f31e37ba339",
+          "md5": "02def82c5104b43e8f669ee4d45045bd"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-security-oauth2-client-4.0.1-javadoc.jar",
+          "url": "spring-boot-security-oauth2-client-4.0.1-javadoc.jar",
+          "size": 142274,
+          "sha512": "f4db13dce96c1d8acb6ca3b24864fef000a23288ff5c22c4d02af7a87a97b6b3a5f961c2b7654d346ea3c22c3ad0881bff16437a24911e578c18614114d8dfc8",
+          "sha256": "e2b6e822d14a636172645a5791b9ec7780f0a538aa8d189ac1d107858fcb9961",
+          "sha1": "e97ebf7b86be74ba43e99c1a8b6e5a4b5555a79a",
+          "md5": "ca8a7981225eaa8531742927051ebc70"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-security-oauth2-client-4.0.1-sources.jar",
+          "url": "spring-boot-security-oauth2-client-4.0.1-sources.jar",
+          "size": 23809,
+          "sha512": "9fbdec24c61c47b15c9ea4135a9873e35fd0e7fabe1738f32c7cdfc77d1473cb9444f55565aad601da84f50e8124a5c012b4447feb8722620d61ef71939b2b76",
+          "sha256": "d91a3f18634ce2835c7c8f1e1ac621765c29ac5de4d57ff99992fc1245f21693",
+          "sha1": "a9aff4eb3fd7b74e1ca4f9cdc94694cfefb6ff90",
+          "md5": "076abfc04e15634eb76b31a7f7f96492"
+        }
+      ]
+    }
+  ]
+}

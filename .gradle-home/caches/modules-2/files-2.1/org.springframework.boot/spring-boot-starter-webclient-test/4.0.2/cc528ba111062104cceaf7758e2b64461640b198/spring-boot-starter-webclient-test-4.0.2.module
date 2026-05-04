@@ -1,0 +1,174 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-webclient-test",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jackson-test",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-test",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-webclient",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-webclient-test",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-test",
+          "version": {
+            "requires": "3.8.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-webclient-test-4.0.2.jar",
+          "url": "spring-boot-starter-webclient-test-4.0.2.jar",
+          "size": 2043,
+          "sha512": "70b7680a11353678f5df404fcd458fcb53ed5262bd82f88321ec04b27ba76721e5271a8ae5a1d152cc3cefdb60d102d35fab4c5d62344f3d2082ef0971c31f4a",
+          "sha256": "37338a7575f6dd460f85fc0572f3c08492d1be4c2760120840978c128a8fedad",
+          "sha1": "05dc4045f5768dbfb404cb3b95f3d77ec69dc778",
+          "md5": "9c11a580e7af79fdb4e89eae129c87a9"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jackson-test",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-test",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-webclient",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-webclient-test",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-test",
+          "version": {
+            "requires": "3.8.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-webclient-test-4.0.2.jar",
+          "url": "spring-boot-starter-webclient-test-4.0.2.jar",
+          "size": 2043,
+          "sha512": "70b7680a11353678f5df404fcd458fcb53ed5262bd82f88321ec04b27ba76721e5271a8ae5a1d152cc3cefdb60d102d35fab4c5d62344f3d2082ef0971c31f4a",
+          "sha256": "37338a7575f6dd460f85fc0572f3c08492d1be4c2760120840978c128a8fedad",
+          "sha1": "05dc4045f5768dbfb404cb3b95f3d77ec69dc778",
+          "md5": "9c11a580e7af79fdb4e89eae129c87a9"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-webclient-test-4.0.2-javadoc.jar",
+          "url": "spring-boot-starter-webclient-test-4.0.2-javadoc.jar",
+          "size": 2043,
+          "sha512": "70b7680a11353678f5df404fcd458fcb53ed5262bd82f88321ec04b27ba76721e5271a8ae5a1d152cc3cefdb60d102d35fab4c5d62344f3d2082ef0971c31f4a",
+          "sha256": "37338a7575f6dd460f85fc0572f3c08492d1be4c2760120840978c128a8fedad",
+          "sha1": "05dc4045f5768dbfb404cb3b95f3d77ec69dc778",
+          "md5": "9c11a580e7af79fdb4e89eae129c87a9"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-webclient-test-4.0.2-sources.jar",
+          "url": "spring-boot-starter-webclient-test-4.0.2-sources.jar",
+          "size": 2043,
+          "sha512": "70b7680a11353678f5df404fcd458fcb53ed5262bd82f88321ec04b27ba76721e5271a8ae5a1d152cc3cefdb60d102d35fab4c5d62344f3d2082ef0971c31f4a",
+          "sha256": "37338a7575f6dd460f85fc0572f3c08492d1be4c2760120840978c128a8fedad",
+          "sha1": "05dc4045f5768dbfb404cb3b95f3d77ec69dc778",
+          "md5": "9c11a580e7af79fdb4e89eae129c87a9"
+        }
+      ]
+    }
+  ]
+}

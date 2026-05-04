@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-restclient",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-http-client",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-restclient-4.0.2.jar",
+          "url": "spring-boot-restclient-4.0.2.jar",
+          "size": 41902,
+          "sha512": "517fd2e301ac7412bab6e2dfa6fc68a1b9129a588b0cb08e4182793050bd19f69b5d28f5694a12c6954aebdcdbe2048d1ba9c86897456c45d244db6314a07f46",
+          "sha256": "1f659f8486291498e2ce85bd0b12d1776378f6054440bdd3b7be0192f831fa31",
+          "sha1": "ab116dad9d0566ce9c3be48c127ca05403bb48fe",
+          "md5": "d281f3144737a36f7c4b6bee152fac68"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-http-converter",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-http-client",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-restclient-4.0.2.jar",
+          "url": "spring-boot-restclient-4.0.2.jar",
+          "size": 41902,
+          "sha512": "517fd2e301ac7412bab6e2dfa6fc68a1b9129a588b0cb08e4182793050bd19f69b5d28f5694a12c6954aebdcdbe2048d1ba9c86897456c45d244db6314a07f46",
+          "sha256": "1f659f8486291498e2ce85bd0b12d1776378f6054440bdd3b7be0192f831fa31",
+          "sha1": "ab116dad9d0566ce9c3be48c127ca05403bb48fe",
+          "md5": "d281f3144737a36f7c4b6bee152fac68"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-restclient-4.0.2-javadoc.jar",
+          "url": "spring-boot-restclient-4.0.2-javadoc.jar",
+          "size": 172227,
+          "sha512": "10695d073dadc5521410d93010c87b8c5e26aecaef27baa19a1385c9df7ee0c31fb96fbb044f933a83e3f888af346683dd4a39732262037a90c2c22278c0161b",
+          "sha256": "eeec79380ac3a99cedffe04f822fb530c332cfaa684e1509a12f26d2ae1ce9f7",
+          "sha1": "8df1f562b09d7a25951bdcf6d296aed6ee84bf75",
+          "md5": "d10d9710ae4c44260e0bfe6496534325"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-restclient-4.0.2-sources.jar",
+          "url": "spring-boot-restclient-4.0.2-sources.jar",
+          "size": 36199,
+          "sha512": "b2de0ca4e989ccaaaabd4c8d5ee31c6951bb2226683da0eb9e29cd249ece3f92fb26198b0e3574cab33693e2ca212e5b72fa999d2e4b5a963642cc41c9e0fb62",
+          "sha256": "bc5c9fab63d9e7551d2b0b578f97c54dd41c1131a1b560f3e16d489b2c415ea2",
+          "sha1": "d885b0a5105c74c75010c542e6d54ea45dc12621",
+          "md5": "4fe19ee4af53005aefdbbaac140c4483"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,866 @@
+2026-04-08T01:46:53.354+0700 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonMain] Assuming the daemon was started with following jvm opts: [-XX:MaxMetaspaceSize=384m, -XX:+HeapDumpOnOutOfMemoryError, -Xms256m, -Xmx512m, -Dfile.encoding=UTF-8, -Duser.country=US, -Duser.language=en, -Duser.variant]
+2026-04-08T01:46:53.801+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Ethernet Adapter-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.802+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.803+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Ethernet Adapter-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T01:46:53.804+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.804+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.804+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.804+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter #2-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.805+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.805+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T01:46:53.805+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.805+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter #2-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T01:46:53.806+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.806+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter #2-QoS Packet Scheduler-0000
+2026-04-08T01:46:53.807+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.807+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter-QoS Packet Scheduler-0000
+2026-04-08T01:46:53.807+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.807+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.808+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.808+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter #2-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.809+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.809+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.810+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.810+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T01:46:53.811+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.811+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller-VirtualBox NDIS Light-Weight Filter-0000
+2026-04-08T01:46:53.813+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.813+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller-QoS Packet Scheduler-0000
+2026-04-08T01:46:53.814+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.814+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.815+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.815+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Bluetooth Device (Personal Area Network)-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T01:46:53.815+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.815+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.815+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.816+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T01:46:53.816+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.816+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)-QoS Packet Scheduler-0000
+2026-04-08T01:46:53.816+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.816+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.816+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.816+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T01:46:53.816+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.816+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)-QoS Packet Scheduler-0000
+2026-04-08T01:46:53.817+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.817+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.817+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.817+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T01:46:53.817+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.817+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)-QoS Packet Scheduler-0000
+2026-04-08T01:46:53.817+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.818+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Ethernet Adapter-VirtualBox NDIS Light-Weight Filter-0000
+2026-04-08T01:46:53.818+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.818+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Ethernet Adapter-QoS Packet Scheduler-0000
+2026-04-08T01:46:53.819+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.819+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Ethernet Adapter-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.819+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.819+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Switch Extension Adapter-Hyper-V Virtual Switch Extension Filter-0000
+2026-04-08T01:46:53.820+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.820+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Switch Extension Adapter-Virtual Filtering Platform VMSwitch Extension-0000
+2026-04-08T01:46:53.820+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.820+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VMware Virtual Ethernet Adapter for VMnet1-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T01:46:53.821+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.823+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VMware Virtual Ethernet Adapter for VMnet8-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T01:46:53.824+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.825+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Kernel Debug Network Adapter
+2026-04-08T01:46:53.825+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.825+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller
+2026-04-08T01:46:53.826+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.826+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:30f:6471:a7da:2355%ethernet_32769
+2026-04-08T01:46:53.827+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter
+2026-04-08T01:46:53.827+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.827+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:a098:f695:f507:8507%ethernet_32770
+2026-04-08T01:46:53.829+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.56.1
+2026-04-08T01:46:53.829+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)
+2026-04-08T01:46:53.829+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.829+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)
+2026-04-08T01:46:53.830+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.830+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)
+2026-04-08T01:46:53.830+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.830+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VMware Virtual Ethernet Adapter for VMnet1
+2026-04-08T01:46:53.830+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.830+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:beed:be58:53cf:269%ethernet_32774
+2026-04-08T01:46:53.830+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.127.1
+2026-04-08T01:46:53.831+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VMware Virtual Ethernet Adapter for VMnet8
+2026-04-08T01:46:53.831+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.831+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:1d41:3601:48ae:2d1d%ethernet_32775
+2026-04-08T01:46:53.831+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.42.1
+2026-04-08T01:46:53.831+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Switch Extension Adapter
+2026-04-08T01:46:53.831+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.831+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Hyper-V Virtual Ethernet Adapter
+2026-04-08T01:46:53.832+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.832+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:c37b:75e1:adbc:b3d0%ethernet_32777
+2026-04-08T01:46:53.832+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /172.21.240.1
+2026-04-08T01:46:53.832+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Bluetooth Device (Personal Area Network)
+2026-04-08T01:46:53.832+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.832+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:6ae4:46d6:beaa:f907%ethernet_32778
+2026-04-08T01:46:53.833+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface VirtualBox Host-Only Ethernet Adapter #2
+2026-04-08T01:46:53.833+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.833+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:f173:586c:1eee:caf6%ethernet_32779
+2026-04-08T01:46:53.834+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.33.1
+2026-04-08T01:46:53.834+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (PPPOE)
+2026-04-08T01:46:53.834+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.834+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Software Loopback Interface 1
+2026-04-08T01:46:53.834+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? true
+2026-04-08T01:46:53.834+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /0:0:0:0:0:0:0:1
+2026-04-08T01:46:53.834+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /127.0.0.1
+2026-04-08T01:46:53.835+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.835+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.835+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-Virtual WiFi Filter Driver-0000
+2026-04-08T01:46:53.836+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.836+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-Native WiFi Filter Driver-0000
+2026-04-08T01:46:53.836+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.836+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T01:46:53.837+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.837+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-VirtualBox NDIS Light-Weight Filter-0000
+2026-04-08T01:46:53.837+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.837+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-QoS Packet Scheduler-0000
+2026-04-08T01:46:53.838+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.838+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.838+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.838+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.839+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.839+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-Native WiFi Filter Driver-0000
+2026-04-08T01:46:53.839+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.839+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T01:46:53.840+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.840+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-VirtualBox NDIS Light-Weight Filter-0000
+2026-04-08T01:46:53.841+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.841+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-QoS Packet Scheduler-0000
+2026-04-08T01:46:53.841+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.841+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.841+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.841+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-WFP Native MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.842+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.842+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-Native WiFi Filter Driver-0000
+2026-04-08T01:46:53.842+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.843+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-Npcap Packet Driver (NPCAP)-0000
+2026-04-08T01:46:53.843+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.843+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-VirtualBox NDIS Light-Weight Filter-0000
+2026-04-08T01:46:53.844+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.844+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-QoS Packet Scheduler-0000
+2026-04-08T01:46:53.844+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.844+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-WFP 802.3 MAC Layer LightWeight Filter-0000
+2026-04-08T01:46:53.845+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.845+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Intel(R) Wi-Fi 6E AX211 160MHz
+2026-04-08T01:46:53.846+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.846+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:15a9:5670:15de:58f9%wireless_32768
+2026-04-08T01:46:53.846+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /172.20.10.2
+2026-04-08T01:46:53.846+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter
+2026-04-08T01:46:53.846+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.847+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:e756:cf4f:f0ec:7f42%wireless_32769
+2026-04-08T01:46:53.847+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2
+2026-04-08T01:46:53.847+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.847+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:11c7:ad53:843f:3d3d%wireless_32770
+2026-04-08T01:46:53.847+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Teredo Tunneling Adapter
+2026-04-08T01:46:53.847+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.848+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft IP-HTTPS Platform Adapter
+2026-04-08T01:46:53.848+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.848+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft 6to4 Adapter
+2026-04-08T01:46:53.848+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.848+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (SSTP)
+2026-04-08T01:46:53.848+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.848+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IKEv2)
+2026-04-08T01:46:53.848+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.849+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (L2TP)
+2026-04-08T01:46:53.849+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:53.849+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (PPTP)
+2026-04-08T01:46:53.849+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-04-08T01:46:54.009+0700 [DEBUG] [org.gradle.internal.nativeintegration.services.NativeServices] Native-platform posix files integration is not available. Continuing with fallback.
+2026-04-08T01:46:54.055+0700 [INFO] [org.gradle.launcher.daemon.server.Daemon] start() called on daemon - DefaultDaemonContext[uid=ffe3a21f-05c1-49bd-937a-bf4d45f27d39,javaHome=C:\Program Files\Java\jdk-21,javaVersion=21,javaVendor=Oracle Corporation,daemonRegistryDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\daemon,pid=58144,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2026-04-08T01:46:54.203+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Listening on [ffba00c4-3642-4cb3-bcd1-d3bc7c679694 port:64165, addresses:[localhost/127.0.0.1]].
+2026-04-08T01:46:54.269+0700 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] Daemon starting at: Wed Apr 08 01:46:54 ICT 2026, with address: [ffba00c4-3642-4cb3-bcd1-d3bc7c679694 port:64165, addresses:[localhost/127.0.0.1]]
+2026-04-08T01:46:54.269+0700 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertising the daemon address to the clients: [ffba00c4-3642-4cb3-bcd1-d3bc7c679694 port:64165, addresses:[localhost/127.0.0.1]]
+2026-04-08T01:46:54.270+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertised daemon context: DefaultDaemonContext[uid=ffe3a21f-05c1-49bd-937a-bf4d45f27d39,javaHome=C:\Program Files\Java\jdk-21,javaVersion=21,javaVendor=Oracle Corporation,daemonRegistryDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\daemon,pid=58144,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2026-04-08T01:46:54.299+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Storing daemon address: [ffba00c4-3642-4cb3-bcd1-d3bc7c679694 port:64165, addresses:[localhost/127.0.0.1]], context: DefaultDaemonContext[uid=ffe3a21f-05c1-49bd-937a-bf4d45f27d39,javaHome=C:\Program Files\Java\jdk-21,javaVersion=21,javaVendor=Oracle Corporation,daemonRegistryDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\daemon,pid=58144,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2026-04-08T01:46:54.381+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-04-08T01:46:54.385+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-04-08T01:46:54.389+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-04-08T01:46:54.390+0700 [LIFECYCLE] [org.gradle.launcher.daemon.server.Daemon] Daemon server started.
+2026-04-08T01:46:54.392+0700 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonStartupCommunication] Completed writing the daemon greeting. Closing streams...
+2026-04-08T01:46:54.401+0700 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stopOnExpiration() called on daemon
+2026-04-08T01:46:54.403+0700 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] awaitExpiration() called on daemon
+2026-04-08T01:46:54.404+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2026-04-08T01:46:54.446+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:64166 to /127.0.0.1:64165.
+2026-04-08T01:46:54.589+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 44: received class org.gradle.launcher.daemon.protocol.Build
+2026-04-08T01:46:54.589+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 44: Received non-IO message from client: Build{id=55702a15-f8ca-4f9d-bd14-33a7b3dda5a1, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\spring-cloud\iam-service}
+2026-04-08T01:46:54.590+0700 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=55702a15-f8ca-4f9d-bd14-33a7b3dda5a1, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\spring-cloud\iam-service}.
+2026-04-08T01:46:54.590+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=55702a15-f8ca-4f9d-bd14-33a7b3dda5a1, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\spring-cloud\iam-service} with connection: socket connection from /127.0.0.1:64165 to /127.0.0.1:64166.
+2026-04-08T01:46:54.593+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=55702a15-f8ca-4f9d-bd14-33a7b3dda5a1, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\spring-cloud\iam-service}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:64165 to /127.0.0.1:64166] after 0.0074333333333333335 minutes of idle
+2026-04-08T01:46:54.593+0700 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [ffba00c4-3642-4cb3-bcd1-d3bc7c679694 port:64165, addresses:[localhost/127.0.0.1]]
+2026-04-08T01:46:54.594+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [ffba00c4-3642-4cb3-bcd1-d3bc7c679694 port:64165, addresses:[localhost/127.0.0.1]]
+2026-04-08T01:46:54.595+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-04-08T01:46:54.596+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-04-08T01:46:54.596+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-04-08T01:46:54.597+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2026-04-08T01:46:54.597+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2026-04-08T01:46:54.598+0700 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=55702a15-f8ca-4f9d-bd14-33a7b3dda5a1, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\spring-cloud\iam-service}. Dispatching build started information...
+2026-04-08T01:46:54.598+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 46: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@2f8bef00
+2026-04-08T01:46:54.600+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [PATH, USERDOMAIN_ROAMINGPROFILE, NVM_SYMLINK, PROCESSOR_LEVEL, SESSIONNAME, ALLUSERSPROFILE, INTEL_DEV_REDIST, PROCESSOR_ARCHITECTURE, MIC_LD_LIBRARY_PATH, PSModulePath, MVN_HOME, SystemDrive, PT8HOME, ACSvcPort, DIRNAME, USERNAME, ProgramFiles(x86), ACSetupSvcPort, CODEX_MANAGED_BY_NPM, FPS_BROWSER_USER_PROFILE_STRING, APP_HOME, EFC_21888_3789132940, CODEX_SANDBOX_NETWORK_DISABLED, DEFAULT_JVM_OPTS, PATHEXT, DriverData, IntelliJ IDEA Community Edition, ProgramData, ProgramW6432, HOMEPATH, PROCESSOR_IDENTIFIER, ProgramFiles, PUBLIC, windir, ZES_ENABLE_SYSMAN, EFC_21888_1262719628, IGCCSVC_DB, LOCALAPPDATA, ChocolateyLastPathUpdate, USERDOMAIN, FPS_BROWSER_APP_PROFILE_STRING, LOGONSERVER, JAVA_HOME, PROMPT, WebStorm, JETBRAINS_INTELLIJ_COMMAND_END_MARKER, RlsSvcPort, OneDrive, APPDATA, GRADLE_USER_HOME, JAVA_EXE, ChocolateyInstall, CODEX_THREAD_ID, VBOX_MSI_INSTALL_PATH, CommonProgramFiles, OS, COMPUTERNAME, EnableLog, EFC_21888_1592913036, NVM_HOME, PROCESSOR_REVISION, CommonProgramW6432, ComSpec, APP_BASE_NAME, TERMINAL_EMULATOR, PSExecutionPolicyPreference, EFC_21888_2283032206, =D:, SystemRoot, TEMP, HOMEDRIVE, USERPROFILE, TMP, CommonProgramFiles(x86), NUMBER_OF_PROCESSORS, EFC_21888_2775293581]
+2026-04-08T01:46:54.608+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2026-04-08T01:46:54.608+0700 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 58144). The daemon log file: D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\daemon\9.2.1\daemon-58144.out.log
+2026-04-08T01:46:54.609+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.RequestStopIfSingleUsedDaemon] Requesting daemon stop after processing Build{id=55702a15-f8ca-4f9d-bd14-33a7b3dda5a1, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\spring-cloud\iam-service}
+2026-04-08T01:46:54.610+0700 [LIFECYCLE] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Daemon will be stopped at the end of the build 
+2026-04-08T01:46:54.610+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Stop as soon as idle requested. The daemon is busy
+2026-04-08T01:46:54.610+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon stop has been requested. Sleeping until state changes.
+2026-04-08T01:46:54.613+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2026-04-08T01:46:54.614+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=ffe3a21f-05c1-49bd-937a-bf4d45f27d39,javaHome=C:\Program Files\Java\jdk-21,javaVersion=21,javaVendor=Oracle Corporation,daemonRegistryDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\daemon,pid=58144,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-04-08T01:48:03.664+07:00  INFO 40820 --- [iam-service] [ionShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application IAM-SERVICE with eureka with status DOWN
+2026-04-08T01:48:03.667+07:00  INFO 40820 --- [iam-service] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-08T01:48:03.673+07:00  INFO 40820 --- [iam-service] [foReplicator-%d] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=I/O error on POST request for "http://localhost:8761/eureka/apps/IAM-SERVICE": Connect to http://localhost:8761 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on POST request for "http://localhost:8761/eureka/apps/IAM-SERVICE": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.createResourceAccessException(DefaultRestClient.java:763)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchangeInternal(DefaultRestClient.java:615)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchange(DefaultRestClient.java:567)
+	at org.springframework.web.client.RestClient$RequestHeadersSpec.exchange(RestClient.java:750)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.executeAndExtract(DefaultRestClient.java:896)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.toBodilessEntity(DefaultRestClient.java:860)
+	at org.springframework.cloud.netflix.eureka.http.RestClientEurekaHttpClient.register(RestClientEurekaHttpClient.java:64)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:215)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:151)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:87)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:80)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeWithRequest(AbstractBufferingClientHttpRequest.java:89)
+	at org.springframework.http.client.InterceptingClientHttpRequest$EndOfChainRequestExecution.execute(InterceptingClientHttpRequest.java:102)
+	at org.springframework.cloud.netflix.eureka.http.RestClientTransportClientFactory.lambda$newClient$2(RestClientTransportClientFactory.java:98)
+	at org.springframework.http.client.ClientHttpRequestInterceptor.lambda$apply$0(ClientHttpRequestInterceptor.java:89)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:73)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:50)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:80)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchangeInternal(DefaultRestClient.java:609)
+	... 24 more
+
+2026-04-08T01:48:03.673+07:00  WARN 40820 --- [iam-service] [foReplicator-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on POST request for "http://localhost:8761/eureka/apps/IAM-SERVICE": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+2026-04-08T01:48:03.673+07:00  WARN 40820 --- [iam-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IAM-SERVICE/localhost:iam-service:9090 - registration failed Cannot execute request on any known server
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105) ~[eureka-client-2.0.5.jar:2.0.5]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+Hibernate: 
+    set client_min_messages = WARNING
+2026-04-08T01:48:03.678+07:00  WARN 40820 --- [iam-service] [foReplicator-%d] c.n.discovery.InstanceInfoReplicator     : There was a problem with the instance info replicator
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105) ~[eureka-client-2.0.5.jar:2.0.5]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+Hibernate: 
+    alter table if exists roles_permissions 
+       drop constraint if exists FKbx9r9uw77p58gsq4mus0mec0o
+Hibernate: 
+    alter table if exists roles_permissions 
+       drop constraint if exists FKqi9odri6c1o81vjox54eedwyh
+Hibernate: 
+    alter table if exists users_permissions 
+       drop constraint if exists FKratfh9vckun1eq8dktpbmdbsj
+Hibernate: 
+    alter table if exists users_permissions 
+       drop constraint if exists FK69cfatgplsb0u6rxkfn14fv5b
+Hibernate: 
+    alter table if exists users_roles 
+       drop constraint if exists FKj6m8fwv7oqv74fcehir1a9ffy
+Hibernate: 
+    alter table if exists users_roles 
+       drop constraint if exists FK2o0jvgh89lemvvo17cbqvdxaa
+Hibernate: 
+    drop table if exists authorization_consents cascade
+Hibernate: 
+    drop table if exists authorizations cascade
+Hibernate: 
+    drop table if exists clients cascade
+Hibernate: 
+    drop table if exists permissions cascade
+Hibernate: 
+    drop table if exists roles cascade
+Hibernate: 
+    drop table if exists roles_permissions cascade
+Hibernate: 
+    drop table if exists users cascade
+Hibernate: 
+    drop table if exists users_permissions cascade
+Hibernate: 
+    drop table if exists users_roles cascade
+2026-04-08T01:48:03.751+07:00  INFO 40820 --- [iam-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-08T01:48:03.755+07:00  INFO 40820 --- [iam-service] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-08T01:48:03.755+07:00  INFO 40820 --- [iam-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-04-08T01:48:06.766+07:00  INFO 40820 --- [iam-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-04-08T01:48:06.773+07:00  INFO 40820 --- [iam-service] [ionShutdownHook] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=I/O error on DELETE request for "http://localhost:8761/eureka/apps/IAM-SERVICE/localhost:iam-service:9090": Connect to http://localhost:8761 failed: Connection refused: getsockopt stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on DELETE request for "http://localhost:8761/eureka/apps/IAM-SERVICE/localhost:iam-service:9090": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.createResourceAccessException(DefaultRestClient.java:763)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchangeInternal(DefaultRestClient.java:615)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchange(DefaultRestClient.java:567)
+	at org.springframework.web.client.RestClient$RequestHeadersSpec.exchange(RestClient.java:750)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.executeAndExtract(DefaultRestClient.java:896)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.toBodilessEntity(DefaultRestClient.java:860)
+	at org.springframework.cloud.netflix.eureka.http.RestClientEurekaHttpClient.cancel(RestClientEurekaHttpClient.java:73)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:919)
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:900)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:453)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:411)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:237)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:200)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:193)
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:387)
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:134)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:209)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:795)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:745)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1500)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:704)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1493)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1225)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1186)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1132)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:147)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:116)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 failed: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:215)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:497)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:195)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:151)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:87)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:80)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeWithRequest(AbstractBufferingClientHttpRequest.java:89)
+	at org.springframework.http.client.InterceptingClientHttpRequest$EndOfChainRequestExecution.execute(InterceptingClientHttpRequest.java:102)
+	at org.springframework.cloud.netflix.eureka.http.RestClientTransportClientFactory.lambda$newClient$2(RestClientTransportClientFactory.java:98)
+	at org.springframework.http.client.ClientHttpRequestInterceptor.lambda$apply$0(ClientHttpRequestInterceptor.java:89)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:73)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:50)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:80)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchangeInternal(DefaultRestClient.java:609)
+	... 39 more
+
+2026-04-08T01:48:06.774+07:00  WARN 40820 --- [iam-service] [ionShutdownHook] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on DELETE request for "http://localhost:8761/eureka/apps/IAM-SERVICE/localhost:iam-service:9090": Connect to http://localhost:8761 failed: Connection refused: getsockopt
+2026-04-08T01:48:06.774+07:00 ERROR 40820 --- [iam-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IAM-SERVICE/localhost:iam-service:9090 - de-registration failedCannot execute request on any known server
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:919) ~[eureka-client-2.0.5.jar:2.0.5]
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:900) ~[eureka-client-2.0.5.jar:2.0.5]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:453) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:411) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:237) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:200) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:193) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:387) ~[spring-cloud-context-5.0.0.jar:5.0.0]
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:134) ~[spring-cloud-context-5.0.0.jar:5.0.0]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:209) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:795) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:745) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1500) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:704) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1493) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1225) ~[spring-context-7.0.2.jar:7.0.2]
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1186) ~[spring-context-7.0.2.jar:7.0.2]
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1132) ~[spring-context-7.0.2.jar:7.0.2]
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:147) ~[spring-boot-4.0.1.jar:4.0.1]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[na:na]
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:116) ~[spring-boot-4.0.1.jar:4.0.1]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-04-08T01:48:06.776+07:00  INFO 40820 --- [iam-service] [ionShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+
+BUILD SUCCESSFUL in 1m 18s
+4 actionable tasks: 2 executed, 2 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.2.1/userguide/configuration_cache_enabling.html
+2026-04-08T01:48:07.374+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has finished executing the build.
+2026-04-08T01:48:07.394+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon stop has been requested. Sleeping until state changes.
+2026-04-08T01:48:07.394+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=55702a15-f8ca-4f9d-bd14-33a7b3dda5a1, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\spring-cloud\iam-service}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:64165 to /127.0.0.1:64166]. Result org.gradle.launcher.daemon.server.DaemonStateCoordinator@32191f82 with state StopRequested
+2026-04-08T01:48:07.396+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=55702a15-f8ca-4f9d-bd14-33a7b3dda5a1, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\spring-cloud\iam-service}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:64165 to /127.0.0.1:64166]
+2026-04-08T01:48:07.396+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2026-04-08T01:48:07.397+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Marking daemon stopped due to command completed and stop requested. The daemon is not running a build
+2026-04-08T01:48:07.397+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon has stopped.
+2026-04-08T01:48:07.399+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ReturnResult] Daemon is dispatching the build result: Success[value=org.gradle.launcher.exec.BuildActionResult@49d96b22]
+2026-04-08T01:48:07.401+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 43: dispatching Success[value=org.gradle.launcher.exec.BuildActionResult@49d96b22]
+2026-04-08T01:48:07.401+0700 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stop() called on daemon
+2026-04-08T01:48:07.402+0700 [INFO] [org.gradle.launcher.daemon.server.Daemon] Stop requested. Daemon is removing its presence from the registry...
+2026-04-08T01:48:07.402+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Removing our presence to clients, eg. removing this address from the registry: [ffba00c4-3642-4cb3-bcd1-d3bc7c679694 port:64165, addresses:[localhost/127.0.0.1]]
+2026-04-08T01:48:07.402+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [ffba00c4-3642-4cb3-bcd1-d3bc7c679694 port:64165, addresses:[localhost/127.0.0.1]]
+2026-04-08T01:48:07.405+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 44: received class org.gradle.launcher.daemon.protocol.CloseInput
+2026-04-08T01:48:07.405+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 44: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@1ebc6fd4
+2026-04-08T01:48:07.405+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 44: received class org.gradle.launcher.daemon.protocol.Finished
+2026-04-08T01:48:07.405+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 44: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@78f2cd16
+2026-04-08T01:48:07.410+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-04-08T01:48:07.410+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-04-08T01:48:07.411+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-04-08T01:48:07.411+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.CleanUpVirtualFileSystemAfterBuild] Cleaning virtual file system after build finished
+2026-04-08T01:48:07.411+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Address removed from registry.
+2026-04-08T01:48:07.413+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=55702a15-f8ca-4f9d-bd14-33a7b3dda5a1, currentDir=D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\spring-cloud\iam-service}
+2026-04-08T01:48:07.413+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@78f2cd16
+2026-04-08T01:48:07.413+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 43: stopping connection
+2026-04-08T01:48:07.416+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2026-04-08T01:48:07.416+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 44: received null
+2026-04-08T01:48:07.416+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 44: Received end-of-input from client.
+2026-04-08T01:48:07.417+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 43: stopping connection
+2026-04-08T01:48:07.418+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for jars (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\jars-9)
+2026-04-08T01:48:07.418+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on jars (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\jars-9).
+2026-04-08T01:48:07.419+0700 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] jars (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\jars-9) has last been fully cleaned up 0 hours ago
+2026-04-08T01:48:07.419+0700 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for jars (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\jars-9) as it is not yet due
+2026-04-08T01:48:07.419+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for file content cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\fileContent)
+2026-04-08T01:48:07.419+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on file content cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\fileContent).
+2026-04-08T01:48:07.420+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Closing VFS, dropping state
+2026-04-08T01:48:07.458+0700 [DEBUG] [org.gradle.cache.internal.DefaultCacheCoordinator] Cache Generated Gradle JARs cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\generated-gradle-jars) was closed 0 times.
+2026-04-08T01:48:07.458+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for artifact cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\modules-2)
+2026-04-08T01:48:07.458+0700 [DEBUG] [org.gradle.internal.watch.registry.impl.DefaultFileWatcherRegistry] Finished listening to file system change events
+2026-04-08T01:48:07.458+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-artifact.bin (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\modules-2\metadata-2.107\module-artifact.bin)
+2026-04-08T01:48:07.459+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-metadata.bin (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\modules-2\metadata-2.107\module-metadata.bin)
+2026-04-08T01:48:07.459+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache resource-at-url.bin (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\modules-2\metadata-2.107\resource-at-url.bin)
+2026-04-08T01:48:07.459+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on artifact cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\modules-2).
+2026-04-08T01:48:07.460+0700 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] artifact cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\modules-2) has last been fully cleaned up 0 hours ago
+2026-04-08T01:48:07.460+0700 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for artifact cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\modules-2) as it is not yet due
+2026-04-08T01:48:07.460+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 96eedac45bfb4c6c0848f932836accdb (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\groovy-dsl\96eedac45bfb4c6c0848f932836accdb)
+2026-04-08T01:48:07.460+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 96eedac45bfb4c6c0848f932836accdb (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\groovy-dsl\96eedac45bfb4c6c0848f932836accdb).
+2026-04-08T01:48:07.460+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 5abd02190d9bbea2b3859fd5c6bd0936 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\groovy-dsl\5abd02190d9bbea2b3859fd5c6bd0936)
+2026-04-08T01:48:07.461+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 5abd02190d9bbea2b3859fd5c6bd0936 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\groovy-dsl\5abd02190d9bbea2b3859fd5c6bd0936).
+2026-04-08T01:48:07.461+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 599dfa05796ed57c651b3822536b01ab (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\groovy-dsl\599dfa05796ed57c651b3822536b01ab)
+2026-04-08T01:48:07.461+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 599dfa05796ed57c651b3822536b01ab (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\groovy-dsl\599dfa05796ed57c651b3822536b01ab).
+2026-04-08T01:48:07.461+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 49ec20c8a0b3dd1b7d0f786c8e882211 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\groovy-dsl\49ec20c8a0b3dd1b7d0f786c8e882211)
+2026-04-08T01:48:07.461+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 49ec20c8a0b3dd1b7d0f786c8e882211 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\groovy-dsl\49ec20c8a0b3dd1b7d0f786c8e882211).
+2026-04-08T01:48:07.462+0700 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] groovy-dsl (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\groovy-dsl) has last been fully cleaned up 0 hours ago
+2026-04-08T01:48:07.462+0700 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for groovy-dsl (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\groovy-dsl) as it is not yet due
+2026-04-08T01:48:07.462+0700 [DEBUG] [org.gradle.cache.internal.DefaultCacheCoordinator] Cache groovy-dsl (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\groovy-dsl) was closed 0 times.
+2026-04-08T01:48:07.462+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory cfb3bbb33edc19b4dbc263a278191236 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\cfb3bbb33edc19b4dbc263a278191236)
+2026-04-08T01:48:07.462+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory cfb3bbb33edc19b4dbc263a278191236 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\cfb3bbb33edc19b4dbc263a278191236).
+2026-04-08T01:48:07.463+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 33ae94491f49e11167ed315b548e4516 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\33ae94491f49e11167ed315b548e4516)
+2026-04-08T01:48:07.463+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 33ae94491f49e11167ed315b548e4516 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\33ae94491f49e11167ed315b548e4516).
+2026-04-08T01:48:07.464+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory f5cbb686285bbfcac98ee657692970eb (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f5cbb686285bbfcac98ee657692970eb)
+2026-04-08T01:48:07.464+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory f5cbb686285bbfcac98ee657692970eb (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f5cbb686285bbfcac98ee657692970eb).
+2026-04-08T01:48:07.464+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory b80f682acbf2e7645412278a4b0248c2 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\b80f682acbf2e7645412278a4b0248c2)
+2026-04-08T01:48:07.465+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory b80f682acbf2e7645412278a4b0248c2 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\b80f682acbf2e7645412278a4b0248c2).
+2026-04-08T01:48:07.465+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory d28200e19e31704f81f22b8ddb0d7494 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d28200e19e31704f81f22b8ddb0d7494)
+2026-04-08T01:48:07.466+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory d28200e19e31704f81f22b8ddb0d7494 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d28200e19e31704f81f22b8ddb0d7494).
+2026-04-08T01:48:07.466+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 796873aeb704451039fb0aaa3342fb21 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\796873aeb704451039fb0aaa3342fb21)
+2026-04-08T01:48:07.466+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 796873aeb704451039fb0aaa3342fb21 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\796873aeb704451039fb0aaa3342fb21).
+2026-04-08T01:48:07.467+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 4c46e2653d41f77807b010c3e8f75d22 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\4c46e2653d41f77807b010c3e8f75d22)
+2026-04-08T01:48:07.467+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 4c46e2653d41f77807b010c3e8f75d22 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\4c46e2653d41f77807b010c3e8f75d22).
+2026-04-08T01:48:07.467+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 59b79400fb454e0394c2a9f197df1667 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\59b79400fb454e0394c2a9f197df1667)
+2026-04-08T01:48:07.468+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 59b79400fb454e0394c2a9f197df1667 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\59b79400fb454e0394c2a9f197df1667).
+2026-04-08T01:48:07.468+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 8006a446eab759ebcf0370697fbc9f9e (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\8006a446eab759ebcf0370697fbc9f9e)
+2026-04-08T01:48:07.468+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 8006a446eab759ebcf0370697fbc9f9e (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\8006a446eab759ebcf0370697fbc9f9e).
+2026-04-08T01:48:07.468+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 7e55acf2886d873358884ba19bcd5135 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\7e55acf2886d873358884ba19bcd5135)
+2026-04-08T01:48:07.468+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 7e55acf2886d873358884ba19bcd5135 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\7e55acf2886d873358884ba19bcd5135).
+2026-04-08T01:48:07.469+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 3cdfa163475514d49706293c09c46251 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\3cdfa163475514d49706293c09c46251)
+2026-04-08T01:48:07.469+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 3cdfa163475514d49706293c09c46251 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\3cdfa163475514d49706293c09c46251).
+2026-04-08T01:48:07.469+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 253d1aa75942a3f56beae4dfa66ce5e7 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\253d1aa75942a3f56beae4dfa66ce5e7)
+2026-04-08T01:48:07.469+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 253d1aa75942a3f56beae4dfa66ce5e7 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\253d1aa75942a3f56beae4dfa66ce5e7).
+2026-04-08T01:48:07.470+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 2497a39bade399ffa7ae883d3c67c9fa (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\2497a39bade399ffa7ae883d3c67c9fa)
+2026-04-08T01:48:07.470+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 2497a39bade399ffa7ae883d3c67c9fa (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\2497a39bade399ffa7ae883d3c67c9fa).
+2026-04-08T01:48:07.470+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 3a22356cf4af02efb98367d5f0d03d54 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\3a22356cf4af02efb98367d5f0d03d54)
+2026-04-08T01:48:07.470+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 3a22356cf4af02efb98367d5f0d03d54 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\3a22356cf4af02efb98367d5f0d03d54).
+2026-04-08T01:48:07.470+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory f2278c11b2ab296655b076e0c54a16da (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f2278c11b2ab296655b076e0c54a16da)
+2026-04-08T01:48:07.471+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory f2278c11b2ab296655b076e0c54a16da (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f2278c11b2ab296655b076e0c54a16da).
+2026-04-08T01:48:07.471+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 6423750edfb562c8416f60cbab0bf1f1 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\6423750edfb562c8416f60cbab0bf1f1)
+2026-04-08T01:48:07.471+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 6423750edfb562c8416f60cbab0bf1f1 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\6423750edfb562c8416f60cbab0bf1f1).
+2026-04-08T01:48:07.471+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 78dab6fca0c5cb58079903a4e0567c3a (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\78dab6fca0c5cb58079903a4e0567c3a)
+2026-04-08T01:48:07.471+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 78dab6fca0c5cb58079903a4e0567c3a (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\78dab6fca0c5cb58079903a4e0567c3a).
+2026-04-08T01:48:07.471+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory d334eed21011fe4f1bcaf4bf17ed6b03 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d334eed21011fe4f1bcaf4bf17ed6b03)
+2026-04-08T01:48:07.472+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory d334eed21011fe4f1bcaf4bf17ed6b03 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d334eed21011fe4f1bcaf4bf17ed6b03).
+2026-04-08T01:48:07.472+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory eee37aee3efac8528ecf320d9e3daa67 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\eee37aee3efac8528ecf320d9e3daa67)
+2026-04-08T01:48:07.472+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory eee37aee3efac8528ecf320d9e3daa67 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\eee37aee3efac8528ecf320d9e3daa67).
+2026-04-08T01:48:07.472+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 6fafb2650d1cc576003ec35e7ea3fae6 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\6fafb2650d1cc576003ec35e7ea3fae6)
+2026-04-08T01:48:07.472+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 6fafb2650d1cc576003ec35e7ea3fae6 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\6fafb2650d1cc576003ec35e7ea3fae6).
+2026-04-08T01:48:07.472+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory ad39242c67a966a0194171e4783fd27b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ad39242c67a966a0194171e4783fd27b)
+2026-04-08T01:48:07.472+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory ad39242c67a966a0194171e4783fd27b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ad39242c67a966a0194171e4783fd27b).
+2026-04-08T01:48:07.473+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory dc49050d55b80230bcd2437d1cbda8e1 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\dc49050d55b80230bcd2437d1cbda8e1)
+2026-04-08T01:48:07.473+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory dc49050d55b80230bcd2437d1cbda8e1 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\dc49050d55b80230bcd2437d1cbda8e1).
+2026-04-08T01:48:07.473+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 0d89f4371d424db23b9f368b5608ccdc (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\0d89f4371d424db23b9f368b5608ccdc)
+2026-04-08T01:48:07.473+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 0d89f4371d424db23b9f368b5608ccdc (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\0d89f4371d424db23b9f368b5608ccdc).
+2026-04-08T01:48:07.473+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory fa5321bdaf4696e8fe17897090c7e3a2 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\fa5321bdaf4696e8fe17897090c7e3a2)
+2026-04-08T01:48:07.473+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory fa5321bdaf4696e8fe17897090c7e3a2 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\fa5321bdaf4696e8fe17897090c7e3a2).
+2026-04-08T01:48:07.474+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 4146f34e7238434afdcf62feeeaabe6c (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\4146f34e7238434afdcf62feeeaabe6c)
+2026-04-08T01:48:07.474+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 4146f34e7238434afdcf62feeeaabe6c (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\4146f34e7238434afdcf62feeeaabe6c).
+2026-04-08T01:48:07.474+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 8dddd9e089043044177eb3f567cfd89e (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\8dddd9e089043044177eb3f567cfd89e)
+2026-04-08T01:48:07.474+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 8dddd9e089043044177eb3f567cfd89e (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\8dddd9e089043044177eb3f567cfd89e).
+2026-04-08T01:48:07.474+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory cde981663b496e9ce42a49375041c938 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\cde981663b496e9ce42a49375041c938)
+2026-04-08T01:48:07.474+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory cde981663b496e9ce42a49375041c938 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\cde981663b496e9ce42a49375041c938).
+2026-04-08T01:48:07.475+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 11344a6386ba70a07f0a9c9c9da1aa2f (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\11344a6386ba70a07f0a9c9c9da1aa2f)
+2026-04-08T01:48:07.475+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 11344a6386ba70a07f0a9c9c9da1aa2f (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\11344a6386ba70a07f0a9c9c9da1aa2f).
+2026-04-08T01:48:07.475+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 02fbc5ec96c41001697e3b8d01afd61d (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\02fbc5ec96c41001697e3b8d01afd61d)
+2026-04-08T01:48:07.475+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 02fbc5ec96c41001697e3b8d01afd61d (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\02fbc5ec96c41001697e3b8d01afd61d).
+2026-04-08T01:48:07.475+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory eff0dd70c861dd77cea17822dbe60531 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\eff0dd70c861dd77cea17822dbe60531)
+2026-04-08T01:48:07.475+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory eff0dd70c861dd77cea17822dbe60531 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\eff0dd70c861dd77cea17822dbe60531).
+2026-04-08T01:48:07.476+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 31e27da056f2acc6eb56f56ff4caff1a (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\31e27da056f2acc6eb56f56ff4caff1a)
+2026-04-08T01:48:07.476+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 31e27da056f2acc6eb56f56ff4caff1a (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\31e27da056f2acc6eb56f56ff4caff1a).
+2026-04-08T01:48:07.476+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 7036fca4f864ec59248b5a2c6e70f3ba (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\7036fca4f864ec59248b5a2c6e70f3ba)
+2026-04-08T01:48:07.476+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 7036fca4f864ec59248b5a2c6e70f3ba (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\7036fca4f864ec59248b5a2c6e70f3ba).
+2026-04-08T01:48:07.476+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 77aa3340da8ee49af35f2cbd47724f2c (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\77aa3340da8ee49af35f2cbd47724f2c)
+2026-04-08T01:48:07.476+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 77aa3340da8ee49af35f2cbd47724f2c (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\77aa3340da8ee49af35f2cbd47724f2c).
+2026-04-08T01:48:07.477+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 673de04f6b9abd438d0846156c481381 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\673de04f6b9abd438d0846156c481381)
+2026-04-08T01:48:07.477+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 673de04f6b9abd438d0846156c481381 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\673de04f6b9abd438d0846156c481381).
+2026-04-08T01:48:07.477+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 42186acc4961d262e08ed2aaba92d714 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\42186acc4961d262e08ed2aaba92d714)
+2026-04-08T01:48:07.477+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 42186acc4961d262e08ed2aaba92d714 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\42186acc4961d262e08ed2aaba92d714).
+2026-04-08T01:48:07.477+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 2d563ab2902f914e2eac5133a2739619 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\2d563ab2902f914e2eac5133a2739619)
+2026-04-08T01:48:07.477+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 2d563ab2902f914e2eac5133a2739619 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\2d563ab2902f914e2eac5133a2739619).
+2026-04-08T01:48:07.478+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 8df2d16ee1243441f1e049e825e103e9 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\8df2d16ee1243441f1e049e825e103e9)
+2026-04-08T01:48:07.478+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 8df2d16ee1243441f1e049e825e103e9 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\8df2d16ee1243441f1e049e825e103e9).
+2026-04-08T01:48:07.478+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 9d2dec3f202c39490bb4185f4307c183 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\9d2dec3f202c39490bb4185f4307c183)
+2026-04-08T01:48:07.478+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 9d2dec3f202c39490bb4185f4307c183 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\9d2dec3f202c39490bb4185f4307c183).
+2026-04-08T01:48:07.478+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory ed23594558c5aa8fec66b2c24809940a (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ed23594558c5aa8fec66b2c24809940a)
+2026-04-08T01:48:07.478+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory ed23594558c5aa8fec66b2c24809940a (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ed23594558c5aa8fec66b2c24809940a).
+2026-04-08T01:48:07.478+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 029be3e1693f392ec4ff60bbb13bc83b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\029be3e1693f392ec4ff60bbb13bc83b)
+2026-04-08T01:48:07.478+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 029be3e1693f392ec4ff60bbb13bc83b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\029be3e1693f392ec4ff60bbb13bc83b).
+2026-04-08T01:48:07.479+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory c0d7249057911743f5f3abebb47aa6fd (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\c0d7249057911743f5f3abebb47aa6fd)
+2026-04-08T01:48:07.479+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory c0d7249057911743f5f3abebb47aa6fd (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\c0d7249057911743f5f3abebb47aa6fd).
+2026-04-08T01:48:07.479+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 20b43934f78ec9951828a2d72687e848 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\20b43934f78ec9951828a2d72687e848)
+2026-04-08T01:48:07.479+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 20b43934f78ec9951828a2d72687e848 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\20b43934f78ec9951828a2d72687e848).
+2026-04-08T01:48:07.479+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 9f9f96a418f5dcb1da2f9541448297b1 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\9f9f96a418f5dcb1da2f9541448297b1)
+2026-04-08T01:48:07.479+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 9f9f96a418f5dcb1da2f9541448297b1 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\9f9f96a418f5dcb1da2f9541448297b1).
+2026-04-08T01:48:07.479+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory a5764099a2e574040b84d2d767d9ac5d (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\a5764099a2e574040b84d2d767d9ac5d)
+2026-04-08T01:48:07.479+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory a5764099a2e574040b84d2d767d9ac5d (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\a5764099a2e574040b84d2d767d9ac5d).
+2026-04-08T01:48:07.480+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory cbf08186629e096a9bb0ec2c39ff8413 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\cbf08186629e096a9bb0ec2c39ff8413)
+2026-04-08T01:48:07.480+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory cbf08186629e096a9bb0ec2c39ff8413 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\cbf08186629e096a9bb0ec2c39ff8413).
+2026-04-08T01:48:07.480+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 877b7edcd45173e43297933f89b5110c (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\877b7edcd45173e43297933f89b5110c)
+2026-04-08T01:48:07.480+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 877b7edcd45173e43297933f89b5110c (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\877b7edcd45173e43297933f89b5110c).
+2026-04-08T01:48:07.480+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory f6778a67d2d4c348dcbcfbc486e51241 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f6778a67d2d4c348dcbcfbc486e51241)
+2026-04-08T01:48:07.480+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory f6778a67d2d4c348dcbcfbc486e51241 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f6778a67d2d4c348dcbcfbc486e51241).
+2026-04-08T01:48:07.480+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory c5e4c230c6797fcb6c0a44a5975288ba (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\c5e4c230c6797fcb6c0a44a5975288ba)
+2026-04-08T01:48:07.480+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory c5e4c230c6797fcb6c0a44a5975288ba (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\c5e4c230c6797fcb6c0a44a5975288ba).
+2026-04-08T01:48:07.481+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory f0a7e6d1a815dd9f0c49d23cea0391d6 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f0a7e6d1a815dd9f0c49d23cea0391d6)
+2026-04-08T01:48:07.481+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory f0a7e6d1a815dd9f0c49d23cea0391d6 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f0a7e6d1a815dd9f0c49d23cea0391d6).
+2026-04-08T01:48:07.481+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 27272c01e9bdbdd704530615cf41fd47 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\27272c01e9bdbdd704530615cf41fd47)
+2026-04-08T01:48:07.481+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 27272c01e9bdbdd704530615cf41fd47 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\27272c01e9bdbdd704530615cf41fd47).
+2026-04-08T01:48:07.481+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 52ba9ce8ede68a0ce4bf2c3509efd7d6 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\52ba9ce8ede68a0ce4bf2c3509efd7d6)
+2026-04-08T01:48:07.481+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 52ba9ce8ede68a0ce4bf2c3509efd7d6 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\52ba9ce8ede68a0ce4bf2c3509efd7d6).
+2026-04-08T01:48:07.481+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 967dfbc783d9f17ce4e3e17511b30939 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\967dfbc783d9f17ce4e3e17511b30939)
+2026-04-08T01:48:07.481+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 967dfbc783d9f17ce4e3e17511b30939 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\967dfbc783d9f17ce4e3e17511b30939).
+2026-04-08T01:48:07.482+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory f71775576779dceb9adb9283f1af239b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f71775576779dceb9adb9283f1af239b)
+2026-04-08T01:48:07.482+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory f71775576779dceb9adb9283f1af239b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f71775576779dceb9adb9283f1af239b).
+2026-04-08T01:48:07.482+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 484129eef3f047ba4a54308ff274ccea (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\484129eef3f047ba4a54308ff274ccea)
+2026-04-08T01:48:07.482+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 484129eef3f047ba4a54308ff274ccea (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\484129eef3f047ba4a54308ff274ccea).
+2026-04-08T01:48:07.482+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory e9a1fe48ed333dda326c9a68c951332f (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\e9a1fe48ed333dda326c9a68c951332f)
+2026-04-08T01:48:07.482+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory e9a1fe48ed333dda326c9a68c951332f (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\e9a1fe48ed333dda326c9a68c951332f).
+2026-04-08T01:48:07.483+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory b8b2b580b2ec9865ff364d3e4fc3010e (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\b8b2b580b2ec9865ff364d3e4fc3010e)
+2026-04-08T01:48:07.483+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory b8b2b580b2ec9865ff364d3e4fc3010e (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\b8b2b580b2ec9865ff364d3e4fc3010e).
+2026-04-08T01:48:07.483+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory a652bf27fe3982d5aab72b5fddd195f5 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\a652bf27fe3982d5aab72b5fddd195f5)
+2026-04-08T01:48:07.483+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory a652bf27fe3982d5aab72b5fddd195f5 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\a652bf27fe3982d5aab72b5fddd195f5).
+2026-04-08T01:48:07.483+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 31a4eebb08b1eeaacfb709d94c1d79c7 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\31a4eebb08b1eeaacfb709d94c1d79c7)
+2026-04-08T01:48:07.483+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 31a4eebb08b1eeaacfb709d94c1d79c7 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\31a4eebb08b1eeaacfb709d94c1d79c7).
+2026-04-08T01:48:07.483+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory d3cff9d1b744533ffd64ecb298697002 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d3cff9d1b744533ffd64ecb298697002)
+2026-04-08T01:48:07.484+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory d3cff9d1b744533ffd64ecb298697002 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d3cff9d1b744533ffd64ecb298697002).
+2026-04-08T01:48:07.484+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 221ffeba7b8d77b1f6edf899fd5a0b95 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\221ffeba7b8d77b1f6edf899fd5a0b95)
+2026-04-08T01:48:07.484+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 221ffeba7b8d77b1f6edf899fd5a0b95 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\221ffeba7b8d77b1f6edf899fd5a0b95).
+2026-04-08T01:48:07.484+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 5e68216ff21a5e11866c7960ab08f0e4 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\5e68216ff21a5e11866c7960ab08f0e4)
+2026-04-08T01:48:07.484+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 5e68216ff21a5e11866c7960ab08f0e4 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\5e68216ff21a5e11866c7960ab08f0e4).
+2026-04-08T01:48:07.484+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 17ca0b2d34c08e96aba647f3aac2e308 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\17ca0b2d34c08e96aba647f3aac2e308)
+2026-04-08T01:48:07.484+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 17ca0b2d34c08e96aba647f3aac2e308 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\17ca0b2d34c08e96aba647f3aac2e308).
+2026-04-08T01:48:07.485+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 8dd783802696b68e85657aa29fb3cd2e (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\8dd783802696b68e85657aa29fb3cd2e)
+2026-04-08T01:48:07.485+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 8dd783802696b68e85657aa29fb3cd2e (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\8dd783802696b68e85657aa29fb3cd2e).
+2026-04-08T01:48:07.485+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 32e1461bbd2b97c3357cc1f975959ce3 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\32e1461bbd2b97c3357cc1f975959ce3)
+2026-04-08T01:48:07.485+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 32e1461bbd2b97c3357cc1f975959ce3 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\32e1461bbd2b97c3357cc1f975959ce3).
+2026-04-08T01:48:07.485+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 49869b2e7c4a6c153edd65e69c5cb9d2 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\49869b2e7c4a6c153edd65e69c5cb9d2)
+2026-04-08T01:48:07.485+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 49869b2e7c4a6c153edd65e69c5cb9d2 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\49869b2e7c4a6c153edd65e69c5cb9d2).
+2026-04-08T01:48:07.485+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory d1e224a0c54ae3e6c377046772d42585 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d1e224a0c54ae3e6c377046772d42585)
+2026-04-08T01:48:07.486+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory d1e224a0c54ae3e6c377046772d42585 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d1e224a0c54ae3e6c377046772d42585).
+2026-04-08T01:48:07.486+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory e126f6bbeace77cb6c50506a127f00e9 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\e126f6bbeace77cb6c50506a127f00e9)
+2026-04-08T01:48:07.486+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory e126f6bbeace77cb6c50506a127f00e9 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\e126f6bbeace77cb6c50506a127f00e9).
+2026-04-08T01:48:07.486+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory ac814319625d4326d06b858ec1bf9fa5 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ac814319625d4326d06b858ec1bf9fa5)
+2026-04-08T01:48:07.486+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory ac814319625d4326d06b858ec1bf9fa5 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ac814319625d4326d06b858ec1bf9fa5).
+2026-04-08T01:48:07.486+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 9b0c294309c857fb194d778ea8e82abe (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\9b0c294309c857fb194d778ea8e82abe)
+2026-04-08T01:48:07.486+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 9b0c294309c857fb194d778ea8e82abe (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\9b0c294309c857fb194d778ea8e82abe).
+2026-04-08T01:48:07.487+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory b71eb0fcc3fefcbb7efd1916db7f6f4f (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\b71eb0fcc3fefcbb7efd1916db7f6f4f)
+2026-04-08T01:48:07.487+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory b71eb0fcc3fefcbb7efd1916db7f6f4f (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\b71eb0fcc3fefcbb7efd1916db7f6f4f).
+2026-04-08T01:48:07.487+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 3b9033d8fc3ef661e80f31a70b7ca16b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\3b9033d8fc3ef661e80f31a70b7ca16b)
+2026-04-08T01:48:07.487+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 3b9033d8fc3ef661e80f31a70b7ca16b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\3b9033d8fc3ef661e80f31a70b7ca16b).
+2026-04-08T01:48:07.487+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 4dfd3b051149656dda227179ed0eb556 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\4dfd3b051149656dda227179ed0eb556)
+2026-04-08T01:48:07.487+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 4dfd3b051149656dda227179ed0eb556 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\4dfd3b051149656dda227179ed0eb556).
+2026-04-08T01:48:07.487+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 310eba5f8d675ac3f9f2a6707f765644 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\310eba5f8d675ac3f9f2a6707f765644)
+2026-04-08T01:48:07.488+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 310eba5f8d675ac3f9f2a6707f765644 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\310eba5f8d675ac3f9f2a6707f765644).
+2026-04-08T01:48:07.488+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 067daab9c031a8b24288895354ac9d9b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\067daab9c031a8b24288895354ac9d9b)
+2026-04-08T01:48:07.488+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 067daab9c031a8b24288895354ac9d9b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\067daab9c031a8b24288895354ac9d9b).
+2026-04-08T01:48:07.488+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 683433c3f9660a4bfcb302ef18c24b6b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\683433c3f9660a4bfcb302ef18c24b6b)
+2026-04-08T01:48:07.488+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 683433c3f9660a4bfcb302ef18c24b6b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\683433c3f9660a4bfcb302ef18c24b6b).
+2026-04-08T01:48:07.488+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory d7531f208e893f4d02f89a5350410889 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d7531f208e893f4d02f89a5350410889)
+2026-04-08T01:48:07.488+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory d7531f208e893f4d02f89a5350410889 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d7531f208e893f4d02f89a5350410889).
+2026-04-08T01:48:07.489+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory fbd1d12cf32512162382cac992246502 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\fbd1d12cf32512162382cac992246502)
+2026-04-08T01:48:07.489+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory fbd1d12cf32512162382cac992246502 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\fbd1d12cf32512162382cac992246502).
+2026-04-08T01:48:07.489+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 9b3b5504f7e45ef456acdc557b518956 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\9b3b5504f7e45ef456acdc557b518956)
+2026-04-08T01:48:07.489+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 9b3b5504f7e45ef456acdc557b518956 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\9b3b5504f7e45ef456acdc557b518956).
+2026-04-08T01:48:07.489+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 13cc29196005aee00ba6188c547a6ac8 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\13cc29196005aee00ba6188c547a6ac8)
+2026-04-08T01:48:07.489+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 13cc29196005aee00ba6188c547a6ac8 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\13cc29196005aee00ba6188c547a6ac8).
+2026-04-08T01:48:07.489+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 2c5bf81f589b492080b604a6d60cc1b6 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\2c5bf81f589b492080b604a6d60cc1b6)
+2026-04-08T01:48:07.490+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 2c5bf81f589b492080b604a6d60cc1b6 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\2c5bf81f589b492080b604a6d60cc1b6).
+2026-04-08T01:48:07.490+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 1e2ec10240a1fd62c40463e69bd0f1a4 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\1e2ec10240a1fd62c40463e69bd0f1a4)
+2026-04-08T01:48:07.490+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 1e2ec10240a1fd62c40463e69bd0f1a4 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\1e2ec10240a1fd62c40463e69bd0f1a4).
+2026-04-08T01:48:07.490+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 1ea9f751e92e6771a8cffedcc8aab6f6 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\1ea9f751e92e6771a8cffedcc8aab6f6)
+2026-04-08T01:48:07.490+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 1ea9f751e92e6771a8cffedcc8aab6f6 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\1ea9f751e92e6771a8cffedcc8aab6f6).
+2026-04-08T01:48:07.490+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 6ee51086417c9dddc69a556b1de4c3cb (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\6ee51086417c9dddc69a556b1de4c3cb)
+2026-04-08T01:48:07.490+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 6ee51086417c9dddc69a556b1de4c3cb (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\6ee51086417c9dddc69a556b1de4c3cb).
+2026-04-08T01:48:07.491+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 0e74283faec602c66fa460fbd3088550 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\0e74283faec602c66fa460fbd3088550)
+2026-04-08T01:48:07.491+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 0e74283faec602c66fa460fbd3088550 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\0e74283faec602c66fa460fbd3088550).
+2026-04-08T01:48:07.491+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 2dcdac2fe9990872370d8c3d425677ec (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\2dcdac2fe9990872370d8c3d425677ec)
+2026-04-08T01:48:07.491+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 2dcdac2fe9990872370d8c3d425677ec (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\2dcdac2fe9990872370d8c3d425677ec).
+2026-04-08T01:48:07.491+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory b25d4347e747ef32eca7c7071b4c0fb3 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\b25d4347e747ef32eca7c7071b4c0fb3)
+2026-04-08T01:48:07.491+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory b25d4347e747ef32eca7c7071b4c0fb3 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\b25d4347e747ef32eca7c7071b4c0fb3).
+2026-04-08T01:48:07.491+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 1ce68dc41f30d31e7d1ea91824e9d60e (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\1ce68dc41f30d31e7d1ea91824e9d60e)
+2026-04-08T01:48:07.491+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 1ce68dc41f30d31e7d1ea91824e9d60e (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\1ce68dc41f30d31e7d1ea91824e9d60e).
+2026-04-08T01:48:07.492+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 7f0c76f0772abe8908965ee90e70bc63 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\7f0c76f0772abe8908965ee90e70bc63)
+2026-04-08T01:48:07.492+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 7f0c76f0772abe8908965ee90e70bc63 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\7f0c76f0772abe8908965ee90e70bc63).
+2026-04-08T01:48:07.492+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 92ad693a7de2c2d76de1d7b54aac7fc3 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\92ad693a7de2c2d76de1d7b54aac7fc3)
+2026-04-08T01:48:07.492+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 92ad693a7de2c2d76de1d7b54aac7fc3 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\92ad693a7de2c2d76de1d7b54aac7fc3).
+2026-04-08T01:48:07.492+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 4b8ae6c9dd8fb1d89fdb1d3ac0abad33 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\4b8ae6c9dd8fb1d89fdb1d3ac0abad33)
+2026-04-08T01:48:07.492+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 4b8ae6c9dd8fb1d89fdb1d3ac0abad33 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\4b8ae6c9dd8fb1d89fdb1d3ac0abad33).
+2026-04-08T01:48:07.493+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 41edee80972bc063d44be850d0f448cb (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\41edee80972bc063d44be850d0f448cb)
+2026-04-08T01:48:07.493+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 41edee80972bc063d44be850d0f448cb (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\41edee80972bc063d44be850d0f448cb).
+2026-04-08T01:48:07.493+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 3a6582f8b87bf9c10ccb771d15563980 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\3a6582f8b87bf9c10ccb771d15563980)
+2026-04-08T01:48:07.493+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 3a6582f8b87bf9c10ccb771d15563980 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\3a6582f8b87bf9c10ccb771d15563980).
+2026-04-08T01:48:07.493+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 74b027a9a4986eb5c76213817750761a (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\74b027a9a4986eb5c76213817750761a)
+2026-04-08T01:48:07.493+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 74b027a9a4986eb5c76213817750761a (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\74b027a9a4986eb5c76213817750761a).
+2026-04-08T01:48:07.494+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 8f0919f3dbbbff74b87e737c9506d9e3 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\8f0919f3dbbbff74b87e737c9506d9e3)
+2026-04-08T01:48:07.494+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 8f0919f3dbbbff74b87e737c9506d9e3 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\8f0919f3dbbbff74b87e737c9506d9e3).
+2026-04-08T01:48:07.494+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 59e19e59c6ba07a3381c7b03f22c5eed (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\59e19e59c6ba07a3381c7b03f22c5eed)
+2026-04-08T01:48:07.494+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 59e19e59c6ba07a3381c7b03f22c5eed (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\59e19e59c6ba07a3381c7b03f22c5eed).
+2026-04-08T01:48:07.495+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory ca5b50b9789e62c7839381f423a717e0 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ca5b50b9789e62c7839381f423a717e0)
+2026-04-08T01:48:07.495+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory ca5b50b9789e62c7839381f423a717e0 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ca5b50b9789e62c7839381f423a717e0).
+2026-04-08T01:48:07.495+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory a6616dd5c89992fa4bd58697eaecf82b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\a6616dd5c89992fa4bd58697eaecf82b)
+2026-04-08T01:48:07.495+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory a6616dd5c89992fa4bd58697eaecf82b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\a6616dd5c89992fa4bd58697eaecf82b).
+2026-04-08T01:48:07.496+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory da823306f6d56ac53d0e465f34ea0e07 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\da823306f6d56ac53d0e465f34ea0e07)
+2026-04-08T01:48:07.496+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory da823306f6d56ac53d0e465f34ea0e07 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\da823306f6d56ac53d0e465f34ea0e07).
+2026-04-08T01:48:07.496+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory f7107a328a5c9a0956e606dfe541e0f0 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f7107a328a5c9a0956e606dfe541e0f0)
+2026-04-08T01:48:07.496+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory f7107a328a5c9a0956e606dfe541e0f0 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f7107a328a5c9a0956e606dfe541e0f0).
+2026-04-08T01:48:07.497+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 1f9bf06d6b04e889ca5946992f0a3a91 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\1f9bf06d6b04e889ca5946992f0a3a91)
+2026-04-08T01:48:07.497+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 1f9bf06d6b04e889ca5946992f0a3a91 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\1f9bf06d6b04e889ca5946992f0a3a91).
+2026-04-08T01:48:07.497+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory d05f9784715310d843b7420a5dbb2a79 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d05f9784715310d843b7420a5dbb2a79)
+2026-04-08T01:48:07.497+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory d05f9784715310d843b7420a5dbb2a79 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d05f9784715310d843b7420a5dbb2a79).
+2026-04-08T01:48:07.497+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 054cc8675323b4470323f9781f92d58b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\054cc8675323b4470323f9781f92d58b)
+2026-04-08T01:48:07.497+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 054cc8675323b4470323f9781f92d58b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\054cc8675323b4470323f9781f92d58b).
+2026-04-08T01:48:07.498+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 7dcbf6c612bd46281aa34f9c988097e4 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\7dcbf6c612bd46281aa34f9c988097e4)
+2026-04-08T01:48:07.498+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 7dcbf6c612bd46281aa34f9c988097e4 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\7dcbf6c612bd46281aa34f9c988097e4).
+2026-04-08T01:48:07.498+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 69c7932fd04769640fa6f674b3cbf0a0 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\69c7932fd04769640fa6f674b3cbf0a0)
+2026-04-08T01:48:07.498+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 69c7932fd04769640fa6f674b3cbf0a0 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\69c7932fd04769640fa6f674b3cbf0a0).
+2026-04-08T01:48:07.498+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory bc668afb7a1b92f33a990f07b8c71bcf (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\bc668afb7a1b92f33a990f07b8c71bcf)
+2026-04-08T01:48:07.498+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory bc668afb7a1b92f33a990f07b8c71bcf (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\bc668afb7a1b92f33a990f07b8c71bcf).
+2026-04-08T01:48:07.499+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory ce75e3d3dbdbcb0ff636b288702dc2cd (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ce75e3d3dbdbcb0ff636b288702dc2cd)
+2026-04-08T01:48:07.499+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory ce75e3d3dbdbcb0ff636b288702dc2cd (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ce75e3d3dbdbcb0ff636b288702dc2cd).
+2026-04-08T01:48:07.499+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 1db80cf84787406a35a9be311b5fda97 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\1db80cf84787406a35a9be311b5fda97)
+2026-04-08T01:48:07.499+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 1db80cf84787406a35a9be311b5fda97 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\1db80cf84787406a35a9be311b5fda97).
+2026-04-08T01:48:07.499+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory e4d1e7cb895b4a7cdf0a8ae13c8e6ee6 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\e4d1e7cb895b4a7cdf0a8ae13c8e6ee6)
+2026-04-08T01:48:07.499+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory e4d1e7cb895b4a7cdf0a8ae13c8e6ee6 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\e4d1e7cb895b4a7cdf0a8ae13c8e6ee6).
+2026-04-08T01:48:07.500+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory ff5ea5c54dbb1926995776f4d77bf58a (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ff5ea5c54dbb1926995776f4d77bf58a)
+2026-04-08T01:48:07.500+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory ff5ea5c54dbb1926995776f4d77bf58a (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ff5ea5c54dbb1926995776f4d77bf58a).
+2026-04-08T01:48:07.500+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory f22c6b586b38abb737b0fdc48aefaee9 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f22c6b586b38abb737b0fdc48aefaee9)
+2026-04-08T01:48:07.500+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory f22c6b586b38abb737b0fdc48aefaee9 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f22c6b586b38abb737b0fdc48aefaee9).
+2026-04-08T01:48:07.500+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 72dce1153474f21ad8db92a144a8a376 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\72dce1153474f21ad8db92a144a8a376)
+2026-04-08T01:48:07.500+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 72dce1153474f21ad8db92a144a8a376 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\72dce1153474f21ad8db92a144a8a376).
+2026-04-08T01:48:07.500+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 81c39294972d27cd21898d6a14a894c0 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\81c39294972d27cd21898d6a14a894c0)
+2026-04-08T01:48:07.501+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 81c39294972d27cd21898d6a14a894c0 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\81c39294972d27cd21898d6a14a894c0).
+2026-04-08T01:48:07.501+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory e1c0f27587dc1d857754fc5c858f3665 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\e1c0f27587dc1d857754fc5c858f3665)
+2026-04-08T01:48:07.501+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory e1c0f27587dc1d857754fc5c858f3665 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\e1c0f27587dc1d857754fc5c858f3665).
+2026-04-08T01:48:07.501+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory be55fb16cf4572d3aa38461f987f6d98 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\be55fb16cf4572d3aa38461f987f6d98)
+2026-04-08T01:48:07.501+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory be55fb16cf4572d3aa38461f987f6d98 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\be55fb16cf4572d3aa38461f987f6d98).
+2026-04-08T01:48:07.501+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 48708cac7b4eab65e3581fc0e1c76d1d (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\48708cac7b4eab65e3581fc0e1c76d1d)
+2026-04-08T01:48:07.502+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 48708cac7b4eab65e3581fc0e1c76d1d (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\48708cac7b4eab65e3581fc0e1c76d1d).
+2026-04-08T01:48:07.502+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory fc3e2e6b13a10b8975817728f7012906 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\fc3e2e6b13a10b8975817728f7012906)
+2026-04-08T01:48:07.502+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory fc3e2e6b13a10b8975817728f7012906 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\fc3e2e6b13a10b8975817728f7012906).
+2026-04-08T01:48:07.502+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 0e8e8098d335aad9fa1d7a6410b3747f (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\0e8e8098d335aad9fa1d7a6410b3747f)
+2026-04-08T01:48:07.502+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 0e8e8098d335aad9fa1d7a6410b3747f (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\0e8e8098d335aad9fa1d7a6410b3747f).
+2026-04-08T01:48:07.502+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory c3d8d87f134316296863a80ed3d864ac (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\c3d8d87f134316296863a80ed3d864ac)
+2026-04-08T01:48:07.502+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory c3d8d87f134316296863a80ed3d864ac (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\c3d8d87f134316296863a80ed3d864ac).
+2026-04-08T01:48:07.503+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 9cb2ffae480d870a710a270bacc63de1 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\9cb2ffae480d870a710a270bacc63de1)
+2026-04-08T01:48:07.503+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 9cb2ffae480d870a710a270bacc63de1 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\9cb2ffae480d870a710a270bacc63de1).
+2026-04-08T01:48:07.503+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory b85decf027dac1f152ce49a6b938d518 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\b85decf027dac1f152ce49a6b938d518)
+2026-04-08T01:48:07.503+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory b85decf027dac1f152ce49a6b938d518 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\b85decf027dac1f152ce49a6b938d518).
+2026-04-08T01:48:07.503+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 70454e42890c5464c463578a30085f56 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\70454e42890c5464c463578a30085f56)
+2026-04-08T01:48:07.503+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 70454e42890c5464c463578a30085f56 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\70454e42890c5464c463578a30085f56).
+2026-04-08T01:48:07.504+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory f0d7eefbc886d575d2c6bcad4a556782 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f0d7eefbc886d575d2c6bcad4a556782)
+2026-04-08T01:48:07.504+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory f0d7eefbc886d575d2c6bcad4a556782 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f0d7eefbc886d575d2c6bcad4a556782).
+2026-04-08T01:48:07.504+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 5ed7210e97fd17f0c572628f88c19a55 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\5ed7210e97fd17f0c572628f88c19a55)
+2026-04-08T01:48:07.507+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 5ed7210e97fd17f0c572628f88c19a55 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\5ed7210e97fd17f0c572628f88c19a55).
+2026-04-08T01:48:07.507+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory c0e7adf1e9242db98f806334cd4a9c18 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\c0e7adf1e9242db98f806334cd4a9c18)
+2026-04-08T01:48:07.507+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory c0e7adf1e9242db98f806334cd4a9c18 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\c0e7adf1e9242db98f806334cd4a9c18).
+2026-04-08T01:48:07.507+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory cf2cf267b45be7540bff2fe27db41129 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\cf2cf267b45be7540bff2fe27db41129)
+2026-04-08T01:48:07.507+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory cf2cf267b45be7540bff2fe27db41129 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\cf2cf267b45be7540bff2fe27db41129).
+2026-04-08T01:48:07.508+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 7c6c47a107a2d42f2a32e2305960f694 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\7c6c47a107a2d42f2a32e2305960f694)
+2026-04-08T01:48:07.508+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 7c6c47a107a2d42f2a32e2305960f694 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\7c6c47a107a2d42f2a32e2305960f694).
+2026-04-08T01:48:07.508+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 88a111b2554bf1ddaacbb8c7ec22e1b1 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\88a111b2554bf1ddaacbb8c7ec22e1b1)
+2026-04-08T01:48:07.508+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 88a111b2554bf1ddaacbb8c7ec22e1b1 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\88a111b2554bf1ddaacbb8c7ec22e1b1).
+2026-04-08T01:48:07.509+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory f9502d50cfa59a38e82891cdab09c870 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f9502d50cfa59a38e82891cdab09c870)
+2026-04-08T01:48:07.509+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory f9502d50cfa59a38e82891cdab09c870 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f9502d50cfa59a38e82891cdab09c870).
+2026-04-08T01:48:07.509+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 6f18028a744e92c32457294efd3c7f7d (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\6f18028a744e92c32457294efd3c7f7d)
+2026-04-08T01:48:07.509+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 6f18028a744e92c32457294efd3c7f7d (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\6f18028a744e92c32457294efd3c7f7d).
+2026-04-08T01:48:07.509+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory ec006aa954e034c104679ff87ab51899 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ec006aa954e034c104679ff87ab51899)
+2026-04-08T01:48:07.509+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory ec006aa954e034c104679ff87ab51899 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ec006aa954e034c104679ff87ab51899).
+2026-04-08T01:48:07.509+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 52b695fc336a7bcb646eb6a6934d0ed3 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\52b695fc336a7bcb646eb6a6934d0ed3)
+2026-04-08T01:48:07.509+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 52b695fc336a7bcb646eb6a6934d0ed3 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\52b695fc336a7bcb646eb6a6934d0ed3).
+2026-04-08T01:48:07.510+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory dc15f836357655f15a7125968208d02f (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\dc15f836357655f15a7125968208d02f)
+2026-04-08T01:48:07.510+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory dc15f836357655f15a7125968208d02f (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\dc15f836357655f15a7125968208d02f).
+2026-04-08T01:48:07.510+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory f6567f94c2f75736e87b29a468097941 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f6567f94c2f75736e87b29a468097941)
+2026-04-08T01:48:07.510+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory f6567f94c2f75736e87b29a468097941 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\f6567f94c2f75736e87b29a468097941).
+2026-04-08T01:48:07.510+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory ecbb42c132a320196f85d6324729f2c7 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ecbb42c132a320196f85d6324729f2c7)
+2026-04-08T01:48:07.510+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory ecbb42c132a320196f85d6324729f2c7 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ecbb42c132a320196f85d6324729f2c7).
+2026-04-08T01:48:07.510+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 87002501c3a18402680a7c5fc591ae2b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\87002501c3a18402680a7c5fc591ae2b)
+2026-04-08T01:48:07.511+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 87002501c3a18402680a7c5fc591ae2b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\87002501c3a18402680a7c5fc591ae2b).
+2026-04-08T01:48:07.511+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory d929a350649e701cccb0f2b1b9934b40 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d929a350649e701cccb0f2b1b9934b40)
+2026-04-08T01:48:07.511+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory d929a350649e701cccb0f2b1b9934b40 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\d929a350649e701cccb0f2b1b9934b40).
+2026-04-08T01:48:07.511+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory 8e57b2812050edcca0c7b4357de9ae93 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\8e57b2812050edcca0c7b4357de9ae93)
+2026-04-08T01:48:07.511+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory 8e57b2812050edcca0c7b4357de9ae93 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\8e57b2812050edcca0c7b4357de9ae93).
+2026-04-08T01:48:07.511+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory ce771629f39052fb1228e6a5e729af0b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ce771629f39052fb1228e6a5e729af0b)
+2026-04-08T01:48:07.511+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory ce771629f39052fb1228e6a5e729af0b (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ce771629f39052fb1228e6a5e729af0b).
+2026-04-08T01:48:07.512+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory ab6fb32a70947a99c49d4195d60b35b2 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ab6fb32a70947a99c49d4195d60b35b2)
+2026-04-08T01:48:07.512+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory ab6fb32a70947a99c49d4195d60b35b2 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\ab6fb32a70947a99c49d4195d60b35b2).
+2026-04-08T01:48:07.512+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for cache directory bdaafe0acb6220f7fc6f5a636e577d45 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\bdaafe0acb6220f7fc6f5a636e577d45)
+2026-04-08T01:48:07.512+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on cache directory bdaafe0acb6220f7fc6f5a636e577d45 (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms\bdaafe0acb6220f7fc6f5a636e577d45).
+2026-04-08T01:48:07.512+0700 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Artifact transforms cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms) has last been fully cleaned up 0 hours ago
+2026-04-08T01:48:07.512+0700 [DEBUG] [org.gradle.cache.internal.DefaultCacheCleanupExecutor] Skipping cleanup for Artifact transforms cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms) as it is not yet due
+2026-04-08T01:48:07.512+0700 [DEBUG] [org.gradle.cache.internal.DefaultCacheCoordinator] Cache Artifact transforms cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\transforms) was closed 0 times.
+2026-04-08T01:48:07.513+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for journal cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\journal-1)
+2026-04-08T01:48:07.513+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache file-access.bin (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\journal-1\file-access.bin)
+2026-04-08T01:48:07.513+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on journal cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\journal-1).
+2026-04-08T01:48:07.514+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for file hash cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\fileHashes)
+2026-04-08T01:48:07.514+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache fileHashes.bin (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\fileHashes\fileHashes.bin)
+2026-04-08T01:48:07.514+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache resourceHashesCache.bin (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\fileHashes\resourceHashesCache.bin)
+2026-04-08T01:48:07.514+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on file hash cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\fileHashes).
+2026-04-08T01:48:07.515+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for Java compile cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\javaCompile)
+2026-04-08T01:48:07.515+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache jarAnalysis.bin (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\javaCompile\jarAnalysis.bin)
+2026-04-08T01:48:07.516+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache classAnalysis.bin (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\javaCompile\classAnalysis.bin)
+2026-04-08T01:48:07.516+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on Java compile cache (D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches\9.2.1\javaCompile).
+2026-04-08T01:48:07.530+0700 [DEBUG] [org.gradle.internal.operations.DefaultBuildOperationRunner] Build operation 'Deleting unused version-specific caches in D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches' started
+2026-04-08T01:48:07.531+0700 [DEBUG] [org.gradle.internal.operations.DefaultBuildOperationRunner] Completing Build operation 'Deleting unused version-specific caches in D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches'
+2026-04-08T01:48:07.531+0700 [DEBUG] [org.gradle.internal.operations.DefaultBuildOperationRunner] Build operation 'Deleting unused version-specific caches in D:\CSTADPreUniversityTraining\ITP\spring\itp-banking\.gradle-home\caches' completed
+2026-04-08T01:48:07.536+0700 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stop() called on daemon
+2026-04-08T01:48:07.536+0700 [INFO] [org.gradle.launcher.daemon.server.Daemon] Stop requested. Daemon is removing its presence from the registry...
+2026-04-08T01:48:07.536+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Removing our presence to clients, eg. removing this address from the registry: [ffba00c4-3642-4cb3-bcd1-d3bc7c679694 port:64165, addresses:[localhost/127.0.0.1]]
+2026-04-08T01:48:07.536+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [ffba00c4-3642-4cb3-bcd1-d3bc7c679694 port:64165, addresses:[localhost/127.0.0.1]]
+2026-04-08T01:48:07.537+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-04-08T01:48:07.537+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-04-08T01:48:07.538+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-04-08T01:48:07.538+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Address removed from registry.
+2026-04-08T01:48:07.548+0700 [DEBUG] [org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler] File lock listener thread completed.
+2026-04-08T01:48:07.565+0700 [DEBUG] [java.lang.Runtime] Runtime.exit() called with status: 0
+java.lang.Throwable: Runtime.exit(0)
+	at java.base/java.lang.Shutdown.logRuntimeExit(Shutdown.java:179)
+	at java.base/java.lang.Shutdown.exit(Shutdown.java:160)
+	at java.base/java.lang.Runtime.exit(Runtime.java:188)
+	at java.base/java.lang.System.exit(System.java:1920)
+	at org.gradle.launcher.bootstrap.ProcessCompleter.complete(ProcessCompleter.java:21)
+	at org.gradle.launcher.bootstrap.EntryPoint.run(EntryPoint.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.gradle.launcher.bootstrap.ProcessBootstrap.runNoExit(ProcessBootstrap.java:72)
+	at org.gradle.launcher.bootstrap.ProcessBootstrap.run(ProcessBootstrap.java:39)
+	at org.gradle.launcher.daemon.bootstrap.GradleDaemon.main(GradleDaemon.java:22)
+2026-04-08T01:48:07.586+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [ffba00c4-3642-4cb3-bcd1-d3bc7c679694 port:64165, addresses:[localhost/127.0.0.1]]
+Daemon vm is shutting down... The daemon has exited normally or was terminated in response to a user interrupt.
+2026-04-08T01:48:07.588+0700 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] VM shutdown hook was unable to remove the daemon address from the registry. It will be cleaned up later.
+java.lang.IllegalStateException: Cannot start managing file contention because this handler has been closed.
+	at org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler.assertNotStopped(DefaultFileLockContentionHandler.java:256)
+	at org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler.reservePort(DefaultFileLockContentionHandler.java:294)
+	at org.gradle.cache.internal.DefaultFileLockManager.lock(DefaultFileLockManager.java:124)
+	at org.gradle.cache.internal.DefaultFileLockManager.lock(DefaultFileLockManager.java:106)
+	at org.gradle.cache.internal.DefaultFileLockManager.lock(DefaultFileLockManager.java:101)
+	at org.gradle.cache.internal.OnDemandFileAccess.updateFile(OnDemandFileAccess.java:51)
+	at org.gradle.cache.internal.FileBackedObjectHolder.update(FileBackedObjectHolder.java:77)
+	at org.gradle.cache.internal.FileIntegrityViolationSuppressingObjectHolderDecorator.lambda$update$0(FileIntegrityViolationSuppressingObjectHolderDecorator.java:48)
+	at org.gradle.cache.internal.FileIntegrityViolationSuppressingObjectHolderDecorator.doUpdate(FileIntegrityViolationSuppressingObjectHolderDecorator.java:58)
+	at org.gradle.cache.internal.FileIntegrityViolationSuppressingObjectHolderDecorator.update(FileIntegrityViolationSuppressingObjectHolderDecorator.java:48)
+	at org.gradle.launcher.daemon.registry.PersistentDaemonRegistry.remove(PersistentDaemonRegistry.java:133)
+	at org.gradle.launcher.daemon.server.Daemon$1.run(Daemon.java:133)
+	at java.base/java.lang.Thread.run(Thread.java:1583)

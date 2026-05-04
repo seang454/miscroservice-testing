@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-security-oauth2-authorization-server",
+    "version": "4.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-authorization-server",
+          "version": {
+            "requires": "7.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-security-oauth2-authorization-server-4.0.1.jar",
+          "url": "spring-boot-security-oauth2-authorization-server-4.0.1.jar",
+          "size": 32608,
+          "sha512": "ad5cdd6db0348ff68602aee4c2fd6f724b440b5c8a73a4fca9829ba5f438c46107187c19021f761eaed8136b0b1cc7e9af486005ba4447654424940f321471c9",
+          "sha256": "68388a59d4747b89aaeb9f88d578a868f278df3b785153d64b1ca7392bcac6dc",
+          "sha1": "706335751a50e844a2dab22046efb62c334e8cd4",
+          "md5": "82231414c0c4634990e29a9224993f8b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-security",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-authorization-server",
+          "version": {
+            "requires": "7.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-security-oauth2-authorization-server-4.0.1.jar",
+          "url": "spring-boot-security-oauth2-authorization-server-4.0.1.jar",
+          "size": 32608,
+          "sha512": "ad5cdd6db0348ff68602aee4c2fd6f724b440b5c8a73a4fca9829ba5f438c46107187c19021f761eaed8136b0b1cc7e9af486005ba4447654424940f321471c9",
+          "sha256": "68388a59d4747b89aaeb9f88d578a868f278df3b785153d64b1ca7392bcac6dc",
+          "sha1": "706335751a50e844a2dab22046efb62c334e8cd4",
+          "md5": "82231414c0c4634990e29a9224993f8b"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-security-oauth2-authorization-server-4.0.1-javadoc.jar",
+          "url": "spring-boot-security-oauth2-authorization-server-4.0.1-javadoc.jar",
+          "size": 136230,
+          "sha512": "2a642d8df00c54813ade51257ae46035417d5c62e36036f2bb74effbcf7be1777b586ba3cf29ed92cc9bb182cef22e6d166bfe60ff5802e6295afafe6f0db944",
+          "sha256": "5d4509d5d9a523a3be5ec7fc8b9dffd9c61808217bc8a32866c807070e5b38fb",
+          "sha1": "e034a61411b5390c3ef83b64429b2aee0ea977bd",
+          "md5": "f0465bad94c107d38507c6084e63bf09"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-security-oauth2-authorization-server-4.0.1-sources.jar",
+          "url": "spring-boot-security-oauth2-authorization-server-4.0.1-sources.jar",
+          "size": 20056,
+          "sha512": "0dda1e4a687edfe8061d80088df2b5de60c95e44444f22cf002e285874a766a60146e998892faa2a1b1de2cad1df02eba370c7a4c40b7cf7116f032fb766b128",
+          "sha256": "e1d510fc7d9b849d2fe54e139a4638132ff8e1d79fe0ee33a00efb510f65dd64",
+          "sha1": "2835c0fb6bfaf0d7b20388aaba71207629fedefd",
+          "md5": "fd5140d8bfb110ca2016b685875f06b4"
+        }
+      ]
+    }
+  ]
+}

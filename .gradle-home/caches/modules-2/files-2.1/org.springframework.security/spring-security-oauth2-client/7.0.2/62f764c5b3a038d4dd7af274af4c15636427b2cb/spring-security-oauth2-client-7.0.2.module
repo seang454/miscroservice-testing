@@ -1,0 +1,174 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.security",
+    "module": "spring-security-oauth2-client",
+    "version": "7.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-web",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "com.nimbusds",
+          "module": "oauth2-oidc-sdk",
+          "version": {
+            "requires": "11.26.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-oauth2-client-7.0.2.jar",
+          "url": "spring-security-oauth2-client-7.0.2.jar",
+          "size": 450651,
+          "sha512": "587a8e7c7a64a100eafcbdfcb5877199316125f2545409f65fa9f5912cfd0e6fe6d06af7212bc45fa8a0e2f8b6eb3b75dfc9045fc0234593f2b5863441e44c27",
+          "sha256": "6608807cee9ff47769ee095cf2156218030fd3546e907b80824e99e8fa89b408",
+          "sha1": "2e95671848b7d8c5ef58d6112031a56307108beb",
+          "md5": "fbdefa3e471713c4de61d886fd8a4cf9"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-web",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "com.nimbusds",
+          "module": "oauth2-oidc-sdk",
+          "version": {
+            "requires": "11.26.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-oauth2-client-7.0.2.jar",
+          "url": "spring-security-oauth2-client-7.0.2.jar",
+          "size": 450651,
+          "sha512": "587a8e7c7a64a100eafcbdfcb5877199316125f2545409f65fa9f5912cfd0e6fe6d06af7212bc45fa8a0e2f8b6eb3b75dfc9045fc0234593f2b5863441e44c27",
+          "sha256": "6608807cee9ff47769ee095cf2156218030fd3546e907b80824e99e8fa89b408",
+          "sha1": "2e95671848b7d8c5ef58d6112031a56307108beb",
+          "md5": "fbdefa3e471713c4de61d886fd8a4cf9"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-oauth2-client-7.0.2-javadoc.jar",
+          "url": "spring-security-oauth2-client-7.0.2-javadoc.jar",
+          "size": 844943,
+          "sha512": "0214e08542f3e82bd1b686b0ebae251289074874822e0fd7f8f9506f268d61c6f5f8e236fa22aa0e867920e7e08d6cd4ca14a1230ef54a5300cdfe448b32e0e7",
+          "sha256": "d7bb258076f7c6994bbd185f66ad8efcab3ae1c0c7e32a3b488a8b0dd4446f06",
+          "sha1": "5e76314bf0c110a1513f7375e3246c4dda10e2f9",
+          "md5": "592a55e53b727d674706915201aab8da"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-oauth2-client-7.0.2-sources.jar",
+          "url": "spring-security-oauth2-client-7.0.2-sources.jar",
+          "size": 350703,
+          "sha512": "a9c06f8edbae34eaa1538dd46ad9a097674baad11827663db8d9282edb28b4f1dd959ee436a6633265100a91fa381cffb0d794773325e8387956c1047b8caee9",
+          "sha256": "b8ede365e189f8f102e5151ff2ac4e7b25e932cfc6db9ff7663002e662cd6bda",
+          "sha1": "327d382a11362594646fad4251755378d43c67ff",
+          "md5": "796bdf50fed2c7a3b8a82599691ff420"
+        }
+      ]
+    }
+  ]
+}

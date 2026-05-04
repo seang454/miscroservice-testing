@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-http-codec",
+    "version": "4.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "7.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-http-codec-4.0.1.jar",
+          "url": "spring-boot-http-codec-4.0.1.jar",
+          "size": 20039,
+          "sha512": "682db9ae67b7499e17688620a299ffbe9874e995dda812634fc07baa69fbf4e50b800296f61470de20dfb89bd310505c93855d00a2f84c64c2703c46a82ca830",
+          "sha256": "d430469ca47cf44ec4d60e2ee9719d465e65d7ae08576b37113358cee136f575",
+          "sha1": "c6826ad442a66eebde902ccefd70e6f20a7cd136",
+          "md5": "fc06e2d106dc5284a37714064a4c3a42"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "7.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-http-codec-4.0.1.jar",
+          "url": "spring-boot-http-codec-4.0.1.jar",
+          "size": 20039,
+          "sha512": "682db9ae67b7499e17688620a299ffbe9874e995dda812634fc07baa69fbf4e50b800296f61470de20dfb89bd310505c93855d00a2f84c64c2703c46a82ca830",
+          "sha256": "d430469ca47cf44ec4d60e2ee9719d465e65d7ae08576b37113358cee136f575",
+          "sha1": "c6826ad442a66eebde902ccefd70e6f20a7cd136",
+          "md5": "fc06e2d106dc5284a37714064a4c3a42"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-http-codec-4.0.1-javadoc.jar",
+          "url": "spring-boot-http-codec-4.0.1-javadoc.jar",
+          "size": 117336,
+          "sha512": "c4a34bc60280e624aa11e4364efcb614eade7e1a591fd9db906326e048affa9d2519b081c0b8b813770eac7e8a91a24733fd2c26a73054248f5915e53d3aa130",
+          "sha256": "d8525b6e98044875c918582d6858665d986f61528f4616eb01c6cb91d7b14e5c",
+          "sha1": "08f1cb9c69002a073afdb7c158fbb546e968b0dc",
+          "md5": "7adcf979b89c7735726418ae23d469e4"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-http-codec-4.0.1-sources.jar",
+          "url": "spring-boot-http-codec-4.0.1-sources.jar",
+          "size": 11702,
+          "sha512": "d677ef63ea9cf12f1643c731f24e67e7e3bed36ebe25c3e0bd2297986a68d26d0b99383317b4397378151fc6d684c3e139510b9f8375a8c23eaf35987ab5e80c",
+          "sha256": "2ca369dc4689b058e0854bfc39dcfb24dbad4ce36f4533ae06b5071e85490afd",
+          "sha1": "8e35de3c04713bd69d7afd76497f80ef00e4e867",
+          "md5": "df5aa4dc2a2f345cd1d9533c17f55de0"
+        }
+      ]
+    }
+  ]
+}

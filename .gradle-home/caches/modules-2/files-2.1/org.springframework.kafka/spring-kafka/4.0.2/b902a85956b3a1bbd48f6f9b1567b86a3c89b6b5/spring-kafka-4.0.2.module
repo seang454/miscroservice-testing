@@ -1,0 +1,520 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.kafka",
+    "module": "spring-kafka",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-messaging",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-tx",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.apache.kafka",
+          "module": "kafka-clients",
+          "version": {
+            "requires": "4.1.1"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-observation",
+          "version": {
+            "requires": "1.16.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-kafka-4.0.2.jar",
+          "url": "spring-kafka-4.0.2.jar",
+          "size": 966809,
+          "sha512": "370881ac8c9ab3dbc77ff6cbb82dd1d0e1076340494e6319b44f8d3912b33df2998c78a952a91575cd0240e2853edea0079ae3472cab1688036aed424a48245a",
+          "sha256": "365326b22b1dc89121acc41b20445c722ceff3a94886c10cd892b6780869e0d8",
+          "sha1": "fbd3f04650f4ef4c596aac9c191dbf608c9965e6",
+          "md5": "d411d3929f012009d720529166b39459"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-messaging",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-tx",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "org.apache.kafka",
+          "module": "kafka-clients",
+          "version": {
+            "requires": "4.1.1"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-observation",
+          "version": {
+            "requires": "1.16.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-kafka-4.0.2.jar",
+          "url": "spring-kafka-4.0.2.jar",
+          "size": 966809,
+          "sha512": "370881ac8c9ab3dbc77ff6cbb82dd1d0e1076340494e6319b44f8d3912b33df2998c78a952a91575cd0240e2853edea0079ae3472cab1688036aed424a48245a",
+          "sha256": "365326b22b1dc89121acc41b20445c722ceff3a94886c10cd892b6780869e0d8",
+          "sha1": "fbd3f04650f4ef4c596aac9c191dbf608c9965e6",
+          "md5": "d411d3929f012009d720529166b39459"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-kafka-4.0.2-javadoc.jar",
+          "url": "spring-kafka-4.0.2-javadoc.jar",
+          "size": 5951511,
+          "sha512": "b5ff81c273b7d83d23547133de214441c01bcadbaf10901b24e06730d75126c4dd3957577f772525ac9a5d9f4cb6631f723a0bbcc9ad713cb2b477bfc16f9ced",
+          "sha256": "74d144072abee34a45a2d3f37807c41ae7db9e91448db92f9be68c46a92ff51b",
+          "sha1": "23114feb869fc1b364df88b1419ab065999a8173",
+          "md5": "53eafd900ef78221af87eedb3c2b3eb7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-kafka-4.0.2-sources.jar",
+          "url": "spring-kafka-4.0.2-sources.jar",
+          "size": 650364,
+          "sha512": "291e5e8d9bcbcdf4b4afc077510d2b75243ec52238713e37c9a5b887177d672a4bffa33d25cd110e924775fbfe810cfc6f105362bbe1647a8c1d5d9494467ccb",
+          "sha256": "73fd30931498f52bb39c9dbbe69eff9c033713a8f15e420215955f4d88daab82",
+          "sha1": "cbab1e57e0a9b069be9747f3cb3056bdee6720ba",
+          "md5": "9139891c6ef346f2fbb7faa8c4b8d9f2"
+        }
+      ]
+    },
+    {
+      "name": "optionalApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.assertj",
+          "module": "assertj-core",
+          "version": {
+            "requires": "3.27.6"
+          }
+        },
+        {
+          "group": "org.apache.kafka",
+          "module": "kafka-streams",
+          "version": {
+            "requires": "4.1.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-reactor",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jdk8",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jsr310",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-joda",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "2.20.2"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "3.0.3"
+          }
+        },
+        {
+          "group": "tools.jackson.datatype",
+          "module": "jackson-datatype-joda",
+          "version": {
+            "requires": "3.0.3"
+          }
+        },
+        {
+          "group": "tools.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "3.0.3"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-commons",
+          "version": {
+            "requires": "4.0.2"
+          },
+          "excludes": [
+            {
+              "group": "org.springframework",
+              "module": "*"
+            },
+            {
+              "group": "io.micrometer",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.jayway.jsonpath",
+          "module": "json-path",
+          "version": {
+            "requires": "2.9.0"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.2"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-core",
+          "version": {
+            "requires": "1.16.2"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-tracing",
+          "version": {
+            "requires": "1.6.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-kafka-4.0.2.jar",
+          "url": "spring-kafka-4.0.2.jar",
+          "size": 966809,
+          "sha512": "370881ac8c9ab3dbc77ff6cbb82dd1d0e1076340494e6319b44f8d3912b33df2998c78a952a91575cd0240e2853edea0079ae3472cab1688036aed424a48245a",
+          "sha256": "365326b22b1dc89121acc41b20445c722ceff3a94886c10cd892b6780869e0d8",
+          "sha1": "fbd3f04650f4ef4c596aac9c191dbf608c9965e6",
+          "md5": "d411d3929f012009d720529166b39459"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.kafka",
+          "name": "spring-kafka-optional",
+          "version": "4.0.2"
+        }
+      ]
+    },
+    {
+      "name": "optionalRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.assertj",
+          "module": "assertj-core",
+          "version": {
+            "requires": "3.27.6"
+          }
+        },
+        {
+          "group": "org.apache.kafka",
+          "module": "kafka-streams",
+          "version": {
+            "requires": "4.1.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-reactor",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jdk8",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jsr310",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-joda",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "2.20.2"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "3.0.3"
+          }
+        },
+        {
+          "group": "tools.jackson.datatype",
+          "module": "jackson-datatype-joda",
+          "version": {
+            "requires": "3.0.3"
+          }
+        },
+        {
+          "group": "tools.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "3.0.3"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-commons",
+          "version": {
+            "requires": "4.0.2"
+          },
+          "excludes": [
+            {
+              "group": "org.springframework",
+              "module": "*"
+            },
+            {
+              "group": "io.micrometer",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.jayway.jsonpath",
+          "module": "json-path",
+          "version": {
+            "requires": "2.9.0"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.2"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-core",
+          "version": {
+            "requires": "1.16.2"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-tracing",
+          "version": {
+            "requires": "1.6.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-kafka-4.0.2.jar",
+          "url": "spring-kafka-4.0.2.jar",
+          "size": 966809,
+          "sha512": "370881ac8c9ab3dbc77ff6cbb82dd1d0e1076340494e6319b44f8d3912b33df2998c78a952a91575cd0240e2853edea0079ae3472cab1688036aed424a48245a",
+          "sha256": "365326b22b1dc89121acc41b20445c722ceff3a94886c10cd892b6780869e0d8",
+          "sha1": "fbd3f04650f4ef4c596aac9c191dbf608c9965e6",
+          "md5": "d411d3929f012009d720529166b39459"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.kafka",
+          "name": "spring-kafka-optional",
+          "version": "4.0.2"
+        }
+      ]
+    }
+  ]
+}

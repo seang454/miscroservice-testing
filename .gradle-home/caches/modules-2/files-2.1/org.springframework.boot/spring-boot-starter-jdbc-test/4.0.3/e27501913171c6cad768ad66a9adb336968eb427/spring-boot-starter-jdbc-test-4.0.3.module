@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-jdbc-test",
+    "version": "4.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jdbc",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-test",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-jdbc-test",
+          "version": {
+            "requires": "4.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-jdbc-test-4.0.3.jar",
+          "url": "spring-boot-starter-jdbc-test-4.0.3.jar",
+          "size": 4772,
+          "sha512": "3da27b8311fbea0be9649a47a8e93b6c312875d738126ac98c3d2995a1be88f50236c3809558bc864c64a7b69f51288a035cebf7977eaf5693016fcdb8b11416",
+          "sha256": "294ffd10eb8feedbcc1b59a3cafd6314d047b16062cc5d4bce508c9ec3a758b7",
+          "sha1": "c36cbadb2a9cf7d5acd06cc62be0485e3d58f2c5",
+          "md5": "e8702b1001b2a4d360f3b0e7569cef08"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jdbc",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-test",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-jdbc-test",
+          "version": {
+            "requires": "4.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-jdbc-test-4.0.3.jar",
+          "url": "spring-boot-starter-jdbc-test-4.0.3.jar",
+          "size": 4772,
+          "sha512": "3da27b8311fbea0be9649a47a8e93b6c312875d738126ac98c3d2995a1be88f50236c3809558bc864c64a7b69f51288a035cebf7977eaf5693016fcdb8b11416",
+          "sha256": "294ffd10eb8feedbcc1b59a3cafd6314d047b16062cc5d4bce508c9ec3a758b7",
+          "sha1": "c36cbadb2a9cf7d5acd06cc62be0485e3d58f2c5",
+          "md5": "e8702b1001b2a4d360f3b0e7569cef08"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-jdbc-test-4.0.3-javadoc.jar",
+          "url": "spring-boot-starter-jdbc-test-4.0.3-javadoc.jar",
+          "size": 4772,
+          "sha512": "3da27b8311fbea0be9649a47a8e93b6c312875d738126ac98c3d2995a1be88f50236c3809558bc864c64a7b69f51288a035cebf7977eaf5693016fcdb8b11416",
+          "sha256": "294ffd10eb8feedbcc1b59a3cafd6314d047b16062cc5d4bce508c9ec3a758b7",
+          "sha1": "c36cbadb2a9cf7d5acd06cc62be0485e3d58f2c5",
+          "md5": "e8702b1001b2a4d360f3b0e7569cef08"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-jdbc-test-4.0.3-sources.jar",
+          "url": "spring-boot-starter-jdbc-test-4.0.3-sources.jar",
+          "size": 4772,
+          "sha512": "3da27b8311fbea0be9649a47a8e93b6c312875d738126ac98c3d2995a1be88f50236c3809558bc864c64a7b69f51288a035cebf7977eaf5693016fcdb8b11416",
+          "sha256": "294ffd10eb8feedbcc1b59a3cafd6314d047b16062cc5d4bce508c9ec3a758b7",
+          "sha1": "c36cbadb2a9cf7d5acd06cc62be0485e3d58f2c5",
+          "md5": "e8702b1001b2a4d360f3b0e7569cef08"
+        }
+      ]
+    }
+  ]
+}

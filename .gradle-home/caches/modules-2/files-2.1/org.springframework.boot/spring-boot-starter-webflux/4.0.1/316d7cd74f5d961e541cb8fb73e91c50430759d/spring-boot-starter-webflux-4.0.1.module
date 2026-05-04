@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-webflux",
+    "version": "4.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jackson",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-reactor-netty",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-webflux",
+          "version": {
+            "requires": "4.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-webflux-4.0.1.jar",
+          "url": "spring-boot-starter-webflux-4.0.1.jar",
+          "size": 4756,
+          "sha512": "5891324e27378e9d4b1f28fed0e24c94ee263bc8e6ccf82288023c69084db414b273193b4cc5e3a5efd3818e412bf6edd5e5e8170584dc8001296c93acc97614",
+          "sha256": "803b9e3326eb7631f6856284c0f7a639b411300263c2a672bd928adfadb04c2e",
+          "sha1": "6f74a6ceb23f1421314276d761fb968172aad717",
+          "md5": "28b5750d8c9fd6a2a3d9227803bd4655"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jackson",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-reactor-netty",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-webflux",
+          "version": {
+            "requires": "4.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-webflux-4.0.1.jar",
+          "url": "spring-boot-starter-webflux-4.0.1.jar",
+          "size": 4756,
+          "sha512": "5891324e27378e9d4b1f28fed0e24c94ee263bc8e6ccf82288023c69084db414b273193b4cc5e3a5efd3818e412bf6edd5e5e8170584dc8001296c93acc97614",
+          "sha256": "803b9e3326eb7631f6856284c0f7a639b411300263c2a672bd928adfadb04c2e",
+          "sha1": "6f74a6ceb23f1421314276d761fb968172aad717",
+          "md5": "28b5750d8c9fd6a2a3d9227803bd4655"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-webflux-4.0.1-javadoc.jar",
+          "url": "spring-boot-starter-webflux-4.0.1-javadoc.jar",
+          "size": 4756,
+          "sha512": "5891324e27378e9d4b1f28fed0e24c94ee263bc8e6ccf82288023c69084db414b273193b4cc5e3a5efd3818e412bf6edd5e5e8170584dc8001296c93acc97614",
+          "sha256": "803b9e3326eb7631f6856284c0f7a639b411300263c2a672bd928adfadb04c2e",
+          "sha1": "6f74a6ceb23f1421314276d761fb968172aad717",
+          "md5": "28b5750d8c9fd6a2a3d9227803bd4655"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-webflux-4.0.1-sources.jar",
+          "url": "spring-boot-starter-webflux-4.0.1-sources.jar",
+          "size": 4756,
+          "sha512": "5891324e27378e9d4b1f28fed0e24c94ee263bc8e6ccf82288023c69084db414b273193b4cc5e3a5efd3818e412bf6edd5e5e8170584dc8001296c93acc97614",
+          "sha256": "803b9e3326eb7631f6856284c0f7a639b411300263c2a672bd928adfadb04c2e",
+          "sha1": "6f74a6ceb23f1421314276d761fb968172aad717",
+          "md5": "28b5750d8c9fd6a2a3d9227803bd4655"
+        }
+      ]
+    }
+  ]
+}

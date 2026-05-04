@@ -1,0 +1,215 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.fasterxml.jackson.dataformat",
+    "module": "jackson-dataformat-xml",
+    "version": "2.20.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-annotations",
+          "version": {
+            "requires": "2.20"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "org.codehaus.woodstox",
+          "module": "stax2-api",
+          "version": {
+            "requires": "4.2.2"
+          },
+          "excludes": [
+            {
+              "group": "javax.xml.stream",
+              "module": "stax-api"
+            }
+          ]
+        },
+        {
+          "group": "com.fasterxml.woodstox",
+          "module": "woodstox-core",
+          "version": {
+            "requires": "7.1.1"
+          },
+          "excludes": [
+            {
+              "group": "javax.xml.stream",
+              "module": "stax-api"
+            }
+          ]
+        },
+        {
+          "group": "com.fasterxml.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "2.20.2"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        }
+      ],
+      "files": [
+        {
+          "name": "jackson-dataformat-xml-2.20.2.jar",
+          "url": "jackson-dataformat-xml-2.20.2.jar",
+          "size": 130610,
+          "sha512": "1eabf7f9e82dadd08e16ce58c657eeaf6eae4c4553f5eadcf7ad166c1c99dcf567e98e2859e9903c0d5377e4f17222f456cdfd36032138a81bd5167c21bc950c",
+          "sha256": "834edec187da057ff6fea968ea518ff8844bd4045d94faedfdeb46c4d06b62aa",
+          "sha1": "4c7180c5e4b02b001574da82949cf106e4ef44b0",
+          "md5": "c4437e527851343255162c3ae4b82af8"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-annotations",
+          "version": {
+            "requires": "2.20"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "org.codehaus.woodstox",
+          "module": "stax2-api",
+          "version": {
+            "requires": "4.2.2"
+          },
+          "excludes": [
+            {
+              "group": "javax.xml.stream",
+              "module": "stax-api"
+            }
+          ]
+        },
+        {
+          "group": "com.fasterxml.woodstox",
+          "module": "woodstox-core",
+          "version": {
+            "requires": "7.1.1"
+          },
+          "excludes": [
+            {
+              "group": "javax.xml.stream",
+              "module": "stax-api"
+            }
+          ]
+        },
+        {
+          "group": "com.fasterxml.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "2.20.2"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        }
+      ],
+      "files": [
+        {
+          "name": "jackson-dataformat-xml-2.20.2.jar",
+          "url": "jackson-dataformat-xml-2.20.2.jar",
+          "size": 130610,
+          "sha512": "1eabf7f9e82dadd08e16ce58c657eeaf6eae4c4553f5eadcf7ad166c1c99dcf567e98e2859e9903c0d5377e4f17222f456cdfd36032138a81bd5167c21bc950c",
+          "sha256": "834edec187da057ff6fea968ea518ff8844bd4045d94faedfdeb46c4d06b62aa",
+          "sha1": "4c7180c5e4b02b001574da82949cf106e4ef44b0",
+          "md5": "c4437e527851343255162c3ae4b82af8"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "name": "jackson-dataformat-xml-2.20.2-javadoc.jar",
+          "url": "jackson-dataformat-xml-2.20.2-javadoc.jar",
+          "size": 428631,
+          "sha512": "202b5aa18679b0bd93bf3e818b49012cbd568f06de4c102435376f0bc3e7c9d052ef8db4c7cc85399e931c674375a63e960fde0808360c8767d26638be5826d9",
+          "sha256": "2413d0cda46477438c5ff71ef663b39813612e27485b3a324c418c1ccb5bd7fb",
+          "sha1": "df6a46752fea519aa651aa0d426cb17299491964",
+          "md5": "6aee77bcaee483bd12a568c80e20b1ad"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "name": "jackson-dataformat-xml-2.20.2-sources.jar",
+          "url": "jackson-dataformat-xml-2.20.2-sources.jar",
+          "size": 103774,
+          "sha512": "77b26b795c3d6188bf1abc09994a7fc7207b0a6782224f620d22ca26f522bcdd3e2c17efbaa7a6834c0b2d0f2e19ed0b8d0726d01e07b62786c3a3ac819ea2e5",
+          "sha256": "c06bb908900e58f30593d6fb1c2e8fbeb18fe5ed5e5fb8ccb01db4994cddb8b8",
+          "sha1": "0e86e2bbe91bc7ef724de6dc188bafeaef7f2801",
+          "md5": "5e304fa4309849989d549f0e9045862f"
+        }
+      ]
+    }
+  ]
+}

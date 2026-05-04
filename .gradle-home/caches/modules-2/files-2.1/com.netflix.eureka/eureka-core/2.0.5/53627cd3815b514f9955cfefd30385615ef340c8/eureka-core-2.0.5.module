@@ -1,0 +1,265 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.netflix.eureka",
+    "module": "eureka-core",
+    "version": "2.0.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.netflix.eureka",
+          "module": "eureka-client",
+          "version": {
+            "requires": "2.0.5"
+          }
+        },
+        {
+          "group": "com.amazonaws",
+          "module": "aws-java-sdk-core",
+          "version": {
+            "requires": "1.11.277"
+          }
+        },
+        {
+          "group": "com.amazonaws",
+          "module": "aws-java-sdk-ec2",
+          "version": {
+            "requires": "1.11.277"
+          }
+        },
+        {
+          "group": "com.amazonaws",
+          "module": "aws-java-sdk-autoscaling",
+          "version": {
+            "requires": "1.11.277"
+          }
+        },
+        {
+          "group": "com.amazonaws",
+          "module": "aws-java-sdk-sts",
+          "version": {
+            "requires": "1.11.277"
+          }
+        },
+        {
+          "group": "com.amazonaws",
+          "module": "aws-java-sdk-route53",
+          "version": {
+            "requires": "1.11.277"
+          }
+        },
+        {
+          "group": "jakarta.servlet",
+          "module": "jakarta.servlet-api",
+          "version": {
+            "requires": "5.0.0"
+          }
+        },
+        {
+          "group": "jakarta.inject",
+          "module": "jakarta.inject-api",
+          "version": {
+            "requires": "2.0.1"
+          }
+        },
+        {
+          "group": "com.thoughtworks.xstream",
+          "module": "xstream",
+          "version": {
+            "requires": "1.4.21"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.dataformat",
+          "module": "jackson-dataformat-xml",
+          "version": {
+            "requires": "2.13.5"
+          }
+        },
+        {
+          "group": "com.fasterxml.woodstox",
+          "module": "woodstox-core",
+          "version": {
+            "requires": "6.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "eureka-core-2.0.5.jar",
+          "url": "eureka-core-2.0.5.jar",
+          "size": 239871,
+          "sha512": "1c2271f9b9179b10272ed8f006c28be5bb3d0f08d16a42271192881906619ab48563ce6d712c1b72f726af24c025ce550c7218c6064478e705f53c88ef85a47a",
+          "sha256": "9dc8a4c29b696334de285464a55e6d2023732bab9ad8c3aa5e312e1b8e695d65",
+          "sha1": "003e6206dea58b2b336c481c30e9c3022b822294",
+          "md5": "628e9a4c551971704e456924dc94d88e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.guava",
+          "module": "guava",
+          "version": {
+            "requires": "33.0.0-jre"
+          }
+        },
+        {
+          "group": "com.netflix.eureka",
+          "module": "eureka-client",
+          "version": {
+            "requires": "2.0.5"
+          }
+        },
+        {
+          "group": "com.amazonaws",
+          "module": "aws-java-sdk-core",
+          "version": {
+            "requires": "1.11.277"
+          }
+        },
+        {
+          "group": "com.amazonaws",
+          "module": "aws-java-sdk-ec2",
+          "version": {
+            "requires": "1.11.277"
+          }
+        },
+        {
+          "group": "com.amazonaws",
+          "module": "aws-java-sdk-autoscaling",
+          "version": {
+            "requires": "1.11.277"
+          }
+        },
+        {
+          "group": "com.amazonaws",
+          "module": "aws-java-sdk-sts",
+          "version": {
+            "requires": "1.11.277"
+          }
+        },
+        {
+          "group": "com.amazonaws",
+          "module": "aws-java-sdk-route53",
+          "version": {
+            "requires": "1.11.277"
+          }
+        },
+        {
+          "group": "jakarta.servlet",
+          "module": "jakarta.servlet-api",
+          "version": {
+            "requires": "5.0.0"
+          }
+        },
+        {
+          "group": "jakarta.inject",
+          "module": "jakarta.inject-api",
+          "version": {
+            "requires": "2.0.1"
+          }
+        },
+        {
+          "group": "com.thoughtworks.xstream",
+          "module": "xstream",
+          "version": {
+            "requires": "1.4.21"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.dataformat",
+          "module": "jackson-dataformat-xml",
+          "version": {
+            "requires": "2.13.5"
+          }
+        },
+        {
+          "group": "com.fasterxml.woodstox",
+          "module": "woodstox-core",
+          "version": {
+            "requires": "6.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "eureka-core-2.0.5.jar",
+          "url": "eureka-core-2.0.5.jar",
+          "size": 239871,
+          "sha512": "1c2271f9b9179b10272ed8f006c28be5bb3d0f08d16a42271192881906619ab48563ce6d712c1b72f726af24c025ce550c7218c6064478e705f53c88ef85a47a",
+          "sha256": "9dc8a4c29b696334de285464a55e6d2023732bab9ad8c3aa5e312e1b8e695d65",
+          "sha1": "003e6206dea58b2b336c481c30e9c3022b822294",
+          "md5": "628e9a4c551971704e456924dc94d88e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "eureka-core-2.0.5-javadoc.jar",
+          "url": "eureka-core-2.0.5-javadoc.jar",
+          "size": 674771,
+          "sha512": "4c41795fb64664a9de48e5715c051311f7b0d23789d11540e52dbcfbad530b7ff92db1e84da8ab0ed0635b0fe48aed95d3940e6be4548740923d512c96b29151",
+          "sha256": "38339e9b17363a17f0becbebfe3c078e252af5fea1403b1fa99248b8b2aa7b0a",
+          "sha1": "7b0ecb476766270ee2f765a34a241cfc2f2a549f",
+          "md5": "b7438313b7902ff749d154ce722fd750"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "eureka-core-2.0.5-sources.jar",
+          "url": "eureka-core-2.0.5-sources.jar",
+          "size": 143801,
+          "sha512": "603814f9fd0ceada9f8135cc5600943af4baf2aeee4e10ffe1fd1b312bd6bece20d049717d24b586ff2cc6d804a1030dafb29031160103c86e451ad4b84e24af",
+          "sha256": "353f6e60b8fe5d4b37eff4b6c1318385c2c04c693012b56ab4dfa0fcd7084f99",
+          "sha1": "23fa4e076c9451b6bdcd90bc6622a26a52395eaa",
+          "md5": "f651e4175611aec2977f79e97c7d8047"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.fasterxml.jackson.datatype",
+    "module": "jackson-datatype-jdk8",
+    "version": "2.20.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.20.1"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.1"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "2.20.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        }
+      ],
+      "files": [
+        {
+          "name": "jackson-datatype-jdk8-2.20.1.jar",
+          "url": "jackson-datatype-jdk8-2.20.1.jar",
+          "size": 36403,
+          "sha512": "9aceae6ea4ac56a038982fc45e91942cc15d68b7e07e044c1e75a71760b2eb02e23a344f36966093be670a2d1f656146492f11148da06a4044b4a5d78e523beb",
+          "sha256": "6821cdd695e95c4e6853ec855a7432c71f2f4be318b3ca190fbbf8a2e5f981f2",
+          "sha1": "6a8bbc260ba834f67220117d9f08510d69c4a3f0",
+          "md5": "9360afe5a78d29ce5510f670b3286e77"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.20.1"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.1"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "2.20.1"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        }
+      ],
+      "files": [
+        {
+          "name": "jackson-datatype-jdk8-2.20.1.jar",
+          "url": "jackson-datatype-jdk8-2.20.1.jar",
+          "size": 36403,
+          "sha512": "9aceae6ea4ac56a038982fc45e91942cc15d68b7e07e044c1e75a71760b2eb02e23a344f36966093be670a2d1f656146492f11148da06a4044b4a5d78e523beb",
+          "sha256": "6821cdd695e95c4e6853ec855a7432c71f2f4be318b3ca190fbbf8a2e5f981f2",
+          "sha1": "6a8bbc260ba834f67220117d9f08510d69c4a3f0",
+          "md5": "9360afe5a78d29ce5510f670b3286e77"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "name": "jackson-datatype-jdk8-2.20.1-javadoc.jar",
+          "url": "jackson-datatype-jdk8-2.20.1-javadoc.jar",
+          "size": 121923,
+          "sha512": "90574ee66019fcca398d430cd3e189b593b67cdf8038d476952312285d419a282ede30959aeb1fb8164b2edcbd6e52b63b021a8d0cf370875d3e8ddad34b8606",
+          "sha256": "d68ad488cac35f12cc054e6ffed23cc08bc4633b1b2d61d9e57c13dee53071f9",
+          "sha1": "52b367612e780624d78546cb0f09b9148593b08d",
+          "md5": "5cf7783f538e3f52ecec5c3f95b7939d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "name": "jackson-datatype-jdk8-2.20.1-sources.jar",
+          "url": "jackson-datatype-jdk8-2.20.1-sources.jar",
+          "size": 23995,
+          "sha512": "15e3a74bbfab4ba60c4b60ae42b6bbed01f39478d2037d32a000471bad720a93afdcb4c99eec0ba28d9d592d9c8a4fbc59c03e8e0ea477f140584a60c31d91b4",
+          "sha256": "ebce33af64c010e20ecf61c3bb6846cfacd8a56bf01b2dc6318e78707483fce0",
+          "sha1": "79b96936f860ac6f2c9be2dcff4522c79953f63e",
+          "md5": "856b799976cc47fd7c968310013f5b4e"
+        }
+      ]
+    }
+  ]
+}

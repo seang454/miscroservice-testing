@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-webtestclient",
+    "version": "4.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-test",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-http-codec",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-webflux",
+          "version": {
+            "requires": "7.0.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-webtestclient-4.0.3.jar",
+          "url": "spring-boot-webtestclient-4.0.3.jar",
+          "size": 12023,
+          "sha512": "afb124ef760a79499a0c22d683feca95a727c306dbb3a5b59bcc7635da67eb77fbb43fb589ac3597d5792dc8aa2959717b2dbfd27fb729d332f47f889cf41e34",
+          "sha256": "046b1035fe9db11b4b11b7de85c4b196fc4bc664ef0290a464a68faff1aa704e",
+          "sha1": "23dbf3883f1ee86927001a28e9a73666cba79796",
+          "md5": "7b62381716d2e961df02dc8a394254e0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-test",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-http-codec",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-webflux",
+          "version": {
+            "requires": "7.0.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-webtestclient-4.0.3.jar",
+          "url": "spring-boot-webtestclient-4.0.3.jar",
+          "size": 12023,
+          "sha512": "afb124ef760a79499a0c22d683feca95a727c306dbb3a5b59bcc7635da67eb77fbb43fb589ac3597d5792dc8aa2959717b2dbfd27fb729d332f47f889cf41e34",
+          "sha256": "046b1035fe9db11b4b11b7de85c4b196fc4bc664ef0290a464a68faff1aa704e",
+          "sha1": "23dbf3883f1ee86927001a28e9a73666cba79796",
+          "md5": "7b62381716d2e961df02dc8a394254e0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-webtestclient-4.0.3-javadoc.jar",
+          "url": "spring-boot-webtestclient-4.0.3-javadoc.jar",
+          "size": 116545,
+          "sha512": "1193afcd18f816f051c8ebbdb277693b957646d2d23a64df9a2e832e6660dfee75f5e869498ae717149824399724e4f478b4a2f1f9c9404c171464b2e4045ff9",
+          "sha256": "7288c9b70e941bd43710fc343aa916b483800e8aa98832aeb005b5bd656899ff",
+          "sha1": "33cd842d3f64b01fca937eab41335b8908a5dcb4",
+          "md5": "d9a03e2eae1dccb765121d586dcd9f82"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-webtestclient-4.0.3-sources.jar",
+          "url": "spring-boot-webtestclient-4.0.3-sources.jar",
+          "size": 11568,
+          "sha512": "a9dbe9462dc7439331fc329e6c786e64249edb6156081f6fdb7bd2889eac9a0f1ad6b07fbf357e7c00827ee9f9b1e4066bc0fd20dbdc13e87db547f05b089811",
+          "sha256": "cfe1173a084d99d4ae089d58247410033d089529de33e10245d2dc3401f15727",
+          "sha1": "691d8f5da676d62b5577de6af165124d453b66a2",
+          "md5": "508b682aaf1dfe7e4aab8795c006a768"
+        }
+      ]
+    }
+  ]
+}

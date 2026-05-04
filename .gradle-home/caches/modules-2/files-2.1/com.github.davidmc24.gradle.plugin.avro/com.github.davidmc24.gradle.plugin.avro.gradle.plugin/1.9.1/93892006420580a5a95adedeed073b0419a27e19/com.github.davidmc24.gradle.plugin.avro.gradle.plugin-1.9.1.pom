@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.github.davidmc24.gradle.plugin.avro</groupId>
+  <artifactId>com.github.davidmc24.gradle.plugin.avro.gradle.plugin</artifactId>
+  <version>1.9.1</version>
+  <packaging>pom</packaging>
+  <name>avro</name>
+  <description>Conventions plugin for gradle-avro-plugin</description>
+  <url>https://github.com/davidmc24/gradle-avro-plugin</url>
+  <licenses>
+    <license>
+      <name>The Apache License, Version 2.0</name>
+      <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>davidmc24</id>
+      <name>David M. Carr</name>
+      <email>david@carrclan.us</email>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:https://github.com/davidmc24/gradle-avro-plugin.git</connection>
+    <developerConnection>scm:git:ssh://github.com/davidmc24/gradle-avro-plugin.git</developerConnection>
+    <url>https://github.com/davidmc24/gradle-avro-plugin</url>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>com.github.davidmc24.gradle.plugin</groupId>
+      <artifactId>gradle-avro-plugin</artifactId>
+      <version>1.9.1</version>
+    </dependency>
+  </dependencies>
+</project>

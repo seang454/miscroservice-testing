@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-liquibase",
+    "version": "4.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jdbc",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-jdbc",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-liquibase",
+          "version": {
+            "requires": "4.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-liquibase-4.0.3.jar",
+          "url": "spring-boot-starter-liquibase-4.0.3.jar",
+          "size": 4752,
+          "sha512": "36bc07741ffda915beb42c72bcd9b313bb3be2fa185f536d5ac942eb8ce6734efa9af96ba6ab08ed1d7ae7b583713490e6bb69fc870c9ceee15420f9cb5f51b9",
+          "sha256": "d13707c524d98ba0eb85d8b0b4942948e0333282a59766fb60f08c383b7958ff",
+          "sha1": "235b84aade5f982db459b12e88f067d98da39437",
+          "md5": "f5e832fe8e09111f2afced08db78689a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jdbc",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-jdbc",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-liquibase",
+          "version": {
+            "requires": "4.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-liquibase-4.0.3.jar",
+          "url": "spring-boot-starter-liquibase-4.0.3.jar",
+          "size": 4752,
+          "sha512": "36bc07741ffda915beb42c72bcd9b313bb3be2fa185f536d5ac942eb8ce6734efa9af96ba6ab08ed1d7ae7b583713490e6bb69fc870c9ceee15420f9cb5f51b9",
+          "sha256": "d13707c524d98ba0eb85d8b0b4942948e0333282a59766fb60f08c383b7958ff",
+          "sha1": "235b84aade5f982db459b12e88f067d98da39437",
+          "md5": "f5e832fe8e09111f2afced08db78689a"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-liquibase-4.0.3-javadoc.jar",
+          "url": "spring-boot-starter-liquibase-4.0.3-javadoc.jar",
+          "size": 4752,
+          "sha512": "36bc07741ffda915beb42c72bcd9b313bb3be2fa185f536d5ac942eb8ce6734efa9af96ba6ab08ed1d7ae7b583713490e6bb69fc870c9ceee15420f9cb5f51b9",
+          "sha256": "d13707c524d98ba0eb85d8b0b4942948e0333282a59766fb60f08c383b7958ff",
+          "sha1": "235b84aade5f982db459b12e88f067d98da39437",
+          "md5": "f5e832fe8e09111f2afced08db78689a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-liquibase-4.0.3-sources.jar",
+          "url": "spring-boot-starter-liquibase-4.0.3-sources.jar",
+          "size": 4752,
+          "sha512": "36bc07741ffda915beb42c72bcd9b313bb3be2fa185f536d5ac942eb8ce6734efa9af96ba6ab08ed1d7ae7b583713490e6bb69fc870c9ceee15420f9cb5f51b9",
+          "sha256": "d13707c524d98ba0eb85d8b0b4942948e0333282a59766fb60f08c383b7958ff",
+          "sha1": "235b84aade5f982db459b12e88f067d98da39437",
+          "md5": "f5e832fe8e09111f2afced08db78689a"
+        }
+      ]
+    }
+  ]
+}

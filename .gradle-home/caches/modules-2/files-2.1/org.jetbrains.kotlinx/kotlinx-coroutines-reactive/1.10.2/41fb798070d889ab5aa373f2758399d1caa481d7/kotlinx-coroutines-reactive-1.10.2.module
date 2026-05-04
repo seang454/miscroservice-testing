@@ -1,0 +1,152 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.kotlinx",
+    "module": "kotlinx-coroutines-reactive",
+    "version": "1.10.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-bom",
+          "version": {
+            "requires": "1.10.2"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "org.reactivestreams",
+          "module": "reactive-streams",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlinx-coroutines-reactive-1.10.2.jar",
+          "url": "kotlinx-coroutines-reactive-1.10.2.jar",
+          "size": 68899,
+          "sha512": "1f52ba7381e5371e909c0758c5ef2ea03f89043ba178facbd2edd05d4174bd42e51b4331d60c6faeb132c07698d695e95cabe31eedba9bc781e7e0df6a443e03",
+          "sha256": "12a7bd4fb4e6a1a5a55f9a32ce4beffda543036cf14fd10a077285381a9dfafe",
+          "sha1": "c6c237106b2877792433204732b7e89adb26c5d0",
+          "md5": "760bc7d10ea2a41c8f6a33c23f21fa1e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-bom",
+          "version": {
+            "requires": "1.10.2"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "org.reactivestreams",
+          "module": "reactive-streams",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlinx-coroutines-reactive-1.10.2.jar",
+          "url": "kotlinx-coroutines-reactive-1.10.2.jar",
+          "size": 68899,
+          "sha512": "1f52ba7381e5371e909c0758c5ef2ea03f89043ba178facbd2edd05d4174bd42e51b4331d60c6faeb132c07698d695e95cabe31eedba9bc781e7e0df6a443e03",
+          "sha256": "12a7bd4fb4e6a1a5a55f9a32ce4beffda543036cf14fd10a077285381a9dfafe",
+          "sha1": "c6c237106b2877792433204732b7e89adb26c5d0",
+          "md5": "760bc7d10ea2a41c8f6a33c23f21fa1e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "kotlinx-coroutines-reactive-1.10.2-sources.jar",
+          "url": "kotlinx-coroutines-reactive-1.10.2-sources.jar",
+          "size": 15433,
+          "sha512": "2bbf8cdb6f92e6769d015387446468c2d0b607b4ae240ead4c1c387b98ef5c7092a2ac7e01324ee57740ad9c34ba1fdd4dff4b10d7e4946d8d4591c682140644",
+          "sha256": "f8337e1f8e3034e050ccfee9c116230e1b47d1da015cd51bbea4d1377d89fd23",
+          "sha1": "4ff3ccb7d42a0c0bcaad6ea05a1be2343212c769",
+          "md5": "86fe71cfeee69ca87ab61a8dd9e890db"
+        }
+      ]
+    }
+  ]
+}

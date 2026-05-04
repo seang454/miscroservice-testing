@@ -1,0 +1,127 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.resilience4j",
+    "module": "resilience4j-reactor",
+    "version": "2.3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.4.24"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "resilience4j-reactor-2.3.0.jar",
+          "url": "resilience4j-reactor-2.3.0.jar",
+          "size": 38682,
+          "sha512": "38e01d71376a279cf56c7f0cf01f37eaaf2e0fa1600a53d33c130241ba2054a64c24125a5f9894f1d9e6c0aefd795327abde7156055f51fdeba7f889f7e78ad4",
+          "sha256": "68d7414a760a687c66b20d6d14856e2db0ad487f4aa60be0fcaccde38e932baa",
+          "sha1": "d725f5551d82c3b9973b87e7f1a724a08c170c61",
+          "md5": "adf3ba1476fd4b69c10ea25e910c9c81"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "1.7.30"
+          }
+        },
+        {
+          "group": "io.github.resilience4j",
+          "module": "resilience4j-circuitbreaker",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.github.resilience4j",
+          "module": "resilience4j-ratelimiter",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.github.resilience4j",
+          "module": "resilience4j-timelimiter",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.github.resilience4j",
+          "module": "resilience4j-bulkhead",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.github.resilience4j",
+          "module": "resilience4j-retry",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.github.resilience4j",
+          "module": "resilience4j-micrometer",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.4.24"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "resilience4j-reactor-2.3.0.jar",
+          "url": "resilience4j-reactor-2.3.0.jar",
+          "size": 38682,
+          "sha512": "38e01d71376a279cf56c7f0cf01f37eaaf2e0fa1600a53d33c130241ba2054a64c24125a5f9894f1d9e6c0aefd795327abde7156055f51fdeba7f889f7e78ad4",
+          "sha256": "68d7414a760a687c66b20d6d14856e2db0ad487f4aa60be0fcaccde38e932baa",
+          "sha1": "d725f5551d82c3b9973b87e7f1a724a08c170c61",
+          "md5": "adf3ba1476fd4b69c10ea25e910c9c81"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-http-client",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "7.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-http-client-4.0.2.jar",
+          "url": "spring-boot-http-client-4.0.2.jar",
+          "size": 115424,
+          "sha512": "a2f6410c10bce6d6cf6594c9d399a86acf8d85eaf0efdf60fe96d6df0e5cffcffc56e05975438cebd603126962379f6a9a857896139581fcf222a98f54e1e9c3",
+          "sha256": "a41abd5f11bea4e70b8f3871f153dfeb51b7915dd56b9f13394380a35b519ce5",
+          "sha1": "e9dd202b16ec50d8e331a20bffea733c67f8a50e",
+          "md5": "9e6a01650c4e381c92e9a78b56d8800e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-http-converter",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "7.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-http-client-4.0.2.jar",
+          "url": "spring-boot-http-client-4.0.2.jar",
+          "size": 115424,
+          "sha512": "a2f6410c10bce6d6cf6594c9d399a86acf8d85eaf0efdf60fe96d6df0e5cffcffc56e05975438cebd603126962379f6a9a857896139581fcf222a98f54e1e9c3",
+          "sha256": "a41abd5f11bea4e70b8f3871f153dfeb51b7915dd56b9f13394380a35b519ce5",
+          "sha1": "e9dd202b16ec50d8e331a20bffea733c67f8a50e",
+          "md5": "9e6a01650c4e381c92e9a78b56d8800e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-http-client-4.0.2-javadoc.jar",
+          "url": "spring-boot-http-client-4.0.2-javadoc.jar",
+          "size": 272300,
+          "sha512": "e843f4a45521093a80ccb2186822a13edb45845cfd082e9844daf8a663b1ca46bdc26ec098307e9aee521719425c92f729676ca887298e4c9c81159ce394e1cd",
+          "sha256": "d26e0285203b42c99e2cf0575e7506e273d7f829799106d3bc52579e124e907c",
+          "sha1": "8917f94e9721938f193a152f78a07243e3a86d1b",
+          "md5": "e58b2e0736c9f10a6fe771ca2af3003e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-http-client-4.0.2-sources.jar",
+          "url": "spring-boot-http-client-4.0.2-sources.jar",
+          "size": 72039,
+          "sha512": "f18cad4bce0d78e17cc44a65af6e8149ca2543edfd0bbbdfcb67770e9f440d1f6bed164ca2fba3e64aa85a2b4beafd185cd087cf3ad8683d2cf93a3cee30108e",
+          "sha256": "d6d1c95fe0b4fd785e815eaf7cc8e49b330596d6a5a1f5f59819f4555c57d674",
+          "sha1": "44b2b9d9189c1a37708cda88533b6a2123ebf0be",
+          "md5": "1bcff3746c451d51888d7efdc08ea289"
+        }
+      ]
+    }
+  ]
+}

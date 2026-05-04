@@ -1,0 +1,99 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-oxm",
+    "version": "7.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-oxm-7.0.2.jar",
+          "url": "spring-oxm-7.0.2.jar",
+          "size": 60000,
+          "sha512": "6b2a5886b7c5e288cf9acba310730cde1af9483f0c45508c0890ba155a5c16ff1121d8dfea6c5804d9d8371d1f41f6475978f0c6dce86e556b0609d1b4c73cc6",
+          "sha256": "cd5698158f33ffd0518816bc1cbd69f1c9c2857bd891215bda73dc020af545ac",
+          "sha1": "b4352789a2df17112190040249a58f3137104b3e",
+          "md5": "b316af4d64e08e82912a8e822cab215c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "jakarta.xml.bind",
+          "module": "jakarta.xml.bind-api",
+          "version": {
+            "requires": "3.0.1"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-oxm-7.0.2.jar",
+          "url": "spring-oxm-7.0.2.jar",
+          "size": 60000,
+          "sha512": "6b2a5886b7c5e288cf9acba310730cde1af9483f0c45508c0890ba155a5c16ff1121d8dfea6c5804d9d8371d1f41f6475978f0c6dce86e556b0609d1b4c73cc6",
+          "sha256": "cd5698158f33ffd0518816bc1cbd69f1c9c2857bd891215bda73dc020af545ac",
+          "sha1": "b4352789a2df17112190040249a58f3137104b3e",
+          "md5": "b316af4d64e08e82912a8e822cab215c"
+        }
+      ]
+    }
+  ]
+}

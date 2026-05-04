@@ -1,0 +1,166 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.kotlinx",
+    "module": "kotlinx-coroutines-reactor",
+    "version": "1.10.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-bom",
+          "version": {
+            "requires": "1.10.2"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.4.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-reactive",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlinx-coroutines-reactor-1.10.2.jar",
+          "url": "kotlinx-coroutines-reactor-1.10.2.jar",
+          "size": 35504,
+          "sha512": "c170602d2f63b029f5eb549b28d6b31047aea84a1c3ad7aeefcec6f10c016af6e8237ca0d3e5d87aa4e79c24e0d58ef650c70a2af3351c781fcdc2bd41de644b",
+          "sha256": "3a873628e7744f3fb8a3145bb086530e43d1a35c568265d12650c7219b80a0da",
+          "sha1": "c3c84182041bf45210c51b16e4d119589fd182c3",
+          "md5": "8e164a54fb3ef3eaef8bf8a044449852"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-bom",
+          "version": {
+            "requires": "1.10.2"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.4.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-reactive",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlinx-coroutines-reactor-1.10.2.jar",
+          "url": "kotlinx-coroutines-reactor-1.10.2.jar",
+          "size": 35504,
+          "sha512": "c170602d2f63b029f5eb549b28d6b31047aea84a1c3ad7aeefcec6f10c016af6e8237ca0d3e5d87aa4e79c24e0d58ef650c70a2af3351c781fcdc2bd41de644b",
+          "sha256": "3a873628e7744f3fb8a3145bb086530e43d1a35c568265d12650c7219b80a0da",
+          "sha1": "c3c84182041bf45210c51b16e4d119589fd182c3",
+          "md5": "8e164a54fb3ef3eaef8bf8a044449852"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "kotlinx-coroutines-reactor-1.10.2-sources.jar",
+          "url": "kotlinx-coroutines-reactor-1.10.2-sources.jar",
+          "size": 9736,
+          "sha512": "78570dc3305156161ce58fa6d6770598ea35a506037abec0bc0d52be064108778d73513877149d3888a68996a0a4f474f9624f88c7880ddcfa4143a95f77882b",
+          "sha256": "fcdcadabe13d10e071afe46df22e582db6fabaf95869cd66025f1c370f52899f",
+          "sha1": "2018b322ed4381d6cebea66025c5b3232fa9c5e0",
+          "md5": "93a8edc4a28eb89ef0820e82c5356dcb"
+        }
+      ]
+    }
+  ]
+}

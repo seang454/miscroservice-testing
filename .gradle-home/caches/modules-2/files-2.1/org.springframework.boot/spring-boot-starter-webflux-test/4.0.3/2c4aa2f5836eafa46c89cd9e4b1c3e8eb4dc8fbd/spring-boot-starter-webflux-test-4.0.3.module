@@ -1,0 +1,188 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-webflux-test",
+    "version": "4.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jackson-test",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-test",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-webflux",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-webflux-test",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-webtestclient",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-test",
+          "version": {
+            "requires": "3.8.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-webflux-test-4.0.3.jar",
+          "url": "spring-boot-starter-webflux-test-4.0.3.jar",
+          "size": 4763,
+          "sha512": "7a008ed24a92d96b99bbb584b826912c7b469b9465bb6f587bd6df12eb0b7c7fbc1212a77a65aa98b57816a462744b2a439eb090189204303f71c725014d034d",
+          "sha256": "dea82303d4fdde295044236c0eef34bbdaffb521e3a163d9518ac1d85e1b525e",
+          "sha1": "5781af17345b4c4ba70af737281762070c718cb5",
+          "md5": "3a4e547fcade1515de26ae4ef5b7f275"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-jackson-test",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-test",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-webflux",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-webflux-test",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-webtestclient",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-test",
+          "version": {
+            "requires": "3.8.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-webflux-test-4.0.3.jar",
+          "url": "spring-boot-starter-webflux-test-4.0.3.jar",
+          "size": 4763,
+          "sha512": "7a008ed24a92d96b99bbb584b826912c7b469b9465bb6f587bd6df12eb0b7c7fbc1212a77a65aa98b57816a462744b2a439eb090189204303f71c725014d034d",
+          "sha256": "dea82303d4fdde295044236c0eef34bbdaffb521e3a163d9518ac1d85e1b525e",
+          "sha1": "5781af17345b4c4ba70af737281762070c718cb5",
+          "md5": "3a4e547fcade1515de26ae4ef5b7f275"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-webflux-test-4.0.3-javadoc.jar",
+          "url": "spring-boot-starter-webflux-test-4.0.3-javadoc.jar",
+          "size": 4763,
+          "sha512": "7a008ed24a92d96b99bbb584b826912c7b469b9465bb6f587bd6df12eb0b7c7fbc1212a77a65aa98b57816a462744b2a439eb090189204303f71c725014d034d",
+          "sha256": "dea82303d4fdde295044236c0eef34bbdaffb521e3a163d9518ac1d85e1b525e",
+          "sha1": "5781af17345b4c4ba70af737281762070c718cb5",
+          "md5": "3a4e547fcade1515de26ae4ef5b7f275"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-webflux-test-4.0.3-sources.jar",
+          "url": "spring-boot-starter-webflux-test-4.0.3-sources.jar",
+          "size": 4763,
+          "sha512": "7a008ed24a92d96b99bbb584b826912c7b469b9465bb6f587bd6df12eb0b7c7fbc1212a77a65aa98b57816a462744b2a439eb090189204303f71c725014d034d",
+          "sha256": "dea82303d4fdde295044236c0eef34bbdaffb521e3a163d9518ac1d85e1b525e",
+          "sha1": "5781af17345b4c4ba70af737281762070c718cb5",
+          "md5": "3a4e547fcade1515de26ae4ef5b7f275"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-kafka",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-transaction",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.kafka",
+          "module": "spring-kafka",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-kafka-4.0.2.jar",
+          "url": "spring-boot-kafka-4.0.2.jar",
+          "size": 76535,
+          "sha512": "c2d9a633b5e5eedc498c34e63f60bfe418c941035ae38a888c228cda20a83dd565ee8b91f4950dd5e2afe699e40797e5b9cd0a9b589d6a90bfcd7b669b038591",
+          "sha256": "300832dc8526c3ba83180824eec43c070f6cbe3ef460b1db44121ce9c37eca98",
+          "sha1": "4c7279d8447da235e65f8dca2f798ff5b73fd75a",
+          "md5": "6eda1a2c7da4a2f55b0ae9986e444407"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-transaction",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.kafka",
+          "module": "spring-kafka",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-kafka-4.0.2.jar",
+          "url": "spring-boot-kafka-4.0.2.jar",
+          "size": 76535,
+          "sha512": "c2d9a633b5e5eedc498c34e63f60bfe418c941035ae38a888c228cda20a83dd565ee8b91f4950dd5e2afe699e40797e5b9cd0a9b589d6a90bfcd7b669b038591",
+          "sha256": "300832dc8526c3ba83180824eec43c070f6cbe3ef460b1db44121ce9c37eca98",
+          "sha1": "4c7279d8447da235e65f8dca2f798ff5b73fd75a",
+          "md5": "6eda1a2c7da4a2f55b0ae9986e444407"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-kafka-4.0.2-javadoc.jar",
+          "url": "spring-boot-kafka-4.0.2-javadoc.jar",
+          "size": 199209,
+          "sha512": "f71660570b7ffe436fbd1cafb813b4f7230fe3b35280fe0200668b2766c2aab5bcb2671bd50f2b6504b0108e877298baddc0118aad6f44418948a4b86a059305",
+          "sha256": "bab114789a16cadac9de45ce2d7ebfc6d24aff293d66842bb2da713697c71b96",
+          "sha1": "61a35de682d50a9b6882ab0305b4711b80507388",
+          "md5": "b82fb50f43c941bce58ce616dab85cb6"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-kafka-4.0.2-sources.jar",
+          "url": "spring-boot-kafka-4.0.2-sources.jar",
+          "size": 36060,
+          "sha512": "ede219a332c5b6cf071fc0850f966a46cabaec5ead43dae84ba5b419262cc20afbff7b9834079f0bd8b54a57413e636f89505c0552c265995add25c9301751fd",
+          "sha256": "79c18f027d11d8fec52c3e6dd0e223d4081fcfc1f60da802dbb6f21ec4747ec4",
+          "sha1": "8a9178254ccc7af5c87e4323ba4c0ca0d9b7ef50",
+          "md5": "0dcd33d9bd92c25dbde9c1cb4606548a"
+        }
+      ]
+    }
+  ]
+}

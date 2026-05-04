@@ -1,0 +1,149 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.fasterxml.jackson.module",
+    "module": "jackson-module-parameter-names",
+    "version": "2.20.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "2.20.2"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        }
+      ],
+      "files": [
+        {
+          "name": "jackson-module-parameter-names-2.20.2.jar",
+          "url": "jackson-module-parameter-names-2.20.2.jar",
+          "size": 10385,
+          "sha512": "2385519108ef18221de7e6db788a30cfe00268ddd7fe2602f7b704dae30159ef5f2c92d5681b6296234cb4a4cdb0b544b6bed5360ca7bd8d9f2d6cf2adcd5846",
+          "sha256": "c2e5f36b8158f91a3a7f4d0cbe85d1e559291d819c594a9b94e688c89b084341",
+          "sha1": "b3c8baed5ec87c56f09fc073ca7551957f1b5565",
+          "md5": "42d5cbeb9ef1f82d1d0d1c110776231b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "2.20.2"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        }
+      ],
+      "files": [
+        {
+          "name": "jackson-module-parameter-names-2.20.2.jar",
+          "url": "jackson-module-parameter-names-2.20.2.jar",
+          "size": 10385,
+          "sha512": "2385519108ef18221de7e6db788a30cfe00268ddd7fe2602f7b704dae30159ef5f2c92d5681b6296234cb4a4cdb0b544b6bed5360ca7bd8d9f2d6cf2adcd5846",
+          "sha256": "c2e5f36b8158f91a3a7f4d0cbe85d1e559291d819c594a9b94e688c89b084341",
+          "sha1": "b3c8baed5ec87c56f09fc073ca7551957f1b5565",
+          "md5": "42d5cbeb9ef1f82d1d0d1c110776231b"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "name": "jackson-module-parameter-names-2.20.2-javadoc.jar",
+          "url": "jackson-module-parameter-names-2.20.2-javadoc.jar",
+          "size": 38753,
+          "sha512": "3c8abb4e348e323575bbaa81ef308094c54c447e683eafa15fde7cd362f4c3b968f7a66f81d4ff3a561a6bc6b541cca29ae0c779de277b500e24727a6c124dbc",
+          "sha256": "838a9b64e6c4117f46ba32a12316024b28e18fd3af4682db21b4edaba7e751e8",
+          "sha1": "1046a6c582811efeee1ed9cf0a426e536d0bef42",
+          "md5": "7161a347930a28e7dc4cc94955c71b0c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "name": "jackson-module-parameter-names-2.20.2-sources.jar",
+          "url": "jackson-module-parameter-names-2.20.2-sources.jar",
+          "size": 7875,
+          "sha512": "4ef570558a1901b7edcdb302b5ee4c4865007c88329f9e28f0b72846730a43b7dcbf89e3a1adfdba8301e04edfea33d62b197e95371a0986b8d2e4180c0108ea",
+          "sha256": "beef21bccf0b85dce342f5eb590425b5ac0afc8d99816aa550c45b3fc21c3116",
+          "sha1": "1b3a889a84c9caef24609ae9184c546fd7ef14cf",
+          "md5": "da24da447747aa4db35845f85ec1dea2"
+        }
+      ]
+    }
+  ]
+}

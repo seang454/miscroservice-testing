@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-health",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-health-4.0.2.jar",
+          "url": "spring-boot-health-4.0.2.jar",
+          "size": 151631,
+          "sha512": "4a2f6caa22648f8727e4c80e6f465028d63451bf750308d06c0bc746a967e1d7b4fc0cd98b2a8a8868a7d14929a20494eaf2337ca3959742a4d967d96d4e4429",
+          "sha256": "fef4244a58f48f4649b3164721f6a82e08b6675b73293c8cf8b36014ef83c276",
+          "sha1": "530c5cece65c039ed657246a97f86fdb6815c7bd",
+          "md5": "cd3e91e2d68d63f49b059f747e74d804"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-health-4.0.2.jar",
+          "url": "spring-boot-health-4.0.2.jar",
+          "size": 151631,
+          "sha512": "4a2f6caa22648f8727e4c80e6f465028d63451bf750308d06c0bc746a967e1d7b4fc0cd98b2a8a8868a7d14929a20494eaf2337ca3959742a4d967d96d4e4429",
+          "sha256": "fef4244a58f48f4649b3164721f6a82e08b6675b73293c8cf8b36014ef83c276",
+          "sha1": "530c5cece65c039ed657246a97f86fdb6815c7bd",
+          "md5": "cd3e91e2d68d63f49b059f747e74d804"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-health-4.0.2-javadoc.jar",
+          "url": "spring-boot-health-4.0.2-javadoc.jar",
+          "size": 340053,
+          "sha512": "38505860f5038171ad835e626b065cd60d3d13dc23cee9e14aad88dbeab35dcd59766f143ce27693c7111b733c53d735bfc5cd1b069e1d3c15ac91ed438c0325",
+          "sha256": "4c41e39258008e1c18f16f78f0c8ef9495f02ac7e32766eee6ac426f9e821d08",
+          "sha1": "4f30a32644fc322c68ec83e7aa57b1bca20323c1",
+          "md5": "f098050d19408ce395ae63f496a14c6b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-health-4.0.2-sources.jar",
+          "url": "spring-boot-health-4.0.2-sources.jar",
+          "size": 113552,
+          "sha512": "2a8b15ee813fa7af9a9b59fa00c46fa1f68db7e05da41ef8f1530303d9c5442dc084a2c0e28ca22ee13c13f03955dfd7baae5beade549c98b73b532d0fa46607",
+          "sha256": "7359b1272f300f180dbaed2d2664e34ad4e408f93850f341672f2162cab11a37",
+          "sha1": "d3544fc043e23d232ad8bbf7c5adb33612ed4d90",
+          "md5": "6e0f31e5e1af9729378c375cc4def03b"
+        }
+      ]
+    }
+  ]
+}

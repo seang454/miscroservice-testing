@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-data-jpa-test",
+    "version": "4.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-test-autoconfigure",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-data-jpa",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-jpa-test",
+          "version": {
+            "requires": "4.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-data-jpa-test-4.0.1.jar",
+          "url": "spring-boot-data-jpa-test-4.0.1.jar",
+          "size": 9439,
+          "sha512": "3001953c555aad8a7fcdbafb8aaeceb7b19b4951f40bb6bfef0376c3315cb67be0ec160b0c4795b51cb38dcf47552b92256be4211c7c2352d84f955dc396b14a",
+          "sha256": "c650fd0245ffe324dc279a7e6ad85f851a92b1d7aac5b40484ea3158ab6a49c2",
+          "sha1": "df2f1f79e84446c1aed1e84332252656d6254253",
+          "md5": "56bf527d7d367129ba776e4bff945875"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-test-autoconfigure",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-data-jpa",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-jpa-test",
+          "version": {
+            "requires": "4.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-data-jpa-test-4.0.1.jar",
+          "url": "spring-boot-data-jpa-test-4.0.1.jar",
+          "size": 9439,
+          "sha512": "3001953c555aad8a7fcdbafb8aaeceb7b19b4951f40bb6bfef0376c3315cb67be0ec160b0c4795b51cb38dcf47552b92256be4211c7c2352d84f955dc396b14a",
+          "sha256": "c650fd0245ffe324dc279a7e6ad85f851a92b1d7aac5b40484ea3158ab6a49c2",
+          "sha1": "df2f1f79e84446c1aed1e84332252656d6254253",
+          "md5": "56bf527d7d367129ba776e4bff945875"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-data-jpa-test-4.0.1-javadoc.jar",
+          "url": "spring-boot-data-jpa-test-4.0.1-javadoc.jar",
+          "size": 110743,
+          "sha512": "5347fe46838e36a45a5d53fada5e69353e59e2e50ee7dfa120e76df5943c4472cefba29dc7e927fe2f4c741e2009b7b275df6c67c6f0c43798e30b8cee0d7862",
+          "sha256": "6e3a522ecbf89d7db27614a5e0bf6bc9cd24a8e7b9906c51ad4855429049129d",
+          "sha1": "0355cefa0ef3546517375b267d53d57c034c6e9e",
+          "md5": "22c46ef9a725541be133a093e9d15207"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-data-jpa-test-4.0.1-sources.jar",
+          "url": "spring-boot-data-jpa-test-4.0.1-sources.jar",
+          "size": 11580,
+          "sha512": "cbd152fa91b8aff3a8cb7bfd945ebdc3f784d9c93c6cce7343a040f96a88d7b866bc2df64f0e36eb04f700478231e3b5033ae41d82ef028c225d7db2ad0cde97",
+          "sha256": "624688c195c77bf144221bfc416a90618b646ea7c8886f569366f2ae85a9fb87",
+          "sha1": "a33d89b4d3138e6e876522294b71d298493f27db",
+          "md5": "05e96950dfd46355ae7c7fbed251a457"
+        }
+      ]
+    }
+  ]
+}

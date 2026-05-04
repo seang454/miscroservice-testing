@@ -1,0 +1,188 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-jackson2",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jdk8",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jsr310",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-parameter-names",
+          "version": {
+            "requires": "2.20.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-jackson2-4.0.2.jar",
+          "url": "spring-boot-jackson2-4.0.2.jar",
+          "size": 52891,
+          "sha512": "0dd90b871e56fba597764c1d04635737b5b896a7fd726959922581f326ced256a095e1dc7fc44913bd48db684e6016216a10e7f8def4b12a4110844fba7b249d",
+          "sha256": "c689a43455cb4a9cc20318ee279cf42a243069af057bbde4012dc9f09a7653a1",
+          "sha1": "57ecdf75177a1a7d066f147c7b71f4206d7f1958",
+          "md5": "14f29d22f1bad0b87564fcb71464f393"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "7.0.3"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jdk8",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jsr310",
+          "version": {
+            "requires": "2.20.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-parameter-names",
+          "version": {
+            "requires": "2.20.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-jackson2-4.0.2.jar",
+          "url": "spring-boot-jackson2-4.0.2.jar",
+          "size": 52891,
+          "sha512": "0dd90b871e56fba597764c1d04635737b5b896a7fd726959922581f326ced256a095e1dc7fc44913bd48db684e6016216a10e7f8def4b12a4110844fba7b249d",
+          "sha256": "c689a43455cb4a9cc20318ee279cf42a243069af057bbde4012dc9f09a7653a1",
+          "sha1": "57ecdf75177a1a7d066f147c7b71f4206d7f1958",
+          "md5": "14f29d22f1bad0b87564fcb71464f393"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-jackson2-4.0.2-javadoc.jar",
+          "url": "spring-boot-jackson2-4.0.2-javadoc.jar",
+          "size": 164991,
+          "sha512": "8ff29dd1d77daf66bff32038530f14cb60427199f43f9b982aa4a88adc92c44e68e6ee1191d8b82f9edcf5374b9b672acd0db2b4124b19763220866dcd8aa818",
+          "sha256": "1eff4c53560805003d42a8d4ace10e6101408146a964d20db84304fb1a551a7b",
+          "sha1": "d2242a4863d95688a4f54f8d174d40376939d450",
+          "md5": "b54d9dd9bbc524fd4ea94f3e6ac3522e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-jackson2-4.0.2-sources.jar",
+          "url": "spring-boot-jackson2-4.0.2-sources.jar",
+          "size": 29299,
+          "sha512": "31f6fd9ebb74ac4872cd3a45df6745364bd4e5df1eadb4ec0674095f7425ecfa6d9c541174a2c4f58faa133376ecc0c32f41aaf607619acbe817d59190b92aac",
+          "sha256": "c9dd5bb65d7243a899b9110c6fea9bb13b3c062e103b8de97ee524b1721059bd",
+          "sha1": "41044631bc7fb534c9cf44e41e8566f01ada82cc",
+          "md5": "f9dcb4a97235b51ae2a1c7c86880b9a9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.projectreactor.addons",
+    "module": "reactor-pool",
+    "version": "1.2.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.3"
+          }
+        },
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "reactor-pool-1.2.3.jar",
+          "url": "reactor-pool-1.2.3.jar",
+          "size": 60469,
+          "sha512": "d67c408445db091ae5a7c1f31f8e37937e58cf752f35c0e3b821e03832da2e8f7e48b5abae9e0d6c5caf2ae98d9b40ed670d1119fd35f73b1dc054c4e5dc0490",
+          "sha256": "5046a7512204227df7f9376e4fd8326515c6115298cccfee4106a208d7a6d89b",
+          "sha1": "22197aa3b37e42fc21f01895b556b2c754977c8f",
+          "md5": "7962dd2c6f50b00ec256441eaf5d0f39"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.3"
+          }
+        },
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "reactor-pool-1.2.3.jar",
+          "url": "reactor-pool-1.2.3.jar",
+          "size": 60469,
+          "sha512": "d67c408445db091ae5a7c1f31f8e37937e58cf752f35c0e3b821e03832da2e8f7e48b5abae9e0d6c5caf2ae98d9b40ed670d1119fd35f73b1dc054c4e5dc0490",
+          "sha256": "5046a7512204227df7f9376e4fd8326515c6115298cccfee4106a208d7a6d89b",
+          "sha1": "22197aa3b37e42fc21f01895b556b2c754977c8f",
+          "md5": "7962dd2c6f50b00ec256441eaf5d0f39"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-data-r2dbc",
+    "version": "4.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-data-commons",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-r2dbc",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "io.r2dbc",
+          "module": "r2dbc-spi",
+          "version": {
+            "requires": "1.0.0.RELEASE"
+          }
+        },
+        {
+          "group": "io.r2dbc",
+          "module": "r2dbc-pool",
+          "version": {
+            "requires": "1.0.2.RELEASE"
+          }
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-r2dbc",
+          "version": {
+            "requires": "4.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-data-r2dbc-4.0.3.jar",
+          "url": "spring-boot-data-r2dbc-4.0.3.jar",
+          "size": 12180,
+          "sha512": "1a563cab8ec3d564b55fb535dd1da18e00599e09d87fbc94ceded9c92e3f66ac2669ab82c1169c8505d92beaa87c198c039bf4e38561eaa1c067db80f0877aa0",
+          "sha256": "c116d9dc97d6bba5c9ae755dc0e384fcde63db8a5f5eeb76b4975542962892f0",
+          "sha1": "fa0807615d754887e7467d973fa39117f6ac5c1b",
+          "md5": "370916de90e26cedffe2ff3517fe826b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-data-commons",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-r2dbc",
+          "version": {
+            "requires": "4.0.3"
+          }
+        },
+        {
+          "group": "io.r2dbc",
+          "module": "r2dbc-spi",
+          "version": {
+            "requires": "1.0.0.RELEASE"
+          }
+        },
+        {
+          "group": "io.r2dbc",
+          "module": "r2dbc-pool",
+          "version": {
+            "requires": "1.0.2.RELEASE"
+          }
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-r2dbc",
+          "version": {
+            "requires": "4.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-data-r2dbc-4.0.3.jar",
+          "url": "spring-boot-data-r2dbc-4.0.3.jar",
+          "size": 12180,
+          "sha512": "1a563cab8ec3d564b55fb535dd1da18e00599e09d87fbc94ceded9c92e3f66ac2669ab82c1169c8505d92beaa87c198c039bf4e38561eaa1c067db80f0877aa0",
+          "sha256": "c116d9dc97d6bba5c9ae755dc0e384fcde63db8a5f5eeb76b4975542962892f0",
+          "sha1": "fa0807615d754887e7467d973fa39117f6ac5c1b",
+          "md5": "370916de90e26cedffe2ff3517fe826b"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-data-r2dbc-4.0.3-javadoc.jar",
+          "url": "spring-boot-data-r2dbc-4.0.3-javadoc.jar",
+          "size": 108932,
+          "sha512": "972450eb40041a184edcfef800ea25399d0f5c22a411fbeb3b05b3317ff202cae4f96f3cca76b1ba8b566a161648a08bec5c4464fd651be4b0619a347b5454b5",
+          "sha256": "61ec592fc28387329851ba4b994b10549b157ac95f5fe7ded465722d430c103a",
+          "sha1": "f8e9ef1c3c7dd3e07179a2f5d266f16e7636590e",
+          "md5": "309d1e0b9f8d08aa315b3e6c1bb6d1a7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-data-r2dbc-4.0.3-sources.jar",
+          "url": "spring-boot-data-r2dbc-4.0.3-sources.jar",
+          "size": 10594,
+          "sha512": "177d9575b742fc5ccb5f14492df8d877ee6ce13638b1c85b00b1c6025ae2b0d5ccc54a73e61a163583e21e7def820b253a3f03d7b4e0d9d6b1e8e4c20805a58d",
+          "sha256": "529a8cc674f3ea3b808e31930837e6f4058fe3710d5d4f2af54e34d803780bfb",
+          "sha1": "8696fea0b6e1857d730f54f83c7f67f54c62a628",
+          "md5": "2c886c3a30924fe89ecc6065bb969f40"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.security",
+    "module": "spring-security-oauth2-jose",
+    "version": "7.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "com.nimbusds",
+          "module": "nimbus-jose-jwt",
+          "version": {
+            "requires": "10.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-oauth2-jose-7.0.2.jar",
+          "url": "spring-security-oauth2-jose-7.0.2.jar",
+          "size": 139456,
+          "sha512": "1311a0d7b33998fab1564e50660e5f99161b82188d9cfac870cad654263f37a4f1c3b4f0a49cafc040ce95edb5777deead771e8eb2f7a7af592f8e178e7c555d",
+          "sha256": "1c948248fbd0800dab54310bf1299de9a947325976f39ada6878f6c7017e954b",
+          "sha1": "dea3860212a4b0e84e9aaa5fd53eacf31b6b7d3b",
+          "md5": "3cb0b43c7ecc9c4447e2d4158a6be796"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "com.nimbusds",
+          "module": "nimbus-jose-jwt",
+          "version": {
+            "requires": "10.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-oauth2-jose-7.0.2.jar",
+          "url": "spring-security-oauth2-jose-7.0.2.jar",
+          "size": 139456,
+          "sha512": "1311a0d7b33998fab1564e50660e5f99161b82188d9cfac870cad654263f37a4f1c3b4f0a49cafc040ce95edb5777deead771e8eb2f7a7af592f8e178e7c555d",
+          "sha256": "1c948248fbd0800dab54310bf1299de9a947325976f39ada6878f6c7017e954b",
+          "sha1": "dea3860212a4b0e84e9aaa5fd53eacf31b6b7d3b",
+          "md5": "3cb0b43c7ecc9c4447e2d4158a6be796"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-oauth2-jose-7.0.2-javadoc.jar",
+          "url": "spring-security-oauth2-jose-7.0.2-javadoc.jar",
+          "size": 300097,
+          "sha512": "7a22db266ea182023305ef49499993acb9cab1d735fda6bcbc6a8d8fb00dab1017d5c1ce6d39ca3ea05b17e55dd0680a7243b23ba5779da5cc4dd291ef7ffe43",
+          "sha256": "a68c9971d0af64d9a6a799aec23af35a94fdc9c1839ef426f5e225ca5344a2fd",
+          "sha1": "ffc02041a3446b5458661edbf5064a922acf9fa1",
+          "md5": "99cf288b8325d493bc9118571b06bc9a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-oauth2-jose-7.0.2-sources.jar",
+          "url": "spring-security-oauth2-jose-7.0.2-sources.jar",
+          "size": 88975,
+          "sha512": "47c417d34bbdb9ff4121f2b912a36a69781dfc5e8d47f391e8ddcd1c718236260f0179093566367be7998b2e2711202f291d1ecc4c0bc7577be7a2113da667de",
+          "sha256": "9785ec1e2c2e61d0f234685df388e8a9ae4a0d09357e034d399ad0ca8e3f9e6d",
+          "sha1": "801a611d7ed5bb03b276a781433a367c58da79b5",
+          "md5": "e53d55540a4b34a95406857072726462"
+        }
+      ]
+    }
+  ]
+}

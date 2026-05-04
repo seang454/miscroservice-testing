@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-cache",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context-support",
+          "version": {
+            "requires": "7.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-cache-4.0.2.jar",
+          "url": "spring-boot-cache-4.0.2.jar",
+          "size": 81727,
+          "sha512": "03c7b2328713d5796995329f2b5acf4c693e21c32e6169913b182bbe36d45845d4f19d929db9908b378b6db24325356c7f774f8409de4eff98ffbaaa4e831a92",
+          "sha256": "981529ad19eb94d5fa8c44978bb6bfcaec93e538fcbf590a07c51aca17cc1f0c",
+          "sha1": "4b6c1dba62f4ca239d0ea8d7168ab89638c83cb7",
+          "md5": "3df28d8dc49ce69df00159a64969371b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context-support",
+          "version": {
+            "requires": "7.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-cache-4.0.2.jar",
+          "url": "spring-boot-cache-4.0.2.jar",
+          "size": 81727,
+          "sha512": "03c7b2328713d5796995329f2b5acf4c693e21c32e6169913b182bbe36d45845d4f19d929db9908b378b6db24325356c7f774f8409de4eff98ffbaaa4e831a92",
+          "sha256": "981529ad19eb94d5fa8c44978bb6bfcaec93e538fcbf590a07c51aca17cc1f0c",
+          "sha1": "4b6c1dba62f4ca239d0ea8d7168ab89638c83cb7",
+          "md5": "3df28d8dc49ce69df00159a64969371b"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-cache-4.0.2-javadoc.jar",
+          "url": "spring-boot-cache-4.0.2-javadoc.jar",
+          "size": 217488,
+          "sha512": "8edcf9d0a613cf1cba5b3bb127a53baaf3084f8097b9b91b8a85d9700f7861ea36f431864f9dfeceabb2049b1a809260a26cd3f32ef49b18f9b0b4e24a37ec3e",
+          "sha256": "23d302531ca5208e4ba8d6f0266fd1785242b8133725298fa4b4d14dcacf8219",
+          "sha1": "7c88f918b16ff3d10d98f5ef92c2183ea235be08",
+          "md5": "e2c7955247c82857359ddb12326193e2"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-cache-4.0.2-sources.jar",
+          "url": "spring-boot-cache-4.0.2-sources.jar",
+          "size": 52114,
+          "sha512": "c7c014f29cff399492228c4f576ac76ba270a4203bd214800d39ed4366aaf94e6a978d4222c138520d1021c0d2798ac25e1b18a8b63ac1036c947447d8481c83",
+          "sha256": "1f0c38ea5efff96abbddd7af5bd6e167394d3bd5d10d0351b71fba45def78c5c",
+          "sha1": "4b76296b05e9a23d33b10e39cc1f49b86a3a220a",
+          "md5": "0f40034f6c2a0b76fe36d67e3f190841"
+        }
+      ]
+    }
+  ]
+}

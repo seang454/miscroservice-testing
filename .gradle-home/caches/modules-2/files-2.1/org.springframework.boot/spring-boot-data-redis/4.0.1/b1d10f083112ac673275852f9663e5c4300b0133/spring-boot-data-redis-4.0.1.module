@@ -1,0 +1,181 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-data-redis",
+    "version": "4.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-data-commons",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-transaction",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "io.lettuce",
+          "module": "lettuce-core",
+          "version": {
+            "requires": "6.8.1.RELEASE"
+          }
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-redis",
+          "version": {
+            "requires": "4.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-data-redis-4.0.1.jar",
+          "url": "spring-boot-data-redis-4.0.1.jar",
+          "size": 83103,
+          "sha512": "3e76343534eca0319e77f467762f2ab1696eb0d6e9121dcf9b44b6099973472c67cc6ae9a3b1dbc18d622e7cad4a016dc77576aeb96cbd2c0fc07d39676aa5ae",
+          "sha256": "124757ab9758c10930c82217ccaeda65bebbdcc16b00a4db426b18ba1f65f3ae",
+          "sha1": "0a2af9fa576f5e2d110be00c061e2855a7c3cf4f",
+          "md5": "dc3003ea2542c9b3a5374c1922ac12dc"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-netty",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-data-commons",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-transaction",
+          "version": {
+            "requires": "4.0.1"
+          }
+        },
+        {
+          "group": "io.lettuce",
+          "module": "lettuce-core",
+          "version": {
+            "requires": "6.8.1.RELEASE"
+          }
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-redis",
+          "version": {
+            "requires": "4.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-data-redis-4.0.1.jar",
+          "url": "spring-boot-data-redis-4.0.1.jar",
+          "size": 83103,
+          "sha512": "3e76343534eca0319e77f467762f2ab1696eb0d6e9121dcf9b44b6099973472c67cc6ae9a3b1dbc18d622e7cad4a016dc77576aeb96cbd2c0fc07d39676aa5ae",
+          "sha256": "124757ab9758c10930c82217ccaeda65bebbdcc16b00a4db426b18ba1f65f3ae",
+          "sha1": "0a2af9fa576f5e2d110be00c061e2855a7c3cf4f",
+          "md5": "dc3003ea2542c9b3a5374c1922ac12dc"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-data-redis-4.0.1-javadoc.jar",
+          "url": "spring-boot-data-redis-4.0.1-javadoc.jar",
+          "size": 210835,
+          "sha512": "337a58b9d81f165d03a2c25d0378ea1c1eb3b7b32bab565a653f7881a7d12d179cf0ccd28e0def3490d02839740f7bbbe275dcbee536a5c75d50dc8f64e293f6",
+          "sha256": "40b2b121412a2790994215741040fe09dd2df6b67ef94f277bd01f5194c1fe32",
+          "sha1": "b789f1b36e23a38e2cf95f271494f61db514fb0a",
+          "md5": "fc483fbdb82ed482195fb119c6572f59"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-data-redis-4.0.1-sources.jar",
+          "url": "spring-boot-data-redis-4.0.1-sources.jar",
+          "size": 49164,
+          "sha512": "ac8fc65df14475cdd1308d49b45d0b92cc3955b2baaff978c6b44944746d1aea53708654ab6ec79d052049fdb3f7f408ffda8780ec08c575acf3d63219b0b4be",
+          "sha256": "d373a07331e2865a77547fb56481f0c9696ddf0a48cbc1d304f5673bcab5a4f7",
+          "sha1": "65dce2f45ad0f5d1e7d00d1a3cedd448c74fa636",
+          "md5": "13a99354bd3b51a47ff182f5e7a66d5c"
+        }
+      ]
+    }
+  ]
+}

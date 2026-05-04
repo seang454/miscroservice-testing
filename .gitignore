@@ -1,16 +1,57 @@
-# Gradle cache and build outputs
-.gradle-home/
+# ===== GRADLE =====
 .gradle/
+.gradle-home/
 build/
 **/build/
+!gradle/wrapper/gradle-wrapper.jar
 
-# IDE files
+# ===== MAVEN (if any module uses it) =====
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# ===== IDE =====
 .idea/
 *.iml
+*.iws
+*.ipr
+.vscode/
+*.classpath
+*.project
+*.factorypath
+.settings/
 
-# Logs
+# ===== LOGS =====
 logs/
+*.log
+*.log.*
 
-# OS files
+# ===== OS =====
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# ===== SPRING BOOT =====
+# Local environment overrides (keep application.yml, ignore local secrets)
+**/application-local.yml
+**/application-local.properties
+
+# ===== SECRETS / CREDENTIALS =====
+*.env
+.env
+*.pem
+*.key
+*.jks
+*.p12
+*.pfx
+secrets/
+
+# ===== DOCKER (keep Dockerfiles, ignore local override) =====
+docker-compose.override.yml
+
+# ===== COMPILED / TEMP =====
+*.class
+*.jar
+*.war
+*.ear
+out/
+tmp/

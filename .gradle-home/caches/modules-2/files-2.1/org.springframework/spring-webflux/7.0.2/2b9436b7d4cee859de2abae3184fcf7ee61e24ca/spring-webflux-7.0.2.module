@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-webflux",
+    "version": "7.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-webflux-7.0.2.jar",
+          "url": "spring-webflux-7.0.2.jar",
+          "size": 1015595,
+          "sha512": "d9896603b81b152d12f91d5180a25625a281f6269315c1dad17664f2521f525cd9be65357cf577783ba2abe00bf919c34aeecf5d7c9039e0bcc3564de9bf7d0a",
+          "sha256": "6fcf383e0248828b95b0b5ca218c4658a9aea1c5306da71ec80c61f91bc604cf",
+          "sha1": "12a76bed5471aa5d9a7aee80f94a119ac228fec8",
+          "md5": "aec1feeaa0a52acbc8d4659e80608862"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.8.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-webflux-7.0.2.jar",
+          "url": "spring-webflux-7.0.2.jar",
+          "size": 1015595,
+          "sha512": "d9896603b81b152d12f91d5180a25625a281f6269315c1dad17664f2521f525cd9be65357cf577783ba2abe00bf919c34aeecf5d7c9039e0bcc3564de9bf7d0a",
+          "sha256": "6fcf383e0248828b95b0b5ca218c4658a9aea1c5306da71ec80c61f91bc604cf",
+          "sha1": "12a76bed5471aa5d9a7aee80f94a119ac228fec8",
+          "md5": "aec1feeaa0a52acbc8d4659e80608862"
+        }
+      ]
+    }
+  ]
+}

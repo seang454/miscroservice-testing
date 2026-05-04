@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-configuration-processor",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "spring-boot-configuration-processor-4.0.2.jar",
+          "url": "spring-boot-configuration-processor-4.0.2.jar",
+          "size": 142486,
+          "sha512": "b5f2174b1e126b7aca22fdef7ff6875d4a0bf397a60d476252f85659dc11774c20cd7c25f35bc36a4a4864cd8803b3f6ec21d04e5329b942e0d57d0e223003ba",
+          "sha256": "1d3c3d6363df05d0a7d2181eb7c0bf6067dbc0624d61958ffccdb20048dcbcfc",
+          "sha1": "5ff5e4fb5a9666b756a3111a41b194fe4f3793f2",
+          "md5": "a1490af0472d73842e52f63bd0f85e07"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-configuration-processor-4.0.2.jar",
+          "url": "spring-boot-configuration-processor-4.0.2.jar",
+          "size": 142486,
+          "sha512": "b5f2174b1e126b7aca22fdef7ff6875d4a0bf397a60d476252f85659dc11774c20cd7c25f35bc36a4a4864cd8803b3f6ec21d04e5329b942e0d57d0e223003ba",
+          "sha256": "1d3c3d6363df05d0a7d2181eb7c0bf6067dbc0624d61958ffccdb20048dcbcfc",
+          "sha1": "5ff5e4fb5a9666b756a3111a41b194fe4f3793f2",
+          "md5": "a1490af0472d73842e52f63bd0f85e07"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-configuration-processor-4.0.2-javadoc.jar",
+          "url": "spring-boot-configuration-processor-4.0.2-javadoc.jar",
+          "size": 213680,
+          "sha512": "8eec94bbbcb317c3e68fd08c7fa030bb8e559fe636f2a448f51f44997d747d7952c575dea8852d2513aef32edb5859d6438880425231f66582b95ce745e24582",
+          "sha256": "490fe58a1585f89b83491e8a6441cb870696cfde4a171c58576011d26367fe20",
+          "sha1": "85fde38bbaa011b0d85cdf41fdd6745544db143f",
+          "md5": "4b2b79b86a0265b4225764f083904a4a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-configuration-processor-4.0.2-sources.jar",
+          "url": "spring-boot-configuration-processor-4.0.2-sources.jar",
+          "size": 89976,
+          "sha512": "bcddd43361bbf295aa67d1f0b0894c668fd771995122d6e16c7c63f1e147760f139077b0b88bb1f3d6339b60b22cdfb6817a531071edee070f8790e082f99ed2",
+          "sha256": "b71c1bea1b4c698fb6172150188b43102345fc0249dcca213e4bd666dc8b5fd7",
+          "sha1": "8ef7171455ade451e664c2134f319af709ef7489",
+          "md5": "a39c710f0f778ee28b652eb986cca6ba"
+        }
+      ]
+    }
+  ]
+}

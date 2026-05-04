@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-actuator-autoconfigure",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-autoconfigure",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-actuator",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-actuator-autoconfigure-4.0.2.jar",
+          "url": "spring-boot-actuator-autoconfigure-4.0.2.jar",
+          "size": 138355,
+          "sha512": "15ec234913fc5d1964c56bfcf5099622ac4cc747e8d4849113b0875c52c4d946b12afdfeda687004350dafeaa9e419f836a42cf97ef226f06360600aef9a4a25",
+          "sha256": "5e58d7a9c956e9929d78f2ba3943e60f7b18efc075c9f7d2d768bb9bd0e2a6a0",
+          "sha1": "bea766fc67ead52d0613bef410f054fd64a0e55c",
+          "md5": "1f846c9013cc4fc022ba6b7b70587ed7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-autoconfigure",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-actuator",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-actuator-autoconfigure-4.0.2.jar",
+          "url": "spring-boot-actuator-autoconfigure-4.0.2.jar",
+          "size": 138355,
+          "sha512": "15ec234913fc5d1964c56bfcf5099622ac4cc747e8d4849113b0875c52c4d946b12afdfeda687004350dafeaa9e419f836a42cf97ef226f06360600aef9a4a25",
+          "sha256": "5e58d7a9c956e9929d78f2ba3943e60f7b18efc075c9f7d2d768bb9bd0e2a6a0",
+          "sha1": "bea766fc67ead52d0613bef410f054fd64a0e55c",
+          "md5": "1f846c9013cc4fc022ba6b7b70587ed7"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-actuator-autoconfigure-4.0.2-javadoc.jar",
+          "url": "spring-boot-actuator-autoconfigure-4.0.2-javadoc.jar",
+          "size": 371902,
+          "sha512": "29ac70925bfb015c0635dd47d81f38d6edd44bdac748049a1eb6c81621fcee2030494d28d183be45d41085467f0c41d07a61d978a01d47e2d95ee5b4b828c8c0",
+          "sha256": "18ef0f15ccf4c931852a3cd5f757f6756957d95c5b03759479d34311f46c6d47",
+          "sha1": "c6e7e1d4b2e485fee5b96e610ab88f9b46ed0451",
+          "md5": "f430194a685a99aba711055d982be60a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-actuator-autoconfigure-4.0.2-sources.jar",
+          "url": "spring-boot-actuator-autoconfigure-4.0.2-sources.jar",
+          "size": 104895,
+          "sha512": "f9d41f9682bba69dbd34c048a5dddbf24225b0ff05c2f1b61e4bddcf798124835a21381c84c4589aff964ec2105e2ffb6a42153d47126abe1114557fc9a9c55a",
+          "sha256": "7c87999b51fd21624d6aa5453e2420f8b4583faf727ab33c0875ee742a356e8b",
+          "sha1": "149f408c5ff3636f9a9a5e7d2d4030e94c209d74",
+          "md5": "6166d149c28868e6ac60300c5817952b"
+        }
+      ]
+    }
+  ]
+}

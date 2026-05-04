@@ -1,0 +1,177 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "tools.jackson.datatype",
+    "module": "jackson-datatype-joda",
+    "version": "3.0.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-annotations",
+          "version": {
+            "requires": "2.20"
+          }
+        },
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "3.0.4"
+          }
+        },
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "3.0.4"
+          }
+        },
+        {
+          "group": "joda-time",
+          "module": "joda-time",
+          "version": {
+            "requires": "2.12.7"
+          }
+        },
+        {
+          "group": "tools.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "3.0.4"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        }
+      ],
+      "files": [
+        {
+          "name": "jackson-datatype-joda-3.0.4.jar",
+          "url": "jackson-datatype-joda-3.0.4.jar",
+          "size": 74853,
+          "sha512": "305c63667ac93018e3f65522570109e7d92f9b09e5680950b1cc766cb209304833f21e3ce1bde346b9fe85487892273096188d6c8df406556ecbcf650cfc7057",
+          "sha256": "106088da2c6b446917c2f541789e07dc8ba14569d686d048dfc7fbab52fa76a7",
+          "sha1": "f62fb1b14175a6d1ce29c7acec410c7560efdaa1",
+          "md5": "c0e8017fed6de0038f20bee8a73482e0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-annotations",
+          "version": {
+            "requires": "2.20"
+          }
+        },
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "3.0.4"
+          }
+        },
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "3.0.4"
+          }
+        },
+        {
+          "group": "joda-time",
+          "module": "joda-time",
+          "version": {
+            "requires": "2.12.7"
+          }
+        },
+        {
+          "group": "tools.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "3.0.4"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        }
+      ],
+      "files": [
+        {
+          "name": "jackson-datatype-joda-3.0.4.jar",
+          "url": "jackson-datatype-joda-3.0.4.jar",
+          "size": 74853,
+          "sha512": "305c63667ac93018e3f65522570109e7d92f9b09e5680950b1cc766cb209304833f21e3ce1bde346b9fe85487892273096188d6c8df406556ecbcf650cfc7057",
+          "sha256": "106088da2c6b446917c2f541789e07dc8ba14569d686d048dfc7fbab52fa76a7",
+          "sha1": "f62fb1b14175a6d1ce29c7acec410c7560efdaa1",
+          "md5": "c0e8017fed6de0038f20bee8a73482e0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "name": "jackson-datatype-joda-3.0.4-javadoc.jar",
+          "url": "jackson-datatype-joda-3.0.4-javadoc.jar",
+          "size": 354558,
+          "sha512": "5d59321e12cfa562920d944b853b7533526c280f4548450ecdbad584d6ac05387bb2249c26a9a8cc98b1abcd6f9a8d9882d4d495df3cd0c6f7e1dd14b6ff7a6e",
+          "sha256": "213ec44f5dd8f26904a101bb354e45b2cd452b0ba38b5941aded5617f494238c",
+          "sha1": "30f0b74c1d6c08f3aa380d19c9091b98a1e4c4fa",
+          "md5": "30b64c519498a33ff03bceaeb61c7fae"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "name": "jackson-datatype-joda-3.0.4-sources.jar",
+          "url": "jackson-datatype-joda-3.0.4-sources.jar",
+          "size": 48520,
+          "sha512": "cc6a9be7c6fa9a56a313f63a05c99a6a568411864220ec9f9136d5f6d9b96eb82fb550defd470c2f8f11e38e1b6b8aa77eea79db938ff5ec58c544ad09bab485",
+          "sha256": "a37a32156381fd404da229b23b0c713deaf57c443293ae3d75ed45b2eead418b",
+          "sha1": "5df16aa518ac76eb034bfc118d3448422cd4e1f9",
+          "md5": "71f21bb03ee4eb1797417a41db0d7ea3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.netflix.eureka",
+    "module": "eureka-core-jersey3",
+    "version": "2.0.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.netflix.eureka",
+          "module": "eureka-core",
+          "version": {
+            "requires": "2.0.5"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "jsr311-api"
+            },
+            {
+              "group": "com.sun.jersey",
+              "module": "*"
+            },
+            {
+              "group": "com.sun.jersey.contribs",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.netflix.eureka",
+          "module": "eureka-client-jersey3",
+          "version": {
+            "requires": "2.0.5"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "jsr311-api"
+            },
+            {
+              "group": "com.sun.jersey",
+              "module": "*"
+            },
+            {
+              "group": "com.sun.jersey.contribs",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.glassfish.jersey.core",
+          "module": "jersey-client",
+          "version": {
+            "requires": "3.0.5"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "jsr311-api"
+            },
+            {
+              "group": "com.sun.jersey",
+              "module": "*"
+            },
+            {
+              "group": "com.sun.jersey.contribs",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.glassfish.jersey.connectors",
+          "module": "jersey-apache-connector",
+          "version": {
+            "requires": "3.0.5"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "jsr311-api"
+            },
+            {
+              "group": "com.sun.jersey",
+              "module": "*"
+            },
+            {
+              "group": "com.sun.jersey.contribs",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "eureka-core-jersey3-2.0.5.jar",
+          "url": "eureka-core-jersey3-2.0.5.jar",
+          "size": 16256,
+          "sha512": "70d7720023af3c9ebdda9afafd694a5da69ec3e6ce13c9df51e68b9b3be49901faaaa030fd820619ab8c41e86158852411b9613f290f696230c2d7af635aef84",
+          "sha256": "24ed021d8fc87e4fc7fb3742622baea7db9c4a321a43b5fd9e0d341dee14950b",
+          "sha1": "28e39951375d3bfbd9860bd2538bd4775fc4911d",
+          "md5": "014e148cca1a7748af1c1c2655fdc4e1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.netflix.eureka",
+          "module": "eureka-core",
+          "version": {
+            "requires": "2.0.5"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "jsr311-api"
+            },
+            {
+              "group": "com.sun.jersey",
+              "module": "*"
+            },
+            {
+              "group": "com.sun.jersey.contribs",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.netflix.eureka",
+          "module": "eureka-client-jersey3",
+          "version": {
+            "requires": "2.0.5"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "jsr311-api"
+            },
+            {
+              "group": "com.sun.jersey",
+              "module": "*"
+            },
+            {
+              "group": "com.sun.jersey.contribs",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.glassfish.jersey.core",
+          "module": "jersey-client",
+          "version": {
+            "requires": "3.0.5"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "jsr311-api"
+            },
+            {
+              "group": "com.sun.jersey",
+              "module": "*"
+            },
+            {
+              "group": "com.sun.jersey.contribs",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.glassfish.jersey.connectors",
+          "module": "jersey-apache-connector",
+          "version": {
+            "requires": "3.0.5"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "jsr311-api"
+            },
+            {
+              "group": "com.sun.jersey",
+              "module": "*"
+            },
+            {
+              "group": "com.sun.jersey.contribs",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "eureka-core-jersey3-2.0.5.jar",
+          "url": "eureka-core-jersey3-2.0.5.jar",
+          "size": 16256,
+          "sha512": "70d7720023af3c9ebdda9afafd694a5da69ec3e6ce13c9df51e68b9b3be49901faaaa030fd820619ab8c41e86158852411b9613f290f696230c2d7af635aef84",
+          "sha256": "24ed021d8fc87e4fc7fb3742622baea7db9c4a321a43b5fd9e0d341dee14950b",
+          "sha1": "28e39951375d3bfbd9860bd2538bd4775fc4911d",
+          "md5": "014e148cca1a7748af1c1c2655fdc4e1"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "eureka-core-jersey3-2.0.5-javadoc.jar",
+          "url": "eureka-core-jersey3-2.0.5-javadoc.jar",
+          "size": 340307,
+          "sha512": "d6b13f10417b7599ae18d5ef391dbfd491210d74274111e94edba967a1c91b18070d3bd3071f901a5759d81f58f1153ca99d6e3dabf5c586acea33d129d1ad0a",
+          "sha256": "2cb5726b68e1dfa3b990ee64c9d31c43a4c3d19b8dacb237caf1da0a68a2a49b",
+          "sha1": "c3d916ff5f3e1bc839baea1a6180296d671bf7b9",
+          "md5": "e4d11d8cf302b17c380b549c7b3c46b5"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "eureka-core-jersey3-2.0.5-sources.jar",
+          "url": "eureka-core-jersey3-2.0.5-sources.jar",
+          "size": 9397,
+          "sha512": "83a9aab4c3af15cbeb98bba074c114fec0702e85cf9a31697a8d0efed3d42562cd49b26bdc8ef4bc4ceb7234cce8e1a98784ffd0ee4742ce0adf327b3e29a058",
+          "sha256": "90e22dcf32f121f3acdc8504a14ad7176f8721bbef602f9a3251a36762b79c88",
+          "sha1": "3ff54613e1a1d3b74d3ed8ff0531428febc1eadc",
+          "md5": "6da517a7f1482ac5b007c924ee739d8b"
+        }
+      ]
+    }
+  ]
+}

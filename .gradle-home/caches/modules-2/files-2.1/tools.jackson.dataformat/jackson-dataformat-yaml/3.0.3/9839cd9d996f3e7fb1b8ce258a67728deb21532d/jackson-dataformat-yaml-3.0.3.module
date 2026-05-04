@@ -1,0 +1,163 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "tools.jackson.dataformat",
+    "module": "jackson-dataformat-yaml",
+    "version": "3.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "3.0.3"
+          }
+        },
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "3.0.3"
+          }
+        },
+        {
+          "group": "org.snakeyaml",
+          "module": "snakeyaml-engine",
+          "version": {
+            "requires": "2.10"
+          }
+        },
+        {
+          "group": "tools.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "3.0.3"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        }
+      ],
+      "files": [
+        {
+          "name": "jackson-dataformat-yaml-3.0.3.jar",
+          "url": "jackson-dataformat-yaml-3.0.3.jar",
+          "size": 54974,
+          "sha512": "3b0ce7e8ff2f0be52830fe7c5492b15a5dceab7fae9730f63a67cc39d075a5e02a502bfe253a97bfdbc47d2992616d14b53a45431128fb950b5473e91e40faf8",
+          "sha256": "f194f812dabe781afdd8217adf6f505c114d809e64501882ed92b27a79677778",
+          "sha1": "e90b1fc68b51a8a2eba7c768f3578fec20c0f67f",
+          "md5": "3487e0d7a068419354e9350248ea13cf"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "3.0.3"
+          }
+        },
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "3.0.3"
+          }
+        },
+        {
+          "group": "org.snakeyaml",
+          "module": "snakeyaml-engine",
+          "version": {
+            "requires": "2.10"
+          }
+        },
+        {
+          "group": "tools.jackson",
+          "module": "jackson-bom",
+          "version": {
+            "requires": "3.0.3"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        }
+      ],
+      "files": [
+        {
+          "name": "jackson-dataformat-yaml-3.0.3.jar",
+          "url": "jackson-dataformat-yaml-3.0.3.jar",
+          "size": 54974,
+          "sha512": "3b0ce7e8ff2f0be52830fe7c5492b15a5dceab7fae9730f63a67cc39d075a5e02a502bfe253a97bfdbc47d2992616d14b53a45431128fb950b5473e91e40faf8",
+          "sha256": "f194f812dabe781afdd8217adf6f505c114d809e64501882ed92b27a79677778",
+          "sha1": "e90b1fc68b51a8a2eba7c768f3578fec20c0f67f",
+          "md5": "3487e0d7a068419354e9350248ea13cf"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "name": "jackson-dataformat-yaml-3.0.3-javadoc.jar",
+          "url": "jackson-dataformat-yaml-3.0.3-javadoc.jar",
+          "size": 218399,
+          "sha512": "33fdff7735e53d68df8f78fc2a62cbb05b068fe4fdd1b6ca89e0dd4b4a9e0bde0930b29eafcb60453da6dc764df5c1d3172fd89d644d365893ae8114efdbfaf5",
+          "sha256": "efb60ceed0d03074d6cbcee6de07598e36e5617326960c37e3417609912be253",
+          "sha1": "9b036859694140d8150c9e6cc2f8e08fe4fd04a2",
+          "md5": "b91105fa867b05ea95eafec9d04fdae8"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [],
+      "files": [
+        {
+          "name": "jackson-dataformat-yaml-3.0.3-sources.jar",
+          "url": "jackson-dataformat-yaml-3.0.3-sources.jar",
+          "size": 43662,
+          "sha512": "a094e43e8c7d2c09aee2da489ac49cb31fbeedf330ce5f3af5d6bbf02a9d7f06a601177c0819e0c1fb968ab273e49fbb362901bb771bc47bd5d02b5476067c04",
+          "sha256": "dabb646d97e015d43b01e906bd091a9970264dbdd1378afc4fd656f6c7651405",
+          "sha1": "6c41176014710fe04f251f0e0fe699904e3f50f4",
+          "md5": "672049c1e7a6746ec3f6e3551b101239"
+        }
+      ]
+    }
+  ]
+}

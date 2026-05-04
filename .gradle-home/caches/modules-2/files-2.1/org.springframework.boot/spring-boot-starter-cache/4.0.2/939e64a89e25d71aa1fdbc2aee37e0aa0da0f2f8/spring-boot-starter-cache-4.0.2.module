@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-cache",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-cache",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-cache-4.0.2.jar",
+          "url": "spring-boot-starter-cache-4.0.2.jar",
+          "size": 2005,
+          "sha512": "18bb32f517bf450b246fcd80292bf70aa39ad26c4e633aadacb34073346089358cf7a29242d32735a84ed4e9496994c3ee2677afb0807366e4ba6f4205c59f92",
+          "sha256": "05bdaee20636bdc3a78a6735d1db43841f829a22322eefc4e0386e5d1e2c22b1",
+          "sha1": "8bf39d187e5ec1dd5fd317eb9be34aee01beefb3",
+          "md5": "4eac1a1c57b307638c513979cbc03202"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-cache",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-cache-4.0.2.jar",
+          "url": "spring-boot-starter-cache-4.0.2.jar",
+          "size": 2005,
+          "sha512": "18bb32f517bf450b246fcd80292bf70aa39ad26c4e633aadacb34073346089358cf7a29242d32735a84ed4e9496994c3ee2677afb0807366e4ba6f4205c59f92",
+          "sha256": "05bdaee20636bdc3a78a6735d1db43841f829a22322eefc4e0386e5d1e2c22b1",
+          "sha1": "8bf39d187e5ec1dd5fd317eb9be34aee01beefb3",
+          "md5": "4eac1a1c57b307638c513979cbc03202"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-cache-4.0.2-javadoc.jar",
+          "url": "spring-boot-starter-cache-4.0.2-javadoc.jar",
+          "size": 2005,
+          "sha512": "18bb32f517bf450b246fcd80292bf70aa39ad26c4e633aadacb34073346089358cf7a29242d32735a84ed4e9496994c3ee2677afb0807366e4ba6f4205c59f92",
+          "sha256": "05bdaee20636bdc3a78a6735d1db43841f829a22322eefc4e0386e5d1e2c22b1",
+          "sha1": "8bf39d187e5ec1dd5fd317eb9be34aee01beefb3",
+          "md5": "4eac1a1c57b307638c513979cbc03202"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-cache-4.0.2-sources.jar",
+          "url": "spring-boot-starter-cache-4.0.2-sources.jar",
+          "size": 2005,
+          "sha512": "18bb32f517bf450b246fcd80292bf70aa39ad26c4e633aadacb34073346089358cf7a29242d32735a84ed4e9496994c3ee2677afb0807366e4ba6f4205c59f92",
+          "sha256": "05bdaee20636bdc3a78a6735d1db43841f829a22322eefc4e0386e5d1e2c22b1",
+          "sha1": "8bf39d187e5ec1dd5fd317eb9be34aee01beefb3",
+          "md5": "4eac1a1c57b307638c513979cbc03202"
+        }
+      ]
+    }
+  ]
+}

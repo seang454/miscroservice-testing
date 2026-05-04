@@ -1,0 +1,214 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.security",
+    "module": "spring-security-oauth2-authorization-server",
+    "version": "7.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-web",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-jose",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-resource-server",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.2"
+          },
+          "excludes": [
+            {
+              "group": "commons-logging",
+              "module": "commons-logging"
+            }
+          ]
+        },
+        {
+          "group": "com.nimbusds",
+          "module": "nimbus-jose-jwt",
+          "version": {
+            "requires": "10.4"
+          }
+        },
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "3.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-oauth2-authorization-server-7.0.2.jar",
+          "url": "spring-security-oauth2-authorization-server-7.0.2.jar",
+          "size": 596478,
+          "sha512": "b17c4d28d3312ca599929744ba81ceda9cabb78401d2c04f2bdc9855a3ddde0a901ec924170c0910584a3a2cbb279c92c69a3cd407792769b3ba709d821ffeff",
+          "sha256": "66cadf39ded40d161dbeca1ef56aea767cbd537e5f1a36d1281265072addce26",
+          "sha1": "03566e925f6bbabb45b3f5c1ce2c62bbfe2e0a73",
+          "md5": "d26e0188ab115e2a92329b449f12d185"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-web",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-core",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-jose",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-resource-server",
+          "version": {
+            "requires": "7.0.2"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.2"
+          },
+          "excludes": [
+            {
+              "group": "commons-logging",
+              "module": "commons-logging"
+            }
+          ]
+        },
+        {
+          "group": "com.nimbusds",
+          "module": "nimbus-jose-jwt",
+          "version": {
+            "requires": "10.4"
+          }
+        },
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "3.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-oauth2-authorization-server-7.0.2.jar",
+          "url": "spring-security-oauth2-authorization-server-7.0.2.jar",
+          "size": 596478,
+          "sha512": "b17c4d28d3312ca599929744ba81ceda9cabb78401d2c04f2bdc9855a3ddde0a901ec924170c0910584a3a2cbb279c92c69a3cd407792769b3ba709d821ffeff",
+          "sha256": "66cadf39ded40d161dbeca1ef56aea767cbd537e5f1a36d1281265072addce26",
+          "sha1": "03566e925f6bbabb45b3f5c1ce2c62bbfe2e0a73",
+          "md5": "d26e0188ab115e2a92329b449f12d185"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-oauth2-authorization-server-7.0.2-javadoc.jar",
+          "url": "spring-security-oauth2-authorization-server-7.0.2-javadoc.jar",
+          "size": 939245,
+          "sha512": "f49b2e693472ab20d7af49bb25ec8ff1d77d9935739cced91ea6eeb244c6ffb19ef54da72e448c732ff100aeb9e5700815bdfaad1fedc4203254cd18b11c7e79",
+          "sha256": "c0e872aa2df02e39b080d47f30fbff066514b924f64659f6e8709cb01f4057ab",
+          "sha1": "6bff2c842b708c879d904af2f87574cd97b681ce",
+          "md5": "f2f7b006c18678601d38f0810c63f7dc"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-oauth2-authorization-server-7.0.2-sources.jar",
+          "url": "spring-security-oauth2-authorization-server-7.0.2-sources.jar",
+          "size": 403132,
+          "sha512": "9aee803d5de1e382856e7167ebf6a31c1e2d392a3277d7dc6c0f4862221a75aba7aa021c60b684433ab1404e7681f305daa11e0cc412797cd8ac94b12b2fac3f",
+          "sha256": "1379a69a193b873eb07ca61e714f65ab37fbfebf6996d41a68d13e74c2ba78d8",
+          "sha1": "e16f4a49ecd512d25802bf64ae8367bdfa23ed89",
+          "md5": "498896f8053c81a05bf8a55daed045ad"
+        }
+      ]
+    }
+  ]
+}

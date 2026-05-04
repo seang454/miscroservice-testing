@@ -1,0 +1,134 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.projectnessie.cel",
+    "module": "cel-bom",
+    "version": "0.4.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "platform",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-core",
+          "version": {
+            "requires": "0.4.4"
+          }
+        },
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-generated-antlr",
+          "version": {
+            "requires": "0.4.4"
+          }
+        },
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-generated-pb",
+          "version": {
+            "requires": "0.4.4"
+          }
+        },
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-conformance",
+          "version": {
+            "requires": "0.4.4"
+          }
+        },
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-jackson",
+          "version": {
+            "requires": "0.4.4"
+          }
+        },
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-tools",
+          "version": {
+            "requires": "0.4.4"
+          }
+        },
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-standalone",
+          "version": {
+            "requires": "0.4.4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "platform",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-core",
+          "version": {
+            "requires": "0.4.4"
+          }
+        },
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-generated-antlr",
+          "version": {
+            "requires": "0.4.4"
+          }
+        },
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-generated-pb",
+          "version": {
+            "requires": "0.4.4"
+          }
+        },
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-conformance",
+          "version": {
+            "requires": "0.4.4"
+          }
+        },
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-jackson",
+          "version": {
+            "requires": "0.4.4"
+          }
+        },
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-tools",
+          "version": {
+            "requires": "0.4.4"
+          }
+        },
+        {
+          "group": "org.projectnessie.cel",
+          "module": "cel-standalone",
+          "version": {
+            "requires": "0.4.4"
+          }
+        }
+      ]
+    }
+  ]
+}

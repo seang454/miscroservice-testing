@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-freemarker",
+    "version": "4.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-freemarker",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-freemarker-4.0.2.jar",
+          "url": "spring-boot-starter-freemarker-4.0.2.jar",
+          "size": 2003,
+          "sha512": "e33292eb306a13d146d12b0feb848d03c8324385d86ae4d3319e9abceb1d295cedaa8ddaa5d1f3105f3b6072b6c9861d6b214fdebf1c76b09081759e601d1c55",
+          "sha256": "f74159777570bdebf8fcd5baa0b13d57429229bcb2270aff89a26299fe0e70f3",
+          "sha1": "fca0d7c34c42a683bfd70674a86adbc328715c39",
+          "md5": "b4968f0d22723e805ba1b10b270f2f7d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "4.0.2"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-freemarker",
+          "version": {
+            "requires": "4.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-freemarker-4.0.2.jar",
+          "url": "spring-boot-starter-freemarker-4.0.2.jar",
+          "size": 2003,
+          "sha512": "e33292eb306a13d146d12b0feb848d03c8324385d86ae4d3319e9abceb1d295cedaa8ddaa5d1f3105f3b6072b6c9861d6b214fdebf1c76b09081759e601d1c55",
+          "sha256": "f74159777570bdebf8fcd5baa0b13d57429229bcb2270aff89a26299fe0e70f3",
+          "sha1": "fca0d7c34c42a683bfd70674a86adbc328715c39",
+          "md5": "b4968f0d22723e805ba1b10b270f2f7d"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-freemarker-4.0.2-javadoc.jar",
+          "url": "spring-boot-starter-freemarker-4.0.2-javadoc.jar",
+          "size": 2003,
+          "sha512": "e33292eb306a13d146d12b0feb848d03c8324385d86ae4d3319e9abceb1d295cedaa8ddaa5d1f3105f3b6072b6c9861d6b214fdebf1c76b09081759e601d1c55",
+          "sha256": "f74159777570bdebf8fcd5baa0b13d57429229bcb2270aff89a26299fe0e70f3",
+          "sha1": "fca0d7c34c42a683bfd70674a86adbc328715c39",
+          "md5": "b4968f0d22723e805ba1b10b270f2f7d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-freemarker-4.0.2-sources.jar",
+          "url": "spring-boot-starter-freemarker-4.0.2-sources.jar",
+          "size": 2003,
+          "sha512": "e33292eb306a13d146d12b0feb848d03c8324385d86ae4d3319e9abceb1d295cedaa8ddaa5d1f3105f3b6072b6c9861d6b214fdebf1c76b09081759e601d1c55",
+          "sha256": "f74159777570bdebf8fcd5baa0b13d57429229bcb2270aff89a26299fe0e70f3",
+          "sha1": "fca0d7c34c42a683bfd70674a86adbc328715c39",
+          "md5": "b4968f0d22723e805ba1b10b270f2f7d"
+        }
+      ]
+    }
+  ]
+}
