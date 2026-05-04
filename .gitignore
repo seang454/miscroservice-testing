@@ -1,0 +1,16 @@
+# Gradle cache and build outputs
+.gradle-home/
+.gradle/
+build/
+**/build/
+
+# IDE files
+.idea/
+*.iml
+
+# Logs
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db

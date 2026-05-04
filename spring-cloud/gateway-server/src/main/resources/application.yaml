@@ -1,0 +1,123 @@
+server:
+  port: 9999
+spring:
+  application:
+    name: gateway-server
+
+
+  profiles:
+    active: dev
+  config:
+    import: optional:configserver:http://localhost:8888
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: qwer
+
+
+  cloud:
+    gateway:
+      server:
+        webflux:
+          discovery:
+            locator:
+              enabled: false
+              lower-case-service-id: true
+          httpclient:
+            connect-timeout: 1000
+            response-timeout: 5s
+          routes:
+            - id: pipeline
+              uri: lb://pipeline
+              predicates:
+              - Path=/pipeline/**
+              filters:
+                - RewritePath=/pipeline/(?<segment>.*), /$\{segment}
+                - name: RequestRateLimiter
+                  args:
+                    redis-rate-limiter.replenishRate: 10
+                    redis-rate-limiter.burstCapacity: 20
+                    redis-rate-limiter.requestedTokens: 1
+#                - name: Retry
+#                  args:
+#                    retries: 5
+#                    statuses: BAD_GATEWAY
+#                    methods: GET
+#                    backoff:
+#                      firstBackoff: 10ms
+#                      maxBackoff: 50ms
+#                      factor: 2
+#                      basedOnPreviousValue: false
+
+#              - name: CircuitBreaker
+#                args:
+#                  name: pipelineCircuitBreaker
+#                  fallbackUri: forward:/fallback/pipeline/client/accounts/secured
+            - id: account
+              uri: lb://account
+              predicates:
+                - Path=/account/**
+              filters:
+                - RewritePath=/account/(?<segment>.*), /$\{segment}
+                - name: CircuitBreaker
+                  args:
+                    name: accountCircuitBreaker
+                    fallbackUri: forward:/fallback/account
+            - id: customer
+              uri: lb://customer
+              predicates:
+                - Path=/customer/**
+              filters:
+                - RewritePath=/customer/(?<segment>.*), /$\{segment}
+            - id: account-query
+              uri: lb://account-query
+              predicates:
+                - Path=/account-query/**
+              filters:
+                - RewritePath=/account-query/(?<segment>.*), /$\{segment}
+
+  security:
+    oauth2:
+      client:
+        provider:
+          itp-standard:
+            issuer-uri: http://localhost:9090
+        registration:
+          itp-standard:
+            provider: itp-standard
+            client-id: itp-standard
+            client-secret: qwerqwer
+            redirect-uri: http://localhost:9999/login/oauth2/code/itp-standard
+            authorization-grant-type: authorization_code
+            scope:
+              - openid # Auto issue access token
+              - profile # Get profile
+              - email # Get email
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:9090
+  # Keep the edge open only for health checks; everything else requires a valid JWT.
+  # This makes the gateway actually enforce the security layer instead of bypassing it.
+
+# Resilience4j
+resilience4j:
+  circuitbreaker:
+    configs:
+      default:
+        sliding-window-size: 10 # Number of requests
+        failure-rate-threshold: 50 # Percentage of 50%
+        permitted-number-of-calls-in-half-open-state: 2 # Number of requests before change ot half-open
+        wait-duration-in-open-state: 10000
+#    instances:
+#      pipelineCircuitBreaker: # Added: matches the name in your gateway route
+#        base-config: default
+
+# Actuator
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+

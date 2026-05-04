@@ -1,0 +1,38 @@
+server:
+  port: 20262
+
+spring:
+  application:
+    name: account-query
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:16851/db_account_query
+    username: itpusr
+    password: itp@168
+  r2dbc:
+    url: r2dbc:postgresql://localhost:16851/db_account_query
+    username: itpusr
+    password: itp@168
+  liquibase:
+    enabled: true
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:16851/db_account_query
+    user: itpusr
+    password: itp@168
+
+axon:
+  axonserver:
+    enabled: false
+  kafka:
+    bootstrap-servers: localhost:29092,localhost:29094,localhost:29096
+    default-topic: Axon.AccountCQRS.Events
+    client-id: kafka-axon-account-query
+    message-converter-mode: default
+    properties:
+      security.protocol: PLAINTEXT
+    consumer:
+      event-processor-mode: subscribing
+  serializer:
+    general: jackson
+    events: jackson
+    messages: jackson

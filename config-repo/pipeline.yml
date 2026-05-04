@@ -1,0 +1,41 @@
+server:
+  port: 20263
+
+spring:
+  application:
+    name: pipeline
+  kafka:
+    bootstrap-servers: localhost:29092,localhost:29094,localhost:29096
+    consumer:
+      group-id: oracle-xml-consumer-group
+      auto-offset-reset: earliest
+      key-deserializer: io.confluent.kafka.serializers.KafkaAvroDeserializer
+      value-deserializer: io.confluent.kafka.serializers.KafkaAvroDeserializer
+      properties:
+        schema.registry.url: http://localhost:8081
+        specific.avro.reader: false
+    properties:
+      schema.registry.url: http://localhost:8081
+  security:
+    oauth2:
+      client:
+        provider:
+          itp-standard:
+            issuer-uri: http://localhost:9090
+        registration:
+          itp-standard:
+            provider: itp-standard
+            client-id: itp-standard
+            client-secret: qwerqwer
+            redirect-uri: http://localhost:9999/login/oauth2/code/itp-standard
+            authorization-grant-type: client_credentials
+            scope:
+              - openid
+              - profile
+              - email
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:9090
+  cloud:
+    function:
+      definition: processProduct;processMessage;processProductDetail;processDebeziumProduct;captureXmlData;consumeDbzEvent

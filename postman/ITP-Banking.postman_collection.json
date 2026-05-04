@@ -1,0 +1,322 @@
+{
+  "info": {
+    "_postman_id": "2c8e8f8c-4a6f-4a7c-9e2a-2f0d7d8f2a11",
+    "name": "ITP Banking",
+    "description": "Local API collection for the ITP banking stack.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "codex"
+  },
+  "item": [
+    {
+      "name": "Platform",
+      "item": [
+        {
+          "name": "Eureka",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{eurekaUrl}}"
+          }
+        },
+        {
+          "name": "Config - account",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/account/default"
+          }
+        },
+        {
+          "name": "Config - customer",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/customer/default"
+          }
+        },
+        {
+          "name": "Config - iam-service",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{configUrl}}/iam-service/default"
+          }
+        },
+        {
+          "name": "IAM OpenID Config",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{iamUrl}}/.well-known/openid-configuration"
+          }
+        },
+        {
+          "name": "IAM Login Page",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{iamUrl}}/login"
+          }
+        },
+        {
+          "name": "IAM User Message",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": "{{iamUrl}}/api/v1/users/message"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Front BFF",
+      "item": [
+        {
+          "name": "Is Authenticated",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": "{{frontBffUrl}}/auth/is-authenticated"
+          }
+        },
+        {
+          "name": "Me",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": "{{frontBffUrl}}/auth/me"
+          }
+        },
+        {
+          "name": "Profile",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": "{{frontBffUrl}}/auth/profile"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Gateway",
+      "item": [
+        {
+          "name": "Pipeline Secured",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": "{{gatewayUrl}}/pipeline/client/accounts/secured"
+          }
+        },
+        {
+          "name": "Customer List",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": "{{gatewayUrl}}/customer/api/customers"
+          }
+        },
+        {
+          "name": "Account Query By ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": "{{gatewayUrl}}/account-query/api/accounts/{{accountId}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Customer Service",
+      "item": [
+        {
+          "name": "Create Customer",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": {\n    \"familyName\": \"Doe\",\n    \"givenName\": \"John\"\n  },\n  \"email\": {\n    \"primaryEmail\": \"john@example.com\",\n    \"secondaryEmail\": \"john2@example.com\"\n  },\n  \"dob\": \"2000-01-01\",\n  \"gender\": \"MALE\",\n  \"kyc\": {\n    \"kycId\": \"11111111-1111-1111-1111-111111111111\",\n    \"type\": \"NID\",\n    \"number\": \"AB123456\"\n  },\n  \"address\": {\n    \"addressId\": \"22222222-2222-2222-2222-222222222222\",\n    \"line\": \"Phnom Penh\",\n    \"city\": \"Phnom Penh\",\n    \"zipCode\": \"12000\",\n    \"country\": \"Cambodia\"\n  },\n  \"contact\": {\n    \"contactId\": \"33333333-3333-3333-3333-333333333333\",\n    \"type\": \"MOBILE\",\n    \"number\": \"012345678\"\n  },\n  \"phoneNumber\": \"012345678\",\n  \"customerSegmentId\": {\n    \"customerSegmentId\": \"44444444-4444-4444-4444-444444444444\"\n  }\n}"
+            },
+            "url": "{{customerUrl}}/api/customers"
+          }
+        },
+        {
+          "name": "Get All Customers",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": "{{customerUrl}}/api/customers?pageNumber=0&pageSize=5"
+          }
+        },
+        {
+          "name": "Get Customer By ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": "{{customerUrl}}/api/customers/{{customerId}}"
+          }
+        },
+        {
+          "name": "Customer History",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": "{{customerUrl}}/api/customers/{{customerId}}/history"
+          }
+        },
+        {
+          "name": "Change Phone Number",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phoneNumber\": \"098765432\"\n}"
+            },
+            "url": "{{customerUrl}}/api/customers/{{customerId}}/phone-number"
+          }
+        },
+        {
+          "name": "Process DLQ Group",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": "{{customerUrl}}/dlq/account-group/group"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Account Service",
+      "item": [
+        {
+          "name": "Create Account",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customerId\": {\n    \"value\": \"{{customerId}}\"\n  },\n  \"branchId\": {\n    \"value\": \"{{branchId}}\"\n  },\n  \"accountNumber\": \"ACC-10001\",\n  \"accountHolder\": \"John Doe\",\n  \"balance\": {\n    \"amount\": 1000,\n    \"currency\": \"USD\"\n  },\n  \"accountType\": \"SAVING\"\n}"
+            },
+            "url": "{{accountUrl}}/api/accounts"
+          }
+        },
+        {
+          "name": "Deposit Money",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customerId\": {\n    \"value\": \"{{customerId}}\"\n  },\n  \"amount\": {\n    \"amount\": 100,\n    \"currency\": \"USD\"\n  },\n  \"remark\": \"deposit test\"\n}"
+            },
+            "url": "{{accountUrl}}/api/accounts/{{accountId}}/deposit"
+          }
+        },
+        {
+          "name": "Withdraw Money",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customerId\": {\n    \"value\": \"{{customerId}}\"\n  },\n  \"amount\": {\n    \"amount\": 50,\n    \"currency\": \"USD\"\n  },\n  \"remark\": \"withdraw test\"\n}"
+            },
+            "url": "{{accountUrl}}/api/accounts/{{accountId}}/withdraw"
+          }
+        },
+        {
+          "name": "Freeze Account",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customerId\": {\n    \"value\": \"{{customerId}}\"\n  },\n  \"remark\": \"freeze test\",\n  \"requestedBy\": \"admin\"\n}"
+            },
+            "url": "{{accountUrl}}/api/accounts/{{accountId}}/freeze"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Account Query Service",
+      "item": [
+        {
+          "name": "Get Account By ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": "{{accountQueryUrl}}/api/accounts/{{accountId}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pipeline Service",
+      "item": [
+        {
+          "name": "Secured Accounts",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": "{{pipelineUrl}}/client/accounts/secured"
+          }
+        },
+        {
+          "name": "JsonPlaceholder Users",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{pipelineUrl}}/json-placeholder/users"
+          }
+        }
+      ]
+    }
+  ]
+}

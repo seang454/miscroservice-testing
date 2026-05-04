@@ -1,0 +1,48 @@
+server:
+  port: 20261
+
+spring:
+  application:
+    name: account
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:16851/db_account
+    username: itpusr
+    password: itp@168
+  r2dbc:
+    url: r2dbc:postgresql://localhost:16851/db_account
+    username: itpusr
+    password: itp@168
+  liquibase:
+    enabled: true
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:16851/db_account
+    user: itpusr
+    password: itp@168
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:9090
+
+axon:
+  axonserver:
+    enabled: false
+  kafka:
+    bootstrap-servers: localhost:29092,localhost:29094,localhost:29096
+    default-topic: Axon.AccountCQRS.Events
+    client-id: kafka-axon-account
+    message-converter-mode: default
+    properties:
+      security.protocol: PLAINTEXT
+    publisher:
+      confirmation-mode: transactional
+    producer:
+      transaction-id-prefix: kafka-axon-
+      retries: 5
+      event-processor-mode: tracking
+  serializer:
+    general: jackson
+    events: jackson
+    messages: jackson
+
