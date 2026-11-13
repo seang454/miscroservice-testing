@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <title>វិញ្ញាសា និងចម្លើយ - វិស្វកម្មសូហ្វវែរ (Software Engineering)</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Siemreap&display=swap');
+
+        @page {
+            size: A4;
+            margin: 16mm 18mm 16mm 18mm;
+            @bottom-right {
+                content: counter(page) " / " counter(pages);
+            }
+        }
+
+        body {
+            font-family: 'Kantumruy Pro', 'Leelawadee UI', 'Khmer OS Battambang', 'Khmer OS', sans-serif;
+            font-size: 13.5px;
+            line-height: 1.65;
+            color: #1a202c;
+            background: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #2b6cb0;
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 20px;
+            color: #1a365d;
+            margin: 0 0 6px 0;
+            font-weight: 700;
+        }
+
+        .header .subtitle {
+            font-size: 14px;
+            color: #4a5568;
+            margin: 0;
+            font-weight: 600;
+        }
+
+        .question-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid #3182ce;
+            border-radius: 6px;
+            padding: 14px 16px;
+            margin-bottom: 18px;
+            page-break-inside: avoid;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .q-title {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: #2b6cb0;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .q-title .badge {
+            background: #ebf8ff;
+            color: #2b6cb0;
+            font-size: 12px;
+            padding: 2px 8px;
+            border-radius: 12px;
+            border: 1px solid #bee3f8;
+            font-weight: 600;
+        }
+
+        .q-text {
+            background: #f7fafc;
+            border-radius: 4px;
+            padding: 8px 12px;
+            margin-bottom: 12px;
+            font-weight: 600;
+            color: #2d3748;
+            border-left: 3px solid #cbd5e0;
+        }
+
+        .ans-section {
+            padding-left: 4px;
+        }
+
+        .ans-title {
+            font-weight: 700;
+            color: #2d3748;
+            margin-top: 8px;
+            margin-bottom: 4px;
+        }
+
+        ul, ol {
+            margin: 6px 0;
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        .formula-box {
+            background: #edf2f7;
+            border-radius: 4px;
+            padding: 10px 14px;
+            font-family: 'Consolas', 'Courier New', monospace;
+            margin: 8px 0;
+            font-size: 13px;
+            border-left: 3px solid #4a5568;
+        }
+
+        .highlight {
+            font-weight: 600;
+            color: #2b6cb0;
+        }
+
+        .calc-step {
+            margin: 6px 0;
+        }
+
+        .result-box {
+            background: #f0fff4;
+            border: 1px solid #9ae6b4;
+            color: #22543d;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-top: 8px;
+        }
+
+        .footer {
+            margin-top: 25px;
+            text-align: right;
+            font-size: 12px;
+            color: #718096;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>វិញ្ញាសា និងចម្លើយលម្អិត • SOFTWARE ENGINEERING</h1>
+        <div class="subtitle">មុខវិជ្ជា៖ វិស្វកម្មសូហ្វវែរ (Software Engineering) | កម្រងចម្លើយផ្លូវការ</div>
+    </div>
+
+    <!-- សំណួរ ១ -->
+    <div class="question-card">
+        <div class="q-title">
+            <span>សំណួរ ១ ៖ គុណភាពសូហ្វវែរ (Efficiency & Usability)</span>
+            <span class="badge">១៣ ពិន្ទុ</span>
+        </div>
+        <div class="q-text">
+            a) តើគេអាចសម្គាល់គុណភាព (ល្អ ឬអត់ល្អ) នៃ Software តាមរយៈ Efficiency បានយ៉ាងដូចម្តេច? (៥ពិន្ទុ)<br>
+            b) តើវាអាចមានការប្រឆាំងគ្នានឹង attributes មួយណាដែរ? ចូររកឧទាហរណ៍បង្ហាញ (៨ពិន្ទុ)
+        </div>
+        <div class="ans-section">
+            <div class="ans-title">ក. ការសម្គាល់គុណភាពតាមរយៈ Efficiency (៥ ពិន្ទុ)៖</div>
+            <p style="margin: 4px 0;"><strong>Efficiency (ប្រសិទ្ធភាពធនធាន)៖</strong> គឺជាកម្រិតដែលកម្មវិធីប្រើប្រាស់ធនធានប្រព័ន្ធតិចតួចបំផុត (CPU-time, Memory/RAM, Disk space, Network bandwidth...)។</p>
+            <ul>
+                <li><strong>ល្អ៖</strong> Software ដំណើរការបានលឿន រលូន មិនរអាក់រអួល និងស៊ីធនធានម៉ាស៊ីនតិចបំផុត (កម្រិត CPU និង RAM ទាប)។</li>
+                <li><strong>អត់ល្អ៖</strong> Software ដំណើរការយឺត ស៊ីធនធានម៉ាស៊ីនច្រើនហួសហេតុ (CPU ឡើងដល់ 100% ឬស៊ី RAM ពេញ) បណ្តាលឱ្យកុំព្យូទ័រគាំង ឬដំណើរការមិនរួច។</li>
+            </ul>
+
+            <div class="ans-title">ខ. ការប្រឆាំងគ្នានឹង Attribute ផ្សេង និងឧទាហរណ៍ (៨ ពិន្ទុ)៖</div>
+            <p style="margin: 4px 0;">Efficiency តែងតែមានជម្លោះប្រឆាំងគ្នាជាមួយ <strong>Usability (ភាពងាយស្រួលប្រើប្រាស់)</strong>។</p>
+            <ul>
+                <li><strong>ឧទាហរណ៍ជាក់ស្តែង៖</strong>
+                    <ul>
+                        <li>ដើម្បីឱ្យមាន <strong>Usability ល្អ</strong> (ងាយស្រួលប្រើប្រាស់សម្រាប់មនុស្សទូទៅ) គេត្រូវបង្កើតផ្ទៃមុខកម្មវិធីក្រាហ្វិកស្អាត (Rich GUI) មានផ្ទាំង Animation, ប៊ូតុងរំលេចច្បាស់ៗ, ប្រព័ន្ធស្វ័យស្វែងរក (Auto-complete) និងប្រព័ន្ធជំនួយ (Wizards)។ ប៉ុន្តែចំណុចទាំងនេះតម្រូវឱ្យស៊ីទំហំ RAM និង CPU ខ្ពស់ ដែលធ្វើឱ្យប៉ះពាល់ដល់ <strong>Efficiency</strong>។</li>
+                        <li>ផ្ទុយទៅវិញ ដើម្បីឱ្យមាន <strong>Efficiency ខ្ពស់បំផុត</strong> (ស៊ី RAM តិច ល្បឿនលឿនខ្លាំង) អ្នកសរសេរកម្មវិធីអាចរចនាជា Command-Line Interface (CLI) ដោយកាត់បន្ថយក្រាហ្វិកទាំងអស់ ប៉ុន្តែវាធ្វើឱ្យ <strong>Usability ធ្លាក់ចុះ</strong> (អ្នកប្រើប្រាស់ទូទៅពិបាកប្រើ ឬមិនចេះប្រើតែម្តង)។</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- សំណួរ ២ -->
+    <div class="question-card">
+        <div class="q-title">
+            <span>សំណួរ ២ ៖ RAD (Rapid Application Development) Model</span>
+            <span class="badge">១២ ពិន្ទុ</span>
+        </div>
+        <div class="q-text">
+            RAD Model ជា Model បែបលឿន។<br>
+            a) តើ Model នេះមានប៉ុន្មានដំណាក់កាល គឺអ្វីខ្លះ? (៥ពិន្ទុ)<br>
+            b) ហេតុអ្វីបានជានៅក្នុង RAD Team មាន Full-time user មកចូលរួមជាមួយ Developer ដែរ? (៧ពិន្ទុ)
+        </div>
+        <div class="ans-section">
+            <div class="ans-title">ក. ដំណាក់កាលទាំង ៥ របស់ RAD Model (៥ ពិន្ទុ)៖</div>
+            <ol>
+                <li><strong>Business modeling៖</strong> កំណត់លំហូរព័ត៌មាន (Information Flow) ដែលជំរុញដំណើរការអាជីវកម្ម។</li>
+                <li><strong>Data modeling៖</strong> កំណត់វត្ថុទិន្នន័យ (Data Objects) គុណលក្ខណៈ និងទំនាក់ទំនងរវាងទិន្នន័យ។</li>
+                <li><strong>Process modeling៖</strong> បម្លែងទិន្នន័យទៅជាលំហូរមុខងារអនុវត្តការងារអាជីវកម្ម (Business Functions)។</li>
+                <li><strong>Application generation៖</strong> ប្រើប្រាស់សមាសភាគដែលមានស្រាប់ (Reusable Components) និងឧបករណ៍ជំនួយស្វ័យប្រវត្តិ (CASE tools) ដើម្បីបង្កើត Software។</li>
+                <li><strong>Testing and turnover៖</strong> ធ្វើតេស្តសមាសភាគថ្មីៗ ពិនិត្យ Interface និងដាក់ឱ្យដំណើរការ។</li>
+            </ol>
+
+            <div class="ans-title">ខ. ហេតុផលដែលមាន Full-time user ក្នុង RAD Team (៧ ពិន្ទុ)៖</div>
+            <p style="margin: 4px 0;">RAD Model ជាគំរូអភិវឌ្ឍន៍ក្នុងរយៈពេលខ្លីបំផុត គឺចន្លោះពី <strong>៦០ ទៅ ៩០ ថ្ងៃ</strong> ប៉ុណ្ណោះ។ ហេតុនេះការមាន Full-time user មកធ្វើការផ្ទាល់គឺចាំបាច់ដើម្បី៖</p>
+            <ul>
+                <li><strong>បញ្ជាក់ និងកែសម្រួលតម្រូវការ (Requirements) ភ្លាមៗ៖</strong> កាត់បន្ថយពេលវេលាធ្វើឯកសារវែងអន្លាយ និងមិនបាច់រង់ចាំការប្រជុំយូរ។</li>
+                <li><strong>ផ្តល់ Feedback និងធ្វើតេស្តសាកល្បងផ្ទាល់៖</strong> នៅពេល Developer បង្កើត Prototype បានផ្នែកណាមួយ អ្នកប្រើប្រាស់អាចសាកល្បង និងផ្តល់មតិកែលម្អភ្លាមៗ។</li>
+                <li><strong>កាត់បន្ថយហានិភ័យបរាជ័យ៖</strong> ធានាថាសូហ្វវែរដែលផលិតចេញមកឆ្លើយតបចំតម្រូវការជាក់ស្តែង និងកាត់បន្ថយការយល់ច្រឡំរវាងភាគីទាំងពីរ។</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- សំណួរ ៣ -->
+    <div class="question-card">
+        <div class="q-title">
+            <span>សំណួរ ៣ ៖ ការវាយតម្លៃ Software Metrics</span>
+            <span class="badge">៥ ពិន្ទុ</span>
+        </div>
+        <div class="q-text">
+            ជាទូទៅ ចំពោះ Software Metrics តើគេវាយតម្លៃ ឬសន្និដ្ឋានយ៉ាងដូចម្តេចរវាងតម្លៃជាក់ស្តែង (AV: Actual Value) និងតម្លៃដែលបានគិតតាមផែនការ (PV: Planned Value)? (៥ពិន្ទុ)
+        </div>
+        <div class="ans-section">
+            <p style="margin: 4px 0;">នៅពេលវាស់វែងតាមបែប Metrics ទៅលើដំណាក់កាលណាមួយនៃ SDLC គេវាយតម្លៃដូចខាងក្រោម៖</p>
+            <ul>
+                <li><strong>១. បើ AV (Actual Value) &gt; PV (Planned Value) ឬ BV (Baseline Value) $\rightarrow$ <span style="color: #c53030;">អត់ល្អ</span>៖</strong>
+                    <ul>
+                        <li>មានន័យថា ការចំណាយជាក់ស្តែង (Cost), កម្លាំងពលកម្ម (Effort), ពេលវេលា ឬកម្រិតកំហុស (Defects) បានកើនឡើងលើសពីផែនការកំណត់។</li>
+                        <li><strong>ការសន្និដ្ឋាន៖</strong> យើងត្រូវត្រួតពិនិត្យឡើងវិញជាបន្ទាន់ទៅលើការងារគ្រប់គ្រងគម្រោង (Project Management) និងស្វែងរកវិធីកែលម្អ។</li>
+                    </ul>
+                </li>
+                <li><strong>២. បើ AV &le; PV $\rightarrow$ <span style="color: #276749;">ល្អ</span>៖</strong>
+                    <ul>
+                        <li>មានន័យថា គម្រោងដំណើរការទៅតាមផែនការកំណត់ ឬប្រើប្រាស់ធនធានតិចជាងការគ្រោងទុក។</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- សំណួរ ៤ -->
+    <div class="question-card">
+        <div class="q-title">
+            <span>សំណួរ ៤ ៖ ការប៉ាន់ស្មាន Lines of Code (LOC)</span>
+            <span class="badge">៥ ពិន្ទុ</span>
+        </div>
+        <div class="q-text">
+            បើមិនទាន់សរសេរកូដផង តើគេអាចដឹងចំនួន LOC (Lines of Code) សម្រាប់ System ណាមួយបានដែរឬទេ? បើបានតើធ្វើតាមរូបមន្តណា? (៥ពិន្ទុ)
+        </div>
+        <div class="ans-section">
+            <p><strong>ចម្លើយ៖</strong> <strong>បាន!</strong> យើងអាចប៉ាន់ស្មានចំនួនបន្ទាត់កូដ (LOC) មុនពេលចាប់ផ្តើមសរសេរកូដបានតាមវិធីសាស្ត្រ និងរូបមន្តដូចខាងក្រោម៖</p>
+            <ol>
+                <li><strong>វិធីសាស្ត្របម្លែងពី Function Point (FP):</strong>
+                    <div class="formula-box">LOC = Total FP &times; (មធ្យមភាគ LOC ក្នុង 1 FP តាមភាសាសរសេរកូដ)</div>
+                    <em>(ឧទាហរណ៍៖ តាមស្ថិតិភាសា Java អាចប្រើប្រាស់ជាមធ្យមប្រហែល ៥០ LOC ក្នុង ១ FP)</em>
+                </li>
+                <li><strong>រូបមន្តប៉ាន់ស្មានបែបស្ថិតិ (PERT / Three-Point Estimation):</strong>
+                    <div class="formula-box">LOC = (S<sub>opt</sub> + 4S<sub>m</sub> + S<sub>pess</sub>) / 6</div>
+                    <ul>
+                        <li><strong>S<sub>opt</sub> (Optimistic):</strong> ចំនួន LOC តិចបំផុតដែលអាចទៅរួច (សុទិដ្ឋិនិយម)</li>
+                        <li><strong>S<sub>m</sub> (Most Likely):</strong> ចំនួន LOC ដែលទំនងបំផុត</li>
+                        <li><strong>S<sub>pess</sub> (Pessimistic):</strong> ចំនួន LOC ច្រើនបំផុតដែលអាចកើតឡើង (ទុទិដ្ឋិនិយម)</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- សំណួរ ៥ -->
+    <div class="question-card">
+        <div class="q-title">
+            <span>សំណួរ ៥ ៖ ដំណើរការនៃការផលិត Software (Software Process)</span>
+            <span class="badge">៥ ពិន្ទុ</span>
+        </div>
+        <div class="q-text">
+            តើ Process នៃការផលិត Software មានចំនួនប៉ុន្មានដែរ គឺអ្វីខ្លះ? (៥ពិន្ទុ)
+        </div>
+        <div class="ans-section">
+            <p>យោងតាមទ្រឹស្តីវិស្វកម្មសូហ្វវែរ (Ian Sommerville) ដំណើរការនៃការផលិត Software មានចំនួន <strong>៤ សកម្មភាពស្នូល</strong> គឺ៖</p>
+            <ol>
+                <li><strong>SW Specification៖</strong> ការកំណត់មុខងារ និងលក្ខខណ្ឌប្រតិបត្តិការរបស់សូហ្វវែរឱ្យបានច្បាស់លាស់។</li>
+                <li><strong>SW Development៖</strong> ការរចនា និងសរសេរកូដដើម្បីបង្កើតសូហ្វវែរឱ្យស្របតាមការកំណត់ (Specification)។</li>
+                <li><strong>SW Validation៖</strong> ការធ្វើតេស្តផ្ទៀងផ្ទាត់សូហ្វវែរដើម្បីធានាថាវាដំណើរការត្រឹមត្រូវតាមអ្វីដែលអតិថិជនចង់បាន។</li>
+                <li><strong>SW Evolution៖</strong> ការកែសម្រួល ថែទាំ និងអភិវឌ្ឍបន្ថែមលើសូហ្វវែរ ដើម្បីឆ្លើយតបទៅនឹងការផ្លាស់ប្តូរតម្រូវការរបស់អតិថិជន និងបច្ចេកវិទ្យា។</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- សំណួរ ៦ -->
+    <div class="question-card">
+        <div class="q-title">
+            <span>សំណួរ ៦ ៖ លំហាត់គណនាគម្រោងសូហ្វវែរ</span>
+            <span class="badge">២០ ពិន្ទុ</span>
+        </div>
+        <div class="q-text">
+            ឧបមាគេមាន Project មួយបានធ្វើរួចហើយ។<br>
+            - ចំនួន LOC សរុបនៃ System មួយមាន <strong>25,000</strong><br>
+            - ផលិតភាពជាមធ្យមគឺ <strong>700 LOCs/PM</strong> (PM: Person Month)<br>
+            - កម្រៃពលកម្មសម្រាប់ម្នាក់ៗមួយខែគឺ <strong>1,200$</strong><br>
+            - អ្នកចូលរួមធ្វើ System នេះមានគ្នា <strong>10 នាក់</strong>។<br>
+            ចូរគណនា៖ a- ចំណាយសរុប (Total Cost) (10ពិន្ទុ) | b- កម្លាំងពលកម្ម (Effort) (5ពិន្ទុ) | c- ថិរវេលា (Duration) (5ពិន្ទុ)
+        </div>
+        <div class="ans-section">
+            <div class="ans-title">បម្រាប់ប្រធាន៖</div>
+            <ul>
+                <li>ទំហំសូហ្វវែរសរុប (Size) = <strong>25,000 LOC</strong></li>
+                <li>ផលិតភាព (Productivity) = <strong>700 LOC/PM</strong></li>
+                <li>ប្រាក់ខែម្នាក់ៗ = <strong>1,200 $ / ខែ</strong> (Labor Rate per PM)</li>
+                <li>ចំនួនមនុស្ស (Team Size - N) = <strong>10 នាក់</strong></li>
+            </ul>
+
+            <div class="calc-step">
+                <div class="ans-title">b- គណនាកម្លាំងពលកម្ម (Effort) (៥ ពិន្ទុ)៖</div>
+                <div class="formula-box">
+                    Effort = Size / Productivity<br>
+                    Effort = 25,000 / 700 = 250 / 7 &approx; <strong>35.71 Person-Months (PM)</strong>
+                </div>
+            </div>
+
+            <div class="calc-step">
+                <div class="ans-title">c- គណនាថិរវេលា (Duration) សម្រាប់ Software Project នេះ (៥ ពិន្ទុ)៖</div>
+                <div class="formula-box">
+                    Duration = Effort / Team Size (N)<br>
+                    Duration = 35.714 / 10 &approx; <strong>3.57 ខែ (Months)</strong>
+                </div>
+            </div>
+
+            <div class="calc-step">
+                <div class="ans-title">a- គណនាចំណាយសរុប (Total Cost) (១០ ពិន្ទុ)៖</div>
+                <div class="formula-box">
+                    Total Cost = Effort &times; កម្រៃពលកម្មក្នុង ១ PM<br>
+                    Total Cost = (250 / 7) &times; 1,200$ &approx; <strong>42,857.14 $</strong><br>
+                    <small><em>(ប្រសិនបើគិតតាមតម្លៃបង្គត់ 35.71 PM &times; 1,200$ = <strong>42,852 $</strong>)</em></small>
+                </div>
+            </div>
+
+            <div class="result-box">
+                ចម្លើយសរុប៖<br>
+                • កម្លាំងពលកម្ម (Effort) = <strong>35.71 PM</strong><br>
+                • ថិរវេលា (Duration) = <strong>3.57 ខែ</strong><br>
+                • ចំណាយសរុប (Total Cost) = <strong>42,857.14 $</strong> (ឬ 42,852 $)
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        រៀបចំសម្រាប់មុខវិជ្ជា Software Engineering • ដេប៉ាតឺម៉ង់វិទ្យាសាស្ត្រកុំព្យូទ័រ (CSD - RUPP)
+    </div>
+
+</body>
+</html>

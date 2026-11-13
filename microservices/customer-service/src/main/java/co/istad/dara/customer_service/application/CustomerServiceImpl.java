@@ -21,7 +21,9 @@ import java.util.UUID;
 public class CustomerServiceImpl implements CustomerService{
     private final CustomerApplicationMapper customerMapper;
     private final CommandGateway commandGateway;
-
+//    In the Axon Framework (CQRS & Event Sourcing), CommandGateway is the convenient, high-level entry point used to send (dispatch) Commands to your Aggregates.
+//    Whenever a user or REST controller wants to perform an action that changes state (e.g., Create Account, Deposit Money, Cancel Order), you use CommandGateway.
+//    every method annotated with @CommandHandler gets the dispatch when you send that specific command via CommandGateway.
 
     @Override
     public ChangePhoneNumberResponse changePhoneNumber(UUID customerId, ChangePhoneNumberRequest changePhoneNumberRequest) {
@@ -32,6 +34,16 @@ public class CustomerServiceImpl implements CustomerService{
                 .phoneNumber(changePhoneNumberRequest.phoneNumber())
                 .build();
         log.info("ChangePhoneNumberCommand: {}", changePhoneNumberCommand);
+
+        /* Axon Official Rule: When you dispatch a command that creates an aggregate via a constructor @CommandHandler,
+           Axon always extracts and returns the field annotated with @AggregateIdentifier.
+            ```
+            @AggregateIdentifier
+            private CustomerId customerId; // 👈 This field's type is CustomerId!
+            ```
+          Because @AggregateIdentifier is of type CustomerId, Axon takes its value after the aggregate is created and returns it to commandGateway.sendAndWait(...).
+
+         */
 
         CustomerId result = commandGateway.sendAndWait(changePhoneNumberCommand);
 //        commandGateway.sendAndWait(changePhoneNumberCommand); // ← don't capture result, it's void

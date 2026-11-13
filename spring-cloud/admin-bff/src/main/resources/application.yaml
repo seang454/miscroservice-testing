@@ -17,17 +17,52 @@ spring:
         webflux:
           discovery:
             locator:
+              # enable eureka
               enabled: true
               lower-case-service-id: true
+          # Global filters that we will forward token to all down stream service
+#          An API Gateway / BFF acts as the Token Handler:
+#          it stores the tokens securely in a backend session and automatically injects the Authorization: Bearer <token> header when forwarding requests to backend microservices.
+          # Parts of the Token Handler Pattern in Your Code:
+#          [ Browser / Next.js UI ]
+#          │
+#          │  1. Cookie: SESSION=xyz (No Access Token in browser!)
+#          ▼
+#          [ admin-bff (:9991) ] <===== 🌟 THIS IS THE "TOKEN HANDLER"
+#          ├── Step A: OAuth2 Client performs code exchange with IAM (:9090)
+#          ├── Step B: Saves Access Token in Server Session (- SaveSession)
+#          └── Step C: Injects Token into downstream requests (- TokenRelay=)
+#            │
+#            │  2. Authorization: Bearer eyJhbGciOi... (BFF injects this!)
+#            ▼
+#          [ gateway-server (:9999) / microservices ]
+
+
+        #  3. Token Relay / Injection (TokenRelay=)
+        #  In your testingcomponet.tsx, your React code simply fetches: fetch("/account/api/accounts") // Notice: NO Bearer token provided by Next.js!
+        #  When this request arrives at admin-bff:
+        #  The TokenRelay= filter wakes up.
+        #  It looks up the user's SESSION cookie.
+        #  It extracts the real JWT access_token.
+        #  It attaches Authorization: Bearer eyJ... to the HTTP header.
+        #  It forwards the request to your backend microservice (account-service).
+
           default-filters:
             - DedupeResponseHeader=Access-Control-Allow-Credentials Access-Control-Allow-Origin Access-Control-Request-Headers
             - SaveSession
             - TokenRelay=
+
+
+
           routes:
             - id: adminbff
-              uri: http://localhost:3001
+              uri: http://localhost:3001  # Proxies all UI traffic to Next.js!
+#              "Proxies all UI traffic to Next.js" means:
+#
+#              The user's browser never talks to Next.js (:3001) directly.
+#              Instead, admin-bff (:9991) stands in the middle like a security guard / middleman, fetches the UI from Next.js on port 3001, and hands it back to the browser.
               predicates:
-                - Path=/**
+                - Path=/** # Path=/** is a wildcard that means "match absolutely everything you type with frontend".
 
 
   #              filters:

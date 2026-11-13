@@ -2,13 +2,68 @@ axon:
   axonserver:
     enabled: false
   kafka:
+    # 1. Comma-separated list of Kafka broker addresses for the initial connection.
+    #    Having 3 brokers (29092, 29094, 29096) provides high availability / fault tolerance:
+    #    if one broker goes down, the client can still connect via the others.
     bootstrap-servers: localhost:29092,localhost:29094,localhost:29096
+    # 2. The central Kafka topic where Axon domain events are published and listened to.
+    #    Acts as the event bridge between 'account-service' (Command) and 'account-query-service' (Query).
     default-topic: Axon.AccountCQRS.Events
+    # 3. A logical identifier sent to Kafka brokers for monitoring and logging.
+    #    Helps identify this specific service in Kafka logs, JMX metrics, and tools like Kafka UI / AKHQ.
     client-id: kafka-axon-account-query
-    message-converter-mode: default # alternative is cloud_event <https://cloudevents.io/>
+      # 4. Format used to package and serialize Axon event messages over Kafka:
+      #    - 'default': Axon's internal message structure (fastest, ideal when both sides use Axon).
+    #    - 'cloud_event': Standard open format (CloudEvents.io), needed if other non-Axon systems
+    #                     (e.g., Python, Node.js, Go, AWS EventBridge) need to consume your events.
+    message-converter-mode: default # alternative is cloud_event <https://cloudevents.io/> is used to pushlish event to other framwork
+    # 5. Security transport protocol for client-broker communication:
+    #    - 'PLAINTEXT': No SSL/TLS encryption and no authentication (fast, ideal for local dev / Docker).
+    #    - (In production, use 'SSL' or 'SASL_SSL' to encrypt sensitive banking traffic over the network).
+
     properties:
       security.protocol: PLAINTEXT # PLAINTEXT for no security purpose
+    #   6. Publisher settings (Commented out because this query service only consumes events, it does not publish them):
+#    publisher:
+    # # Guarantees "Exactly-Once" event delivery using Kafka transactions.
+    # # If a transaction rolls back in the command side, the event in Kafka is also discarded.
+#      confirmation-mode: transactional
+
+    # =========================================================================
+    # KAFKA PRODUCER CONFIGURATION (Used when this service publishes events)
+    # =========================================================================
+
+#    producer:
+#      # 1. Unique prefix used by Kafka to generate a 'transactional.id' for this producer.
+#      #    Enables Kafka Transactional Publishing (Exactly-Once Semantics).
+#      #    CRITICAL: Every microservice must have a distinct prefix to prevent Kafka zombie fencing!
+#      transaction-id-prefix: kafka-account-transaction
+#      # 2. Number of times the Kafka producer retries sending a message on temporary network hiccups or leader re-elections.
+#      #    RULE: When using transactional publishing, Kafka strictly requires 'retries > 0'.
+#      #    Setting retries: 0 will cause the application to crash on startup!
+#      retries: 1 # must be greater than 0
+#      # 3. How the Kafka publisher intercepts events from Axon's internal Event Bus:
+#      #    - 'subscribing': Sends events to Kafka synchronously on the same thread that committed the Aggregate event.
+#      #    - 'tracking'   : An internal Axon background thread reads 'domain_event_entry' and forwards events to Kafka asynchronously.
+#      event-processor-mode: subscribing
+
+    # =========================================================================
+    # KAFKA CONSUMER CONFIGURATION (Used when this service listens to events)
+    # =========================================================================
     consumer:
+      # Event processor execution mode: 'subscribing' vs 'tracking' vs 'pooled_streaming'
+      # -----------------------------------------------------------------------------------------
+      # 1. 'subscribing'     : (Push Model - Current Setting)
+      #                        The Kafka consumer thread delivers events directly to your @EventHandler.
+      #                        Lowest latency, offsets managed by Kafka (__consumer_offsets), NO database 'token_entry' needed.
+      # -----------------------------------------------------------------------------------------
+      # 2. 'tracking'        : (Traditional Pull Model)
+      #                        Axon pulls events using 1 dedicated thread per segment and tracks progress in the
+      #                        'token_entry' database table. Supports event replays to rebuild read projections.
+      # -----------------------------------------------------------------------------------------
+      # 3. 'pooled_streaming': (Modern High-Scale Pull Model - Recommended for large systems)
+      #                        Like 'tracking' (uses 'token_entry' and supports replays), but uses a shared
+      #                        thread pool instead of locking 1 permanent thread per segment. Saves huge CPU/RAM.
       event-processor-mode: subscribing
   serializer:
     general: jackson

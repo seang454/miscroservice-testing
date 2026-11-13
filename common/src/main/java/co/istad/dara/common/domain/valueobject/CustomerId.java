@@ -9,11 +9,11 @@ public class CustomerId{
         return value;
     }
 
+
     @Override
     public String toString() {
         return value.toString();
     }
-
     public CustomerId(UUID value){
         this.value = value;
     }

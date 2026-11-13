@@ -18,7 +18,9 @@ import java.util.UUID;
 @RequiredArgsConstructor
 public class CustomerQueryServiceImpl implements CustomerQueryService {
 
+    // QueryGateway: Dispatches queries to your @QueryHandler methods to read CURRENT state from read tables (customers, etc.)
     private final QueryGateway queryGateway;
+    // EventStore: Directly reads the append-only event stream (domain_event_entry) to get HISTORICAL change logs / audit trail
     private final EventStore eventStore;
 
     @Override
@@ -35,6 +37,9 @@ public class CustomerQueryServiceImpl implements CustomerQueryService {
         GetCustomerQuery getCustomerQuery = new GetCustomerQuery();
         getCustomerQuery.setPageNumber(pageNumber);
         getCustomerQuery.setPageSize(pageSize);
+
+        // queryGateway.query(...) returns CompletableFuture<PageResponse> (asynchronous).
+        // .join() blocks synchronously until the @QueryHandler completes and returns the PageResponse.
 
         return queryGateway
                 .query(getCustomerQuery, ResponseTypes.instanceOf(PageResponse.class))

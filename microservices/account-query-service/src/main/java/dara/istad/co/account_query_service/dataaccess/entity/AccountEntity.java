@@ -61,6 +61,7 @@ public class AccountEntity implements Persistable<UUID> {
     private BigDecimal balance;
     private Currency currency;
 
+    // Reactive : no relationship but we use colum of table
     private AccountTypeCode accountTypeCode;
     private AccountStatus accountStatus;
 

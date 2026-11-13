@@ -24,7 +24,7 @@ axon:
     messages: jackson
 eureka:
   instance:
-    instance-id: ${spring.application.name}
+    instance-id: ${spring.application.name}:${server.port}
     prefer-ip-address: true
 server:
   port: 20261

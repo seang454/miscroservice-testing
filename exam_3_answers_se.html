@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <title>វិញ្ញាសាទី៣ និងចម្លើយ - វិស្វកម្មសូហ្វវែរ (Software Engineering)</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Siemreap&display=swap');
+
+        @page {
+            size: A4;
+            margin: 16mm 18mm 16mm 18mm;
+            @bottom-right {
+                content: counter(page) " / " counter(pages);
+            }
+        }
+
+        body {
+            font-family: 'Kantumruy Pro', 'Leelawadee UI', 'Khmer OS Battambang', 'Khmer OS', sans-serif;
+            font-size: 13.5px;
+            line-height: 1.65;
+            color: #1a202c;
+            background: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #2b6cb0;
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 20px;
+            color: #1a365d;
+            margin: 0 0 6px 0;
+            font-weight: 700;
+        }
+
+        .header .subtitle {
+            font-size: 14px;
+            color: #4a5568;
+            margin: 0;
+            font-weight: 600;
+        }
+
+        .question-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid #3182ce;
+            border-radius: 6px;
+            padding: 14px 16px;
+            margin-bottom: 18px;
+            page-break-inside: avoid;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .q-title {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: #2b6cb0;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .q-title .badge {
+            background: #ebf8ff;
+            color: #2b6cb0;
+            font-size: 12px;
+            padding: 2px 8px;
+            border-radius: 12px;
+            border: 1px solid #bee3f8;
+            font-weight: 600;
+        }
+
+        .q-text {
+            background: #f7fafc;
+            border-radius: 4px;
+            padding: 8px 12px;
+            margin-bottom: 12px;
+            font-weight: 600;
+            color: #2d3748;
+            border-left: 3px solid #cbd5e0;
+        }
+
+        .ans-section {
+            padding-left: 4px;
+        }
+
+        .ans-title {
+            font-weight: 700;
+            color: #2d3748;
+            margin-top: 8px;
+            margin-bottom: 4px;
+        }
+
+        ul, ol {
+            margin: 6px 0;
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        .formula-box {
+            background: #edf2f7;
+            border-radius: 4px;
+            padding: 10px 14px;
+            font-family: 'Consolas', 'Courier New', monospace;
+            margin: 8px 0;
+            font-size: 13px;
+            border-left: 3px solid #4a5568;
+        }
+
+        .highlight {
+            font-weight: 600;
+            color: #2b6cb0;
+        }
+
+        .calc-step {
+            margin: 6px 0;
+        }
+
+        .result-box {
+            background: #f0fff4;
+            border: 1px solid #9ae6b4;
+            color: #22543d;
+            padding: 10px 14px;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .footer {
+            margin-top: 25px;
+            text-align: right;
+            font-size: 12px;
+            color: #718096;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>វិញ្ញាសាទី៣ និងចម្លើយលម្អិត • SOFTWARE ENGINEERING</h1>
+        <div class="subtitle">មុខវិជ្ជា៖ វិស្វកម្មសូហ្វវែរ (Software Engineering) | កម្រងចម្លើយផ្លូវការ</div>
+    </div>
+
+    <!-- សំណួរ ១ -->
+    <div class="question-card">
+        <div class="q-title">
+            <span>សំណួរ ១ ៖ គុណភាពសូហ្វវែរ (Efficiency & Usability)</span>
+            <span class="badge">១៣ ពិន្ទុ</span>
+        </div>
+        <div class="q-text">
+            a) តើគេអាចសម្គាល់គុណភាព (ល្អ ឬអត់ល្អ) នៃ Software តាមរយៈ Efficiency បានយ៉ាងដូចម្តេច? (៥ពិន្ទុ)<br>
+            b) តើវាអាចមានការប្រឆាំងគ្នានឹង attributes មួយណាដែរ? ចូររកឧទាហរណ៍បង្ហាញ (៨ពិន្ទុ)
+        </div>
+        <div class="ans-section">
+            <div class="ans-title">ក. ការសម្គាល់គុណភាពតាមរយៈ Efficiency (៥ ពិន្ទុ)៖</div>
+            <p style="margin: 4px 0;"><strong>Efficiency (ប្រសិទ្ធភាពធនធាន)៖</strong> គឺជាកម្រិតដែលកម្មវិធីប្រើប្រាស់ធនធានប្រព័ន្ធតិចតួចបំផុត (CPU-time, Memory/RAM, Disk space, Network bandwidth...)។</p>
+            <ul>
+                <li><strong>ល្អ៖</strong> Software ដំណើរការបានលឿន រលូន មិនរអាក់រអួល និងស៊ីធនធានម៉ាស៊ីនតិចបំផុត (កម្រិត CPU និង RAM ទាប)។</li>
+                <li><strong>អត់ល្អ៖</strong> Software ដំណើរការយឺត ស៊ីធនធានម៉ាស៊ីនច្រើនហួសហេតុ (CPU ឡើងដល់ 100% ឬស៊ី RAM ពេញ) បណ្តាលឱ្យកុំព្យូទ័រគាំង ឬដំណើរការមិនរួច។</li>
+            </ul>
+
+            <div class="ans-title">ខ. ការប្រឆាំងគ្នានឹង Attribute ផ្សេង និងឧទាហរណ៍ (៨ ពិន្ទុ)៖</div>
+            <p style="margin: 4px 0;">Efficiency តែងតែមានជម្លោះប្រឆាំងគ្នាជាមួយ <strong>Usability (ភាពងាយស្រួលប្រើប្រាស់)</strong>។</p>
+            <ul>
+                <li><strong>ឧទាហរណ៍ជាក់ស្តែង៖</strong>
+                    <ul>
+                        <li>ដើម្បីឱ្យមាន <strong>Usability ល្អ</strong> (ងាយស្រួលប្រើប្រាស់សម្រាប់មនុស្សទូទៅ) គេត្រូវបង្កើតផ្ទៃមុខកម្មវិធីក្រាហ្វិកស្អាត (Rich GUI) មានផ្ទាំង Animation, ប៊ូតុងរំលេចច្បាស់ៗ, ប្រព័ន្ធស្វ័យស្វែងរក (Auto-complete) និងប្រព័ន្ធជំនួយ (Wizards)។ ប៉ុន្តែចំណុចទាំងនេះតម្រូវឱ្យស៊ីទំហំ RAM និង CPU ខ្ពស់ ដែលធ្វើឱ្យប៉ះពាល់ដល់ <strong>Efficiency</strong>។</li>
+                        <li>ផ្ទុយទៅវិញ ដើម្បីឱ្យមាន <strong>Efficiency ខ្ពស់បំផុត</strong> (ស៊ី RAM តិច ល្បឿនលឿនខ្លាំង) អ្នកសរសេរកម្មវិធីអាចរចនាជា Command-Line Interface (CLI) ដោយកាត់បន្ថយក្រាហ្វិកទាំងអស់ ប៉ុន្តែវាធ្វើឱ្យ <strong>Usability ធ្លាក់ចុះ</strong> (អ្នកប្រើប្រាស់ទូទៅពិបាកប្រើ ឬមិនចេះប្រើតែម្តង)។</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- សំណួរ ២ -->
+    <div class="question-card">
+        <div class="q-title">
+            <span>សំណួរ ២ ៖ RAD (Rapid Application Development) Model</span>
+            <span class="badge">១២ ពិន្ទុ</span>
+        </div>
+        <div class="q-text">
+            RAD Model ជា Model បែបលឿន។<br>
+            a) ហេតុអ្វីបានជាគេមិនអាចប្រើ RAD Model ក្នុងករណីដែល Application ណាមិនអាចបំបែកជាផ្នែកៗ (Module) បាន ? (៧ពិន្ទុ)<br>
+            b) ហេតុអ្វីបានជា Project scope មានការដាក់កម្រិតតឹងតែង (មិនអាចចុះរើបានតាមចិត្ត)? (៥ពិន្ទុ)
+        </div>
+        <div class="ans-section">
+            <div class="ans-title">ក. ហេតុផលដែលមិនអាចប្រើ RAD លើ Application ដែលមិនអាចបំបែកជា Module (៧ ពិន្ទុ)៖</div>
+            <ul>
+                <li><strong>ការងារស្របគ្នា (Parallel Work) របស់ក្រុមការងារ៖</strong> គំរូ RAD ដំណើរការលឿនបានគឺដោយសារគេបែងចែកប្រព័ន្ធទៅជា Modules ដាច់ដោយឡែកពីគ្នា ដើម្បីឱ្យក្រុមការងារច្រើន (Multiple Teams: Team #1, Team #2, Team #3) អាចសរសេរកូដ និងធ្វើតេស្តស្របពេលគ្នា។</li>
+                <li><strong>ផលវិបាកបើមិនអាចបំបែកជា Module៖</strong> ប្រសិនបើប្រព័ន្ធមានលក្ខណៈជាដុំធំមួយ (Monolithic Architecture) ដែលមិនអាចបំបែកបាន ក្រុមការងារមិនអាចបែងចែកការងារធ្វើស្របគ្នាបានឡើយ (ត្រូវរង់ចាំគ្នាធ្វើមួយៗ) ដែលធ្វើឱ្យមិនអាចបញ្ចប់គម្រោងទាន់កាលកំណត់ <strong>៦០ ទៅ ៩០ ថ្ងៃ</strong> របស់ RAD Model ឡើយ។</li>
+            </ul>
+
+            <div class="ans-title">ខ. ហេតុផលដែល Project Scope ត្រូវមានការដាក់កម្រិតតឹងតែង (៥ ពិន្ទុ)៖</div>
+            <ul>
+                <li><strong>ពេលវេលាកំណត់តឹងរ៉ឹង (Strict Time-Box)៖</strong> RAD Model ដំណើរការក្រោមការកំណត់ពេលវេលាយ៉ាងតឹងតែងត្រឹមតែ ៦០ ទៅ ៩០ ថ្ងៃប៉ុណ្ណោះ។</li>
+                <li><strong>ទប់ស្កាត់បញ្ហា Scope Creep៖</strong> ប្រសិនបើវិសាលភាពគម្រោង (Project Scope) អាចកែប្រែ ឬបន្ថែមបន្ថយតាមចិត្តបាន នោះពេលវេលានឹងត្រូវពន្យារពេល ហើយគម្រោងនឹងត្រូវខូចការ ឬបរាជ័យទាំងស្រុង។ ដូច្នេះ Scope ត្រូវតែកំណត់ឱ្យច្បាស់ និងតឹងតែងតាំងពីចាប់ផ្តើម។</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- សំណួរ ៣ -->
+    <div class="question-card">
+        <div class="q-title">
+            <span>សំណួរ ៣ ៖ កត្តាដែលត្រូវវាស់ក្នុង Product Metrics</span>
+            <span class="badge">៥ ពិន្ទុ</span>
+        </div>
+        <div class="q-text">
+            ចំពោះ Product Metrics តើគេវាស់ទៅលើកត្តាណាខ្លះ? (៥ពិន្ទុ)
+        </div>
+        <div class="ans-section">
+            <p style="margin: 4px 0;">យោងតាមមេរៀនវិស្វកម្មសូហ្វវែរ <strong>Product Metrics</strong> ត្រូវបានប្រើដើម្បីវាស់វែងលើកត្តាសំខាន់ៗដូចខាងក្រោម៖</p>
+            <ol>
+                <li><strong>ស័ក្តិសិទ្ធិភាពនៃ Deliverables (Effectiveness)៖</strong> វាស់វែងថាតើផលិតផលសម្រេចបានតាមគោលដៅ និងគុណភាពកម្រិតណា ដោយគិតជារូបមន្ត៖
+                    <div class="formula-box">Effectiveness (%) = (Quantity in % &times; Quality in %) / 100</div>
+                </li>
+                <li><strong>ការអនុលោមតាមតម្រូវការ (Conformance to Requirements)៖</strong> កម្រិតភាគរយដែលផលិតផលសម្រេចបានត្រឹមត្រូវតាម Specification របស់អតិថិជន។</li>
+                <li><strong>ភាពទាន់ពេលវេលានៃការប្រគល់ផលិតផល (Timeliness in Delivery)៖</strong> វាស់វែងថាតើ Deliverables នីមួយៗត្រូវបានប្រគល់ទាន់តាមកាលវិភាគដែលបានកំណត់ដែរឬទេ។</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- សំណួរ ៤ -->
+    <div class="question-card">
+        <div class="q-title">
+            <span>សំណួរ ៤ ៖ ឧទាហរណ៍ ៥ នៃ External Inquiries (EQ)</span>
+            <span class="badge">៥ ពិន្ទុ</span>
+        </div>
+        <div class="q-text">
+            ចូររកឧទាហរណ៍យ៉ាងហោចណាស់ឱ្យបាន ៥ ដើម្បីបញ្ជាក់ថាជា External Inquiries (EQ) (៥ពិន្ទុ)
+        </div>
+        <div class="ans-section">
+            <p><strong>External Inquiries (EQ)</strong> ក្នុង Function Point Analysis គឺជាដំណើរការទាញយកទិន្នន័យពីប្រព័ន្ធមកបង្ហាញជូនអ្នកប្រើប្រាស់ ដោយគ្មានការគណនាស្មុគស្មាញ និងគ្មានការផ្លាស់ប្តូរទិន្នន័យក្នុងប្រព័ន្ធឡើយ។</p>
+            <div class="ans-title">ឧទាហរណ៍ជាក់ស្តែងទាំង ៥៖</div>
+            <ol>
+                <li><strong>ការស្វែងរកព័ត៌មានសិស្ស (Search Student Info)៖</strong> បញ្ចូល Student ID ដើម្បីឆែកមើលព័ត៌មានសិស្ស។</li>
+                <li><strong>ការឆែកមើលសមតុល្យគណនី (View Account Balance)៖</strong> ពិនិត្យមើលចំនួនទឹកប្រាក់ដែលនៅសល់ក្នុងកុងធនាគារតាម Mobile Banking។</li>
+                <li><strong>ការមើលព័ត៌មានលម្អិតនៃទំនិញ (View Product Details)៖</strong> ចុចមើលព័ត៌មានលម្អិត តម្លៃ និងទំហំទំនិញនៅលើ App លក់ទំនិញ។</li>
+                <li><strong>ការមើលប្រវត្តិនៃការបញ្ជាទិញ (View Order History)៖</strong> ឆែកមើលបញ្ជីទំនិញដែលធ្លាប់បានកុម្ម៉ង់កន្លងមក។</li>
+                <li><strong>ការឆែកមើលកាលវិភាគប្រឡង ឬតារាងពិន្ទុ (View Exam Schedule / Grades)៖</strong> សាកសួរ និងទាញយកកាលវិភាគ ឬលទ្ធផលប្រឡងមកបង្ហាញលើអេក្រង់។</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- សំណួរ ៥ -->
+    <div class="question-card">
+        <div class="q-title">
+            <span>សំណួរ ៥ ៖ ប៉ារ៉ាម៉ែត្រគណនា Count Total ក្នុងរូបមន្ត FP</span>
+            <span class="badge">៥ ពិន្ទុ</span>
+        </div>
+        <div class="q-text">
+            ចូរប្រាប់ឈ្មោះប៉ារ៉ាម៉ែត្រដើម្បីគណនារក Count total ក្នុងរូបមន្ត FP (Function Point) ដែលអ្នកបានសិក្សា។ (៥ពិន្ទុ)
+        </div>
+        <div class="ans-section">
+            <p>ដើម្បីគណនារក <strong>Count Total (Unadjusted Function Point Count)</strong> គេត្រូវវាស់វែងលើប៉ារ៉ាម៉ែត្រដែនព័ត៌មាន (Information Domain Characteristics) ទាំង <strong>៥</strong> គឺ៖</p>
+            <ol>
+                <li><strong>Number of External Inputs (EI)៖</strong> ចំនួនទិន្នន័យបញ្ចូលពីខាងក្រៅប្រព័ន្ធ (ដើម្បី Update ឬរក្សាទុក)។</li>
+                <li><strong>Number of External Outputs (EO)៖</strong> ចំនួនទិន្នន័យបញ្ចេញទៅក្រៅប្រព័ន្ធ (របាយការណ៍ ឬទិន្នន័យដែលមានការគណនា)។</li>
+                <li><strong>Number of External Inquiries (EQ)៖</strong> ចំនួននៃការសាកសួរ ឬស្វែងរកទិន្នន័យមកបង្ហាញ។</li>
+                <li><strong>Number of Internal Logical Files (ILF)៖</strong> ចំនួនឯកសារ ឬតារាងទិន្នន័យតក្កវិជ្ជាដែលរក្សាទុកក្នុងប្រព័ន្ធ។</li>
+                <li><strong>Number of External Interface Files (EIF)៖</strong> ចំនួនឯកសារទិន្នន័យចំណុចប្រទាក់យោងពីប្រព័ន្ធខាងក្រៅ។</li>
+            </ol>
+            <div class="formula-box">
+                Count Total = &sum; (ចំនួនប៉ារ៉ាម៉ែត្រនីមួយៗ &times; កម្រិតទម្ងន់ Complexity Weight: Simple / Average / Complex)
+            </div>
+        </div>
+    </div>
+
+    <!-- សំណួរ ៦ -->
+    <div class="question-card">
+        <div class="q-title">
+            <span>សំណួរ ៦ ៖ លំហាត់គណនាគម្រោងសូហ្វវែរ (Exam 3)</span>
+            <span class="badge">២០ ពិន្ទុ</span>
+        </div>
+        <div class="q-text">
+            ឧបមាគេមាន Projects មួយបានធ្វើរួចហើយ។<br>
+            - ចំនួន LOC សរុបនៃ System មួយមាន <strong>20,000</strong><br>
+            - ផលិតភាពជាមធ្យមគឺ <strong>800 LOCs/PM</strong> (PM: Person Month)<br>
+            - កម្រៃពលកម្មសម្រាប់ម្នាក់ៗមួយខែគឺ <strong>1,000$</strong><br>
+            - អ្នកចូលរួមធ្វើ System នេះមានគ្នា <strong>10 នាក់</strong>។<br>
+            ចូរគណនា៖ a- ចំណាយសរុប (Total Cost) (10ពិន្ទុ) | b- កម្លាំងពលកម្ម (Effort) (5ពិន្ទុ) | c- ថិរវេលា (Duration) (5ពិន្ទុ)
+        </div>
+        <div class="ans-section">
+            <div class="ans-title">បម្រាប់ប្រធាន៖</div>
+            <ul>
+                <li>ទំហំសូហ្វវែរសរុប (Size) = <strong>20,000 LOC</strong></li>
+                <li>ផលិតភាព (Productivity) = <strong>800 LOC/PM</strong></li>
+                <li>កម្រៃពលកម្មម្នាក់ៗក្នុង ១ ខែ = <strong>1,000 $ / PM</strong></li>
+                <li>ចំនួនសមាជិកក្រុម (Team Size - N) = <strong>10 នាក់</strong></li>
+            </ul>
+
+            <div class="calc-step">
+                <div class="ans-title">b- គណនាកម្លាំងពលកម្ម (Effort) (៥ ពិន្ទុ)៖</div>
+                <div class="formula-box">
+                    Effort = Size / Productivity<br>
+                    Effort = 20,000 / 800 = <strong>25 Person-Months (PM)</strong>
+                </div>
+            </div>
+
+            <div class="calc-step">
+                <div class="ans-title">c- គណនាថិរវេលា (Duration) សម្រាប់ Software Project នេះ (៥ ពិន្ទុ)៖</div>
+                <div class="formula-box">
+                    Duration = Effort / Team Size (N)<br>
+                    Duration = 25 PM / 10 នាក់ = <strong>2.5 ខែ (Months)</strong>
+                </div>
+            </div>
+
+            <div class="calc-step">
+                <div class="ans-title">a- គណនាចំណាយសរុប (Total Cost) (១០ ពិន្ទុ)៖</div>
+                <div class="formula-box">
+                    Total Cost = Effort &times; កម្រៃពលកម្មក្នុង ១ PM<br>
+                    Total Cost = 25 &times; 1,000$ = <strong>25,000 $</strong><br>
+                    <small><em>(ឬគណនាតាម៖ ចំនួនមនុស្ស &times; ថិរវេលា &times; កម្រៃប្រចាំខែ = 10 &times; 2.5 &times; 1,000$ = <strong>25,000 $</strong>)</em></small>
+                </div>
+            </div>
+
+            <div class="result-box">
+                ចម្លើយសរុប៖<br>
+                • កម្លាំងពលកម្ម (Effort) = <strong>25 PM</strong><br>
+                • ថិរវេលា (Duration) = <strong>2.5 ខែ</strong><br>
+                • ចំណាយសរុប (Total Cost) = <strong>25,000 $</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        រៀបចំសម្រាប់មុខវិជ្ជា Software Engineering • ដេប៉ាតឺម៉ង់វិទ្យាសាស្ត្រកុំព្យូទ័រ (CSD - RUPP)
+    </div>
+
+</body>
+</html>

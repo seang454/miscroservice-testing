@@ -2,6 +2,7 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/config-repo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/e-banking-admin" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/e-banking-front" vcs="Git" />
   </component>
 </project>

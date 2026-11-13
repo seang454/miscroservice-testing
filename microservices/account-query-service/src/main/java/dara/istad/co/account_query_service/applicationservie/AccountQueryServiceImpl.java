@@ -14,6 +14,9 @@ import java.util.UUID;
 @Service
 @Slf4j
 @RequiredArgsConstructor
+
+// This the place we implement input port "AccountQueryService"
+// Data is Get from Output port
 public class AccountQueryServiceImpl implements AccountQueryService {
 
     private final AccountQueryRepository accountQueryRepository;

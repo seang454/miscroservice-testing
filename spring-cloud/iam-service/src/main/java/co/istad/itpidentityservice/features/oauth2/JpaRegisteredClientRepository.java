@@ -148,6 +148,20 @@ public class JpaRegisteredClientRepository implements RegisteredClientRepository
         }
     }
 
+    /**
+     * Resolves a raw String into an {@link AuthorizationGrantType} object.
+     *
+     * Handles standard OAuth2 grant types:
+     * - "authorization_code": Standard user login flow (Web/Mobile apps).
+     * - "client_credentials": Machine-to-machine flow (microservice communication).
+     * - "refresh_token": Exchanging refresh tokens for new access tokens.
+     *
+     * If the value is custom (e.g. device_code, token-exchange), creates and
+     * returns a new {@link AuthorizationGrantType} instance.
+     *
+     * @param authorizationGrantType the string representation of the grant type
+     * @return the matching {@link AuthorizationGrantType} instance
+     */
     private static AuthorizationGrantType resolveAuthorizationGrantType(String authorizationGrantType) {
         if (AuthorizationGrantType.AUTHORIZATION_CODE.getValue().equals(authorizationGrantType)) {
             return AuthorizationGrantType.AUTHORIZATION_CODE;
@@ -156,9 +170,23 @@ public class JpaRegisteredClientRepository implements RegisteredClientRepository
         } else if (AuthorizationGrantType.REFRESH_TOKEN.getValue().equals(authorizationGrantType)) {
             return AuthorizationGrantType.REFRESH_TOKEN;
         }
-        return new AuthorizationGrantType(authorizationGrantType);              // Custom authorization grant type
+        // Fallback for custom or extended grant types (e.g., token-exchange, device_code)
+        return new AuthorizationGrantType(authorizationGrantType);
     }
-
+    /**
+     * Resolves a raw String into a {@link ClientAuthenticationMethod} object.
+     *
+     * Handles how the client presents its credentials to the Authorization Server:
+     * - "client_secret_basic": Sent via HTTP Basic header (Authorization: Basic base64(id:secret)).
+     * - "client_secret_post": Sent in the request body as form parameters.
+     * - "none": Public client without a secret (SPA, React, Mobile) using PKCE.
+     *
+     * If the value is custom (e.g. private_key_jwt, tls_client_auth), creates and
+     * returns a new {@link ClientAuthenticationMethod} instance.
+     *
+     * @param clientAuthenticationMethod the string representation of the client auth method
+     * @return the matching {@link ClientAuthenticationMethod} instance
+     */
     private static ClientAuthenticationMethod resolveClientAuthenticationMethod(String clientAuthenticationMethod) {
         if (ClientAuthenticationMethod.CLIENT_SECRET_BASIC.getValue().equals(clientAuthenticationMethod)) {
             return ClientAuthenticationMethod.CLIENT_SECRET_BASIC;
@@ -167,6 +195,7 @@ public class JpaRegisteredClientRepository implements RegisteredClientRepository
         } else if (ClientAuthenticationMethod.NONE.getValue().equals(clientAuthenticationMethod)) {
             return ClientAuthenticationMethod.NONE;
         }
-        return new ClientAuthenticationMethod(clientAuthenticationMethod);      // Custom client authentication method
+        // Fallback for custom client authentication methods (e.g., private_key_jwt, tls_client_auth)
+        return new ClientAuthenticationMethod(clientAuthenticationMethod);
     }
 }

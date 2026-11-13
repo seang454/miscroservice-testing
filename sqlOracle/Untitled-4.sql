@@ -1,0 +1,86 @@
+
+ALTER SESSION SET CONTAINER = ORCLPDB1;
+
+SELECT SYS_CONTEXT('USERENV', 'CON_NAME') AS CURRENT_CONTAINER,
+       SYS_CONTEXT('USERENV', 'SESSION_USER') AS CURRENT_USER
+FROM dual;
+
+-- ====================================================================
+-- 1. ACCOUNT_PART Table
+-- ====================================================================
+CREATE TABLE CORE_BANKING.ACCOUNT_PART (
+    ACCOUNT_NO VARCHAR2(50) PRIMARY KEY,
+    CUSTOMER_ID VARCHAR2(50) NOT NULL,
+    ACCOUNT_TYPE VARCHAR2(20) DEFAULT 'SAVINGS',
+    CURRENCY VARCHAR2(10) DEFAULT 'USD',
+    BALANCE NUMBER(18, 4) DEFAULT 0.00,
+    STATUS VARCHAR2(20) DEFAULT 'ACTIVE',
+    METADATA XMLTYPE,
+    CREATED_AT TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    UPDATED_AT TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) XMLTYPE COLUMN METADATA STORE AS BINARY XML;
+
+-- Enable supplemental logging for CDC
+ALTER TABLE CORE_BANKING.ACCOUNT_PART ADD SUPPLEMENTAL LOG DATA (ALL) COLUMNS;
+
+-- Grant permission to Debezium CDC user
+GRANT SELECT ON CORE_BANKING.ACCOUNT_PART TO c##debezium;
+
+
+-- ====================================================================
+-- 2. FUNDS_TRANSFER Table
+-- ====================================================================
+CREATE TABLE CORE_BANKING.FUNDS_TRANSFER (
+    TRANSFER_ID VARCHAR2(100) PRIMARY KEY,
+    SOURCE_ACCOUNT VARCHAR2(50) NOT NULL,
+    TARGET_ACCOUNT VARCHAR2(50) NOT NULL,
+    AMOUNT NUMBER(18, 4) NOT NULL,
+    CURRENCY VARCHAR2(10) DEFAULT 'USD',
+    TRANSFER_TYPE VARCHAR2(30) DEFAULT 'INTERNAL',
+    STATUS VARCHAR2(20) DEFAULT 'COMPLETED',
+    TRANSFER_DETAILS XMLTYPE,
+    CREATED_AT TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT FK_SRC_ACC FOREIGN KEY (SOURCE_ACCOUNT) REFERENCES CORE_BANKING.ACCOUNT_PART(ACCOUNT_NO)
+) XMLTYPE COLUMN TRANSFER_DETAILS STORE AS BINARY XML;
+
+-- Enable supplemental logging for CDC
+ALTER TABLE CORE_BANKING.FUNDS_TRANSFER ADD SUPPLEMENTAL LOG DATA (ALL) COLUMNS;
+
+-- Grant permission to Debezium CDC user
+GRANT SELECT ON CORE_BANKING.FUNDS_TRANSFER TO c##debezium;
+
+
+-- ====================================================================
+-- 3. INSERT SAMPLE DATA
+-- ====================================================================
+INSERT INTO CORE_BANKING.ACCOUNT_PART (ACCOUNT_NO, CUSTOMER_ID, ACCOUNT_TYPE, BALANCE, STATUS, METADATA)
+VALUES (
+    'ACC-1001',
+    'CUST-001',
+    'SAVINGS',
+    2500.50,
+    'ACTIVE',
+    XMLType('<?xml version="1.0"?><accountInfo><branch>Phnom Penh</branch><tier>Gold</tier></accountInfo>')
+);
+
+INSERT INTO CORE_BANKING.ACCOUNT_PART (ACCOUNT_NO, CUSTOMER_ID, ACCOUNT_TYPE, BALANCE, STATUS, METADATA)
+VALUES (
+    'ACC-1002',
+    'CUST-002',
+    'PAYROLL',
+    10200.00,
+    'ACTIVE',
+    XMLType('<?xml version="1.0"?><accountInfo><branch>Siem Reap</branch><tier>Platinum</tier></accountInfo>')
+);
+
+INSERT INTO CORE_BANKING.FUNDS_TRANSFER (TRANSFER_ID, SOURCE_ACCOUNT, TARGET_ACCOUNT, AMOUNT, CURRENCY, TRANSFER_DETAILS)
+VALUES (
+    'TXN-90001',
+    'ACC-1001',
+    'ACC-1002',
+    150.00,
+    'USD',
+    XMLType('<?xml version="1.0"?><transfer><remark>Rent Payment</remark><channel>MOBILE_APP</channel></transfer>')
+);
+
+COMMIT;

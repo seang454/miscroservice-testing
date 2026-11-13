@@ -33,6 +33,10 @@ public class StreamConfig {
         };
     }
 
+    // This method processProduct must best the same in application.yaml
+    //          - definition: processProduct,
+    //          - processProduct-in-0:
+
     @Bean
     public Function<Product,Product> processProductDetail(){
         return product -> {

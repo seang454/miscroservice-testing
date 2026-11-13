@@ -44,8 +44,8 @@ public class SecurityInit {
             user.setEmail("sisovandara@gmail.com");
             user.setDob(LocalDate.of(2004, 10, 8));
             user.setGender("Male");
-            user.setProfileImage("https://www.exstad.tech/scholars/dara.png");
-            user.setCoverImage("https://www.exstad.tech/scholars/dara.png");
+            user.setProfileImage("https://i.pinimg.com/1200x/87/17/e1/8717e10f1de9cece362988c51616a4cd.jpg");
+            user.setCoverImage("https://i.pinimg.com/1200x/87/17/e1/8717e10f1de9cece362988c51616a4cd.jpg");
             user.setFamilyName("Kong");
             user.setGivenName("Sisovandara");
             user.setPhoneNumber("017349304");
@@ -67,8 +67,8 @@ public class SecurityInit {
             user1.setEmail("pengseangsim@gmail.com");
             user1.setDob(LocalDate.of(2004, 10, 8));
             user1.setGender("Male");
-            user1.setProfileImage("https://www.exstad.tech/scholars/dara.png");
-            user1.setCoverImage("https://www.exstad.tech/scholars/dara.png");
+            user1.setProfileImage("https://i.pinimg.com/1200x/87/17/e1/8717e10f1de9cece362988c51616a4cd.jpg");
+            user1.setCoverImage("https://i.pinimg.com/1200x/87/17/e1/8717e10f1de9cece362988c51616a4cd.jpg");
             user1.setFamilyName("PengSeang");
             user1.setGivenName("Sim");
             user1.setPhoneNumber("016901360");
@@ -101,7 +101,7 @@ public class SecurityInit {
                 .build();
 
         ClientSettings clientSettings = ClientSettings.builder()
-                .requireProofKey(true)
+                .requireProofKey(false)
                 .requireAuthorizationConsent(false)
                 .build();
 
@@ -141,6 +141,25 @@ public class SecurityInit {
                     scopes.add(OidcScopes.PROFILE);
                     scopes.add(OidcScopes.EMAIL);
                 })
+
+                // I authorize my IAM server to redirect the user to these specific URLs after they log in.
+                // =========================================================================
+                // Authorized OAuth2 Redirect URIs (Whitelist)
+                // -------------------------------------------------------------------------
+                // Security Purpose:
+                // Prevents Open Redirector attacks by strictly whitelisting where the IAM
+                // server is allowed to send the authorization code and user after login.
+                //
+                // 1. /login/oauth2/code/itp-frontbff:
+                //    - The primary OAuth2 Callback endpoint on front-bff (port :9990).
+                //    - Immediately after successful login on :9090, the IAM redirects here
+                //      with '?code=...', allowing Spring Security on the BFF to exchange
+                //      it for the real JWT access/refresh tokens.
+                //    - MUST match character-for-character with front-bff's application.yaml.
+                //
+                // 2. http://localhost:9990:
+                //    - The post-login base landing page and post-logout redirect destination.
+                // =========================================================================
                 .redirectUris(uris -> {
                     uris.add("http://localhost:9990/login/oauth2/code/itp-frontbff");
                     uris.add("http://localhost:9990");
@@ -169,6 +188,8 @@ public class SecurityInit {
                     uris.add("http://localhost:9991/login/oauth2/code/itp-adminbff");
                     uris.add("http://localhost:9991");
                 })
+
+                // This the {baseUrl} that we use to Redirect to this URL "http://localhost:9991" when do the OIDC logout after
                 .postLogoutRedirectUris(uris -> {
                     uris.add("http://localhost:9991");
                 })

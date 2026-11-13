@@ -1,0 +1,53 @@
+server:
+  port: 9999
+
+spring:
+  application:
+    name: gateway-server
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: qwer
+  cloud:
+    gateway:
+      server:
+        webflux:
+          discovery:
+            locator:
+              enabled: false
+              lower-case-service-id: true
+  security:
+    oauth2:
+      # ==============================================================================
+      # 1. OAUTH2 CLIENT CONFIGURATION
+      # ==============================================================================
+      # Gateway acts as an OAuth2 Client to authenticate users with the IAM server.
+      # It uses the authorization_code grant type, client_id, and client_secret
+      # to perform user logins and exchange authorization codes for access tokens.
+      client:
+        provider:
+          itp-standard:
+            issuer-uri: http://localhost:9090
+        registration:
+          itp-standard:
+            provider: itp-standard
+            client-id: itp-standard               # Gateway application identity registered in IAM
+            client-secret: qwerqwer               # Gateway credentials/password to talk to IAM
+            redirect-uri: http://localhost:9999/login/oauth2/code/itp-standard
+            authorization-grant-type: authorization_code # Flow used to log in human users
+            scope:
+              - openid                            # Returns OpenID Connect identity token & subject ID
+              - profile                           # Returns user profile attributes (name, username)
+              - email                             # Returns user email address
+
+      # ==============================================================================
+      # 2. OAUTH2 RESOURCE SERVER CONFIGURATION (JWT Validation)
+      # ==============================================================================
+      # Gateway also acts as a Resource Server to inspect incoming requests.
+      # It validates that the 'Authorization: Bearer <token>' header contains a valid,
+      # non-expired JWT signed by the IAM issuer before forwarding traffic downstream.
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:9090       # IAM server public key / JWKS provider
+

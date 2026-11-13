@@ -1,4 +1,4 @@
-{
+ {
   "type": "record",
   "name": "Envelope",
   "namespace": "ITP.CORE_BANKING.RECORD_XML",

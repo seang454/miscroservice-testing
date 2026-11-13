@@ -18,7 +18,13 @@ import java.util.List;
 public interface CustomerApplicationMapper {
 
     CreateCustomerCommand createCustomerRequestToCreateCustomerCommand(CustomerId customerId, CreateCustomerRequest createCustomerRequest);
-
+/*
+    What @Mapping(source = "customerId.value", target = "customerId") does:
+    It tells MapStruct:
+    Go into the source object's customerId field.
+    Call its .value() getter to retrieve the raw UUID.
+    Assign that raw UUID directly into the target entity's customerId field.
+*/
     @Mapping(source = "customerId.value", target = "customerId")
     CustomerEntity customerCreateEventToCustomerEntity(CustomerCreatedEvent customerCreatedEvent);
 

@@ -21,3 +21,40 @@ public class DlqController {
         return deadLetterProcessor.processorAnyFor(processingGroup);
     }
 }
+
+/*
+POST /dlq/customer-group/group
+
+[ HTTP Client / Admin ]
+         │
+         │ 1. POST /dlq/customer-group/group
+         ▼
+[ DlqController ]
+         │
+         │ 2. calls deadLetterProcessor.processorAnyFor("customer-group")
+         ▼
+[ DeadLetterProcessor (THIS CLASS) ]
+         │
+         │ 3. Finds SequencedDeadLetterProcessor in memory
+         │ 4. Offloads work to Background Thread Pool (5 threads)
+         ▼
+[ letterProcessor.processAny() ]
+         │
+         │ 5. Queries PostgreSQL 'dead_letter_entry' table
+         ▼
+┌────────────────────────────────────────────────────────┐
+│  Did it find a failed event in 'dead_letter_entry'?    │
+└───────────────────────────┬────────────────────────────┘
+                            │
+            ┌───────────────┴───────────────┐
+            ▼ YES                           ▼ NO
+ Re-runs CustomerProjection           Returns false
+ (Tries saving to DB again)           (Queue is clean)
+            │
+    ┌───────┴───────┐
+    ▼ SUCCESS       ▼ FAILS AGAIN
+ Deletes row from   Increments retry count
+ dead_letter_entry  (up to 5 max retries)
+ Returns true       Returns false
+
+ */

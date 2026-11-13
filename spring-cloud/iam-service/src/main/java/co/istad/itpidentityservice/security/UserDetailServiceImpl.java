@@ -132,8 +132,49 @@ public class UserDetailServiceImpl implements UserDetailsService {
         return customUserDetails;
     }
 
+    /**
+     By writing:
+
+     @Bean: You tell Spring: "Spring, I will give you a worker object to manage."
+     public OAuth2TokenCustomizer<...> tokenCustomizer(): You promise Java: "This method will RETURN an object that implements OAuth2TokenCustomizer."
+
+     Because this method does NOT say public void tokenCustomizer(), Java forces you to use the keyword return.
+
+     * */
+
+//       Way A: Without Lambda (Old Java) using Anonymous inner class
+//        @Bean
+//        public OAuth2TokenCustomizer<JwtEncodingContext> tokenCustomizer() {
+//            // 1. Create the worker implementing the interface:
+//            OAuth2TokenCustomizer<JwtEncodingContext> worker = new OAuth2TokenCustomizer<>() {
+//                @Override
+//                public void customize(JwtEncodingContext context) {
+//                        context.getClaims()
+//                        .claim("uuid", userDetails.getUuid())
+//                        .claim("email", userDetails.getEmail())
+//                        .claim("family_name", userDetails.getFamilyName())
+//                        .claim("given_name", userDetails.getGivenName())
+//                        .claim("name", userDetails.getGivenName() + " " + userDetails.getFamilyName())
+//                        .claim("phone_number", userDetails.getPhoneNumber())
+//                        .claim("profile_image", userDetails.getProfileImage())
+//                        .claim("gender", userDetails.getGender())
+//                        .claim("authorities", userDetails.getAuthorities().stream()
+//                        .map(a -> a.getAuthority())
+//                        .collect(Collectors.toList()));
+//                }
+//            };
+//
+//            // 2. Return the worker to Spring:
+//            return worker;
+//        }
+
+
+//       Way B: With Lambda
     @Bean
     public OAuth2TokenCustomizer<JwtEncodingContext> tokenCustomizer(){
+
+
+
         return context -> {
             Authentication principal = context.getPrincipal();
 

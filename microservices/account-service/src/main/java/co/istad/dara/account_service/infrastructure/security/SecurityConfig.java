@@ -23,6 +23,7 @@ public class SecurityConfig {
         http.httpBasic(AbstractHttpConfigurer::disable);
         http.formLogin(AbstractHttpConfigurer::disable);
 
+        // all request have security (.anyRequest().authenticated() ) and this security is resolved by Oauth2 Resource server (IAM)
         http.oauth2ResourceServer(oauth2 -> oauth2
                 .jwt(Customizer.withDefaults()));
 

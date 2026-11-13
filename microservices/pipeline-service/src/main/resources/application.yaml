@@ -8,8 +8,9 @@ spring:
     consumer:
       group-id: oracle-xml-consumer-group
       auto-offset-reset: earliest
-      key-deserializer: io.confluent.kafka.serializers.KafkaAvroDeserializer
-      value-deserializer: io.confluent.kafka.serializers.KafkaAvroDeserializer
+#      key-deserializer: io.confluent.kafka.serializers.KafkaAvroDeserializer # can lead to infinite loop
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
       properties:
         schema.registry.url: http://localhost:8081
         specific.avro.reader: false
@@ -22,10 +23,12 @@ spring:
     import: optional:configserver:http://localhost:8888
   cloud:
     function:
-      definition: processProduct;processMessage;processProductDetail;processDebeziumProduct;captureXmlData;consumeDbzEvent
+      definition: processProduct;processMessage;processProductDetail;processDebeziumProduct;captureXmlData;consumeDbzEvent;captureEnvelope
     stream:
       bindings:
-
+        captureEnvelope-in-0:
+          destination: ITP.CORE_BANKING.RECORD_XML
+          group: record_xml_2
         consumeDbzEvent-in-0:
           destination: ITP.CORE_BANKING.RECORD_XML
           group: record_xml_1
@@ -35,7 +38,7 @@ spring:
 
         processProduct-in-0:
           destination: test-product # topic_name
-          group: monitor-group # consumer_group_id
+          group: monitor-group-v2 # consumer_group_id
           content-type: application/json
         processMessage-in-0:
           destination: test-topic
@@ -83,13 +86,20 @@ spring:
             auto.offset.reset: earliest
             schema.registry.url: http://localhost:8081
         bindings:
+          captureEnvelope-in-0:
+            consumer:
+              configuration:
+                key.deserializer: io.confluent.kafka.serializers.KafkaAvroDeserializer
+                value.deserializer: io.confluent.kafka.serializers.KafkaAvroDeserializer
+                schema.registry.url: http://localhost:8081
+                specific.avro.reader: true #  when true it mean that we use  schema Registry on "schema.registry.url: http://localhost:8081"  to verify our built schema of Avaro in our project
           consumeDbzEvent-in-0:
             consumer:
               configuration:
                 key.deserializer: io.confluent.kafka.serializers.KafkaAvroDeserializer
                 value.deserializer: io.confluent.kafka.serializers.KafkaAvroDeserializer
                 schema.registry.url: http://localhost:8081
-                specific.avro.reader: false
+                specific.avro.reader: false #  when true it mean that we use Generic record of schema Registry from avaro
           processOracleXmlRecord-in-0:
             consumer:
               configuration:
@@ -130,18 +140,22 @@ spring:
         jwt:
           issuer-uri: http://localhost:9090
 
+# this configuration here and gatway is the same but just different style , but here it just overrid to add name and some configuration more
 # Resilience4j
-#resilience4j:
-#  circuitbreaker:
-#    configs:
-#      default:
-#        sliding-window-size: 10 # Number of requests
-#        failure-rate-threshold: 50 # Percentage of 50%
-#        permitted-number-of-calls-in-half-open-state: 2 # Number of requests before change ot half-open
-#        wait-duration-in-open-state: 10000
-#    instances:
-#      accountService:
-#        base-config: default
+resilience4j:
+  circuitbreaker:
+    configs:
+      default:
+        sliding-window-size: 10
+        failure-rate-threshold: 50
+        permitted-number-of-calls-in-half-open-state: 2
+        # (Uses Resilience4j's built-in default for wait-duration: 60s)
+        # wait-duration-in-open-state: 10000 # can both here and below
+
+    instances:
+      accountService:
+        base-config: default
+        wait-duration-in-open-state: 10000 # 👈 Overrides wait-duration specifically for accountService (10s)
 
 # Actuator (add this if not present)
 management:

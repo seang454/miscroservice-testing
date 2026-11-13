@@ -42,7 +42,33 @@ import java.util.Map;
 @RequestMapping("/client/accounts")
 //@RequiredArgsConstructor
 public class AccountController {
+
+    // way 1 to set circuitBreaker
     private final AccountClient accountClient;
+    // =========================================================================
+    // WAY 1: Programmatic CircuitBreaker via CircuitBreakerRegistry
+    // -------------------------------------------------------------------------
+    // 1. Spring injects CircuitBreakerRegistry:
+    //    Because you have the dependency 'resilience4j-spring-boot3' (or 'resilience4j-circuitbreaker')
+    //    in your pom.xml, Spring Boot automatically creates a bean called CircuitBreakerRegistry.
+    //
+    // 2. The Registry creates/fetches the CircuitBreaker instance:
+    //    When you call:
+    //        circuitBreakerRegistry.circuitBreaker("accountService");
+    //
+    //    The registry looks in your application.yml for any settings defined under:
+    //        resilience4j:
+    //          circuitbreaker:
+    //            instances:
+    //              accountService:
+    //                slidingWindowSize: 10
+    //                failureRateThreshold: 50
+    //                ...
+    //
+    //    If found, it applies those custom settings.
+    //    If not found, it builds the CircuitBreaker with default fallback settings.
+    // =========================================================================
+
     private final io.github.resilience4j.circuitbreaker.CircuitBreaker circuitBreaker;
 
     public AccountController (AccountClient accountClient, CircuitBreakerRegistry circuitBreakerRegistry){
@@ -55,6 +81,8 @@ public class AccountController {
     public Map<String, Object> getSecuredData() {
         log.debug("getSecuredData");
         //return accountClient.getSecuredData();
+//        throw new RuntimeException("internal error"); # make testing as error
+
         try {
             return circuitBreaker.executeSupplier(accountClient::getAllAccounts);
         } catch (CallNotPermittedException e) {
@@ -65,13 +93,42 @@ public class AccountController {
         }
     }
 
+    // way 2 to set circuitBreaker
+
+///*    // =========================================================================
+//    // RESILIENCE4J CIRCUIT BREAKER & FALLBACK PATTERN
+//    // -------------------------------------------------------------------------
+//    // Purpose:
+//    // Prevents cascading failures when the downstream 'account-service' is offline,
+//    // slow, or throwing errors.
+//    //
+//    // How It Works:
+//    // 1. Normal State:
+//    //    - Calls 'accountClient.getAllAccounts()' over the network via Eureka/Gateway.
+//    //
+//    // 2. Failure State (Downstream Service Down / Timeout / 503):
+//    //    - Instead of propagating a crash to the caller, Resilience4j intercepts
+//    //      the exception and automatically executes 'accountFallback(Exception e)'.
+//    //
+//    // Rules for Fallback Methods in Resilience4j:
+//    //    a) Return type MUST match the main method: Map<String, Object>
+//    //    b) Must accept the same method parameters plus the Exception (or Throwable) as the final argument.
+//    // =========================================================================
+//
+// */
+//
 //    @GetMapping("/secured")
-////    @CircuitBreaker(name = "accountService", fallbackMethod = "accountFallback")
+//    @CircuitBreaker(name = "accountService", fallbackMethod = "accountFallback")
 //    public Map<String, Object> getAllAccounts(){
 //        log.info("Calling account service...");
 //        return accountClient.getAllAccounts();
 //    }
-
+//
+//    /**
+//     * Emergency fallback method executed automatically when 'accountService' fails.
+//     * Returns a graceful, structured error response instead of an uncaught exception.
+//     */
+//
 //    public Map<String, Object> accountFallback(Exception e) {
 //        log.error("Circuit breaker activated! Error: {}", e.getMessage());
 //        return Map.of(

@@ -29,6 +29,8 @@ ext {
 }
 
 dependencies {
+
+	// This is used to include Common Module we declared to use in the project like using in Command
 	implementation project(':common')
 	// Mapstruct
 	compileOnly 'org.mapstruct:mapstruct:1.6.3'

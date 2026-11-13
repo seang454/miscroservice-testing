@@ -22,6 +22,7 @@ public class AuthenticationController {
             log.warn("Principal is null in /me endpoint");
             return Mono.empty();
         }
+        System.out.println("principle: "+principal);
 
         return Mono.just(ProfileResponse.builder()
                 .uuid(principal.getAttribute("uuid"))
@@ -38,6 +39,30 @@ public class AuthenticationController {
     }
 
 
+    /*
+    Authentication object gets its data from: The SESSION Cookie sent by the browser ➡️ looked up in the Spring Session Repository / ReactiveSecurityContextRepository.
+         1. Browser (React/Next.js)
+           └── Sends Request: GET /auth/is-authenticated
+           └── Header includes Cookie: SESSION=a8cac9dd-791e-...
+                    │
+                    ▼
+        2. Spring WebFlux Security Filters (in front-bff / admin-bff)
+           └── SecurityContextServerWebExchangeWebFilter extracts the SESSION id.
+           └── WebSessionServerSecurityContextRepository retrieves the SecurityContext from memory.
+                    │
+                    ▼
+        3. Spring Security Context (ReactiveSecurityContextHolder)
+           └── SecurityContext holds: Authentication (OAuth2AuthenticationToken)
+               ├── Principal (DefaultOAuth2User / OidcUser: sub, email, name, roles)
+               ├── Credentials (JWT access_token / id_token)
+               └── Authorities (ROLE_ADMIN, SCOPE_openid, etc.)
+                    │
+                    ▼
+        4. Your Controller Method Argument
+           @GetMapping("/is-authenticated")
+           public Mono<AuthenticationResponse> isAuthenticated(Authentication authentication)
+           └── Spring automatically injects the SecurityContext's Authentication into this parameter!
+    * */
     @GetMapping("/is-authenticated")
     public Mono<AuthenticationResponse> isAuthenticated(Authentication authentication) {
         return Mono.just(AuthenticationResponse.builder()
@@ -67,3 +92,9 @@ public class AuthenticationController {
     }
 
 }
+
+
+//Comparison: Authentication vs @AuthenticationPrincipal OidcUser
+//Object	                  What it represents	             Analogy
+//Authentication	          The entire security envelope       (holds the principal, credentials/tokens, permissions/authorities, client registration id).The Passport with all visas, security stamps, and customs tags.
+//@AuthenticationPrincipal    OidcUser	                          The specific person / identity data (name, email, claims, avatar, sub).	The Photo and Personal Information page inside the passport.

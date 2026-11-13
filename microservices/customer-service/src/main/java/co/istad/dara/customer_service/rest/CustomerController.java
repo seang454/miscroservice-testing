@@ -15,7 +15,7 @@ import java.util.UUID;
 
 @RestController
 @RequiredArgsConstructor
-@RequestMapping("/api/customers")
+@RequestMapping("/api/v1/customers")
 @Slf4j
 public class CustomerController {
     private final CustomerService customerService;

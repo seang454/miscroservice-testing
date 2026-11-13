@@ -6,5 +6,4 @@ public class AccountDomainException extends RuntimeException {
         super(message);
     }
 
-
 }

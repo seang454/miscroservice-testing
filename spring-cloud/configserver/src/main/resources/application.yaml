@@ -25,6 +25,6 @@ spring:
           password: ${GH_TOKEN}
         native:
           search-locations:
-            - file:../../config-repo/
-            - file:../../config-repo/{application}/
+            - file:../../itp-config-repo/
+            - file:../../itp-config-repo/{application}/
 

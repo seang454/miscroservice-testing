@@ -25,6 +25,10 @@ public class CustomerQueryHandler {
     private final CustomerApplicationMapper customerApplicationMapper;
 
     @QueryHandler
+
+    // This " GetCustomerQuery getCustomerQuery " (parametor) must be as query of QueryGateway that we called to use in CustomerQueryServiceImpl
+    // that let's QueryGateway will know what  @QueryHandler will be sent to
+    // and this  we work with repository cuz it will work after query is commanded
     public PageResponse handle(GetCustomerQuery getCustomerQuery) {
 
         Pageable pageable = PageRequest.of(
@@ -47,6 +51,7 @@ public class CustomerQueryHandler {
                 customerEntityPage.getNumber()
         );
     }
+
     @QueryHandler
     public CustomerResponse handle(GetCustomerByIdQuery getCustomerByIdQuery){
         CustomerEntity customer = customerRepository.findById(getCustomerByIdQuery.customerId()).orElse(null);

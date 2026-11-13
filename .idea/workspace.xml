@@ -4,7 +4,281 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1a00bb1b-5209-4332-b948-2c5ff7d67d7b" name="Changes" comment="" />
+    <list default="true" id="1a00bb1b-5209-4332-b948-2c5ff7d67d7b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/e-banking-front/app/profile/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/e-banking-front/components/profile/ProfilePage.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/e-banking-front/public/cover.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/e-banking-front/public/profile3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/assets/confluent.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/assets/jdbc.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/NOTICE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-kafka-connect-jdbc-10.0.0-SNAPSHOT.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-mssql-jdbc-8.4.1.jre8.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-ojdbc8-19.7.0.0.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-ons-19.7.0.0.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-oraclepki-19.7.0.0.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-orai18n-19.7.0.0.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-osdt_cert-19.7.0.0.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-osdt_core-19.7.0.0.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-postgresql-42.2.10.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-simplefan-19.7.0.0.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-sqlite-jdbc-3.25.2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-ucp-19.7.0.0.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-xdb-19.7.0.0.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-xmlparserv2-19.7.0.0.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/version.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/etc/sink-quickstart-sqlite.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/etc/source-quickstart-sqlite.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/manifest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/event-driven-infra/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/itp-postgres/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/itp-postgres/init_scripts/pg_itp_iam_init.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/itp-postgres/init_scripts/pg_itp_micro_init.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/oracle9c/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/oracle9c/init_scripts/01_init_script.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/redis/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/redis/redis.conf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/itp-deployment/vault-server/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/domain/exception/ApiErrorResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/domain/exception/GlobalExceptionHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle-home/caches/modules-2/files-2.1/com.github.davidmc24.gradle.plugin.avro/com.github.davidmc24.gradle.plugin.avro.gradle.plugin/1.9.1/93892006420580a5a95adedeed073b0419a27e19/com.github.davidmc24.gradle.plugin.avro.gradle.plugin-1.9.1.pom" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle-home/caches/modules-2/metadata-2.107/descriptors/com.github.davidmc24.gradle.plugin.avro/com.github.davidmc24.gradle.plugin.avro.gradle.plugin/1.9.1/2f8748e965ecb2135dad092e9ef808de/descriptor.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle-home/caches/modules-2/metadata-2.107/descriptors/org.springframework.boot/spring-boot-starter-security-oauth2-authorization-server-test/4.0.1/26c913274550a0b2221f47a0fe2d2358/descriptor.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.0.0/checksums/checksums.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.0.0/checksums/md5-checksums.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.0.0/checksums/sha1-checksums.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.0.0/executionHistory/executionHistory.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.0.0/executionHistory/executionHistory.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.0.0/fileChanges/last-build.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.0.0/fileHashes/fileHashes.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.0.0/fileHashes/fileHashes.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.0.0/fileHashes/resourceHashesCache.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.0.0/gc.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/cache.properties" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/cache.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/file-system.probe" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/file-system.probe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_account.bN9FdQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_account.bN9FdQ/schema/information_schema.FNRwLQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_account.bN9FdQ/schema/pg_catalog.0S1ZNQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_account.bN9FdQ/schema/public.abK9xQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_account_query.NRrPNA.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_account_query.NRrPNA/schema/information_schema.FNRwLQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_account_query.NRrPNA/schema/pg_catalog.0S1ZNQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_account_query.NRrPNA/schema/public.abK9xQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_card.MUaTVg.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_card.MUaTVg/schema/information_schema.FNRwLQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_card.MUaTVg/schema/pg_catalog.0S1ZNQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_customer.f9L51g.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_customer.f9L51g/schema/information_schema.FNRwLQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_customer.f9L51g/schema/pg_catalog.0S1ZNQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_customer.f9L51g/schema/public.abK9xQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_payment.RYeOjA.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_payment.RYeOjA/schema/information_schema.FNRwLQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_payment.RYeOjA/schema/pg_catalog.0S1ZNQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_transfer.jAox_w.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_transfer.jAox_w/schema/information_schema.FNRwLQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/db_transfer.jAox_w/schema/pg_catalog.0S1ZNQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/postgres.edMnLQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/postgres.edMnLQ/schema/information_schema.FNRwLQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/postgres.edMnLQ/schema/pg_catalog.0S1ZNQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6fcda845-6fa4-4254-a844-6fc7e388d019/storage_v2/_src_/database/postgres.edMnLQ/schema/public.abK9xQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/8197b4ed-9316-4772-8c29-3041e0252327/storage_v2/_src_/database/db_iam.FGM2sA.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/8197b4ed-9316-4772-8c29-3041e0252327/storage_v2/_src_/database/db_iam.FGM2sA/schema/information_schema.FNRwLQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/8197b4ed-9316-4772-8c29-3041e0252327/storage_v2/_src_/database/db_iam.FGM2sA/schema/pg_catalog.0S1ZNQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/8197b4ed-9316-4772-8c29-3041e0252327/storage_v2/_src_/database/postgres.edMnLQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/8197b4ed-9316-4772-8c29-3041e0252327/storage_v2/_src_/database/postgres.edMnLQ/schema/information_schema.FNRwLQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/8197b4ed-9316-4772-8c29-3041e0252327/storage_v2/_src_/database/postgres.edMnLQ/schema/pg_catalog.0S1ZNQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/8197b4ed-9316-4772-8c29-3041e0252327/storage_v2/_src_/database/postgres.edMnLQ/schema/public.abK9xQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/sqldialects.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/reports/problems/problems-report.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/reports/problems/problems-report.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/common/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/main/java/co/istad/dara/common/domain/valueobject/CustomerId.java" beforeDir="false" afterPath="$PROJECT_DIR$/common/src/main/java/co/istad/dara/common/domain/valueobject/CustomerId.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/common/src/test/java/co/istad/dara/common/CommonApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/common/src/test/java/co/istad/dara/common/CommonApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config-repo/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config-repo/account-query.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config-repo/account.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config-repo/admin-bff.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config-repo/application.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config-repo/customer.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config-repo/front-bff.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config-repo/gateway-server.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config-repo/iam-service.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config-repo/pipeline.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/Dockerfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/assets/confluent.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/assets/jdbc.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/NOTICE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-kafka-connect-jdbc-10.0.0-SNAPSHOT.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-mssql-jdbc-8.4.1.jre8.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-ojdbc8-19.7.0.0.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-ons-19.7.0.0.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-oraclepki-19.7.0.0.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-orai18n-19.7.0.0.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-osdt_cert-19.7.0.0.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-osdt_core-19.7.0.0.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-postgresql-42.2.10.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-simplefan-19.7.0.0.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-sqlite-jdbc-3.25.2.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-ucp-19.7.0.0.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-xdb-19.7.0.0.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/licenses/LICENSE-xmlparserv2-19.7.0.0.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/doc/version.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/etc/sink-quickstart-sqlite.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/etc/source-quickstart-sqlite.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/checker-qual-3.5.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/common-utils-7.0.12.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/jtds-1.3.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/kafka-connect-jdbc-10.8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/mssql-jdbc-8.4.1.jre8.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/ojdbc8-19.7.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/ons-19.7.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/oraclepki-19.7.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/orai18n-19.7.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/osdt_cert-19.7.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/osdt_core-19.7.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/postgresql-42.4.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/simplefan-19.7.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/slf4j-api-1.7.36.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/sqlite-jdbc-3.41.2.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/ucp-19.7.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/xdb-19.7.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/lib/xmlparserv2-19.7.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/confluentinc-kafka-connect-jdbc-10.8.4/manifest.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/event-driven-infra/docker-compose.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/itp-postgres/docker-compose.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/itp-postgres/init_scripts/pg_itp_iam_init.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/itp-postgres/init_scripts/pg_itp_micro_init.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/oracle9c/docker-compose.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/oracle9c/init_scripts/01_init_script.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/redis/docker-compose.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/redis/redis.conf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/vault-server/docker-compose.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/e-banking-admin/next.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/e-banking-admin/next.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/e-banking-admin/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/e-banking-admin/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/e-banking-admin/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/e-banking-admin/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/e-banking-admin/src/app/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/e-banking-admin/src/app/globals.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/e-banking-admin/src/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/e-banking-admin/src/app/layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/e-banking-admin/src/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/e-banking-admin/src/app/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/e-banking-front/app/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/e-banking-front/app/globals.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/e-banking-front/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/e-banking-front/app/layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/e-banking-front/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/e-banking-front/app/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/e-banking-front/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/e-banking-front/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/e-banking-front/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/e-banking-front/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/e-banking-front/tsconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/e-banking-front/tsconfig.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" afterPath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/account-query-service/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/account-query-service/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/account-query-service/src/main/java/dara/istad/co/account_query_service/DataSourceProperties.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/account-query-service/src/main/java/dara/istad/co/account_query_service/DataSourceProperties.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/account-query-service/src/main/java/dara/istad/co/account_query_service/applicationservie/AccountQueryServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/account-query-service/src/main/java/dara/istad/co/account_query_service/applicationservie/AccountQueryServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/account-query-service/src/main/java/dara/istad/co/account_query_service/dataaccess/entity/AccountEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/account-query-service/src/main/java/dara/istad/co/account_query_service/dataaccess/entity/AccountEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/account-query-service/src/main/java/dara/istad/co/account_query_service/message/config/AccountQueryEventProcessorConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/account-query-service/src/main/java/dara/istad/co/account_query_service/message/config/AccountQueryEventProcessorConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/account-query-service/src/main/java/dara/istad/co/account_query_service/message/config/AxonKafkaConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/account-query-service/src/main/java/dara/istad/co/account_query_service/message/config/AxonKafkaConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/account-query-service/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/account-query-service/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/account-service/src/main/java/co/istad/dara/account_service/infrastructure/security/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/account-service/src/main/java/co/istad/dara/account_service/infrastructure/security/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/account-service/src/main/java/co/istad/dara/account_service/rest/AccountController.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/account-service/src/main/java/co/istad/dara/account_service/rest/AccountController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/account-service/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/account-service/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/CustomerQueryServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/CustomerQueryServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/CustomerServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/CustomerServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/config/AxonConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/config/AxonConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/config/DeadLetterProcessor.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/config/DeadLetterProcessor.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/config/RetryConstrainedEnqueuePolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/config/RetryConstrainedEnqueuePolicy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/listener/CustomerProjection.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/listener/CustomerProjection.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/mapper/CustomerApplicationMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/mapper/CustomerApplicationMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/projection/CustomerQueryHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/application/projection/CustomerQueryHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/data/entity/AddressEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/data/entity/AddressEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/data/entity/ContactEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/data/entity/ContactEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/data/entity/CustomerEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/data/entity/CustomerEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/data/entity/CustomerSegmentEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/data/entity/CustomerSegmentEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/data/entity/KycEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/data/entity/KycEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/data/repository/CustomerRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/data/repository/CustomerRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/domain/aggregate/CustomerAggregate.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/domain/aggregate/CustomerAggregate.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/domain/command/CreateCustomerCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/domain/command/CreateCustomerCommand.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/domain/exception/AccountDomainException.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/domain/exception/AccountDomainException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/infrastucture/security/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/infrastucture/security/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/rest/CustomerController.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/rest/CustomerController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/rest/CustomerQueryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/rest/CustomerQueryController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/rest/DlqController.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/java/co/istad/dara/customer_service/rest/DlqController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/customer-service/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/customer-service/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/src/main/avro/XmlRecord.avsc" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/pipeline-service/src/main/avro/XmlRecord.avsc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/client/AccountClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/client/AccountClient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/config/HttpInterfaceConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/config/HttpInterfaceConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/config/HttpInterfaceFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/config/HttpInterfaceFactory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/config/OAuth2AuthorizedClientManagerConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/config/OAuth2AuthorizedClientManagerConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/config/WebClientBuilderConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/config/WebClientBuilderConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/controller/AccountController.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/controller/AccountController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/stream/DbzStreamConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/stream/DbzStreamConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/stream/StreamConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/pipeline-service/src/main/java/co/istad/dara/pipeline_service/stream/StreamConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/pipeline-service/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/pipeline-service/src/test/java/co/istad/dara/pipeline_service/PipelineServiceApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/pipeline-service/src/test/java/co/istad/dara/pipeline_service/PipelineServiceApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/postman/ITP-Banking.postman_collection.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/postman/ITP-Banking.postman_environment.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/admin-bff/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/admin-bff/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/admin-bff/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/admin-bff/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/admin-bff/src/main/java/co/istad/dara/admin_bff/security/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/admin-bff/src/main/java/co/istad/dara/admin_bff/security/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/admin-bff/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/admin-bff/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/configserver/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/configserver/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/configserver/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/configserver/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/configserver/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/configserver/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/eurekaserver/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/eurekaserver/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/eurekaserver/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/eurekaserver/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/front-bff/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/front-bff/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/front-bff/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/front-bff/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/front-bff/src/main/java/co/istad/dara/ebanking/controller/AuthenticationController.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/front-bff/src/main/java/co/istad/dara/ebanking/controller/AuthenticationController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/front-bff/src/main/java/co/istad/dara/ebanking/security/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/front-bff/src/main/java/co/istad/dara/ebanking/security/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/gateway-server/.gradle-home/wrapper/dists/gradle-9.2.1-bin/2t0n5ozlw9xmuyvbp7dnzaxug/gradle-9.2.1-bin.zip.lck" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/gateway-server/.gradle-home/wrapper/dists/gradle-9.2.1-bin/2t0n5ozlw9xmuyvbp7dnzaxug/gradle-9.2.1-bin.zip.part" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/gateway-server/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/gateway-server/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/gateway-server/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/gateway-server/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/gateway-server/src/main/java/co/istad/dara/itp_gateway/GatewayServerApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/gateway-server/src/main/java/co/istad/dara/itp_gateway/GatewayServerApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/gateway-server/src/main/java/co/istad/dara/itp_gateway/config/ResponseCacheFilterConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/gateway-server/src/main/java/co/istad/dara/itp_gateway/config/ResponseCacheFilterConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/gateway-server/src/main/java/co/istad/dara/itp_gateway/controller/FallbackController.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/gateway-server/src/main/java/co/istad/dara/itp_gateway/controller/FallbackController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/gateway-server/src/main/java/co/istad/dara/itp_gateway/security/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/gateway-server/src/main/java/co/istad/dara/itp_gateway/security/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/gateway-server/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/gateway-server/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/iam-service/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/iam-service/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/iam-service/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/iam-service/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/iam-service/src/main/java/co/istad/itpidentityservice/features/oauth2/JpaRegisteredClientRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/iam-service/src/main/java/co/istad/itpidentityservice/features/oauth2/JpaRegisteredClientRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/iam-service/src/main/java/co/istad/itpidentityservice/security/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/iam-service/src/main/java/co/istad/itpidentityservice/security/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/iam-service/src/main/java/co/istad/itpidentityservice/security/SecurityInit.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/iam-service/src/main/java/co/istad/itpidentityservice/security/SecurityInit.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-cloud/iam-service/src/main/java/co/istad/itpidentityservice/security/UserDetailServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/spring-cloud/iam-service/src/main/java/co/istad/itpidentityservice/security/UserDetailServiceImpl.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,6 +294,9 @@
     <projectState path="$PROJECT_DIR$/microservices/customer-service">
       <ProjectState />
     </projectState>
+    <projectState path="$PROJECT_DIR$/spring-cloud/itp-identity-service">
+      <ProjectState />
+    </projectState>
   </component>
   <component name="ExternalProjectsManager">
     <system id="GRADLE">
@@ -27,17 +304,21 @@
         <task path="$PROJECT_DIR$">
           <activation />
         </task>
+        <task path="$PROJECT_DIR$/spring-cloud/admin-bff">
+          <activation />
+        </task>
+        <task path="$PROJECT_DIR$/spring-cloud/iam-service">
+          <activation />
+        </task>
+        <task path="$PROJECT_DIR$/spring-cloud/itp-identity-service">
+          <activation />
+        </task>
         <projects_view>
           <tree_state>
             <expand>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="itp-ebanking" type="f1a62948:ProjectNode" />
-              </path>
-              <path>
-                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="itp-ebanking" type="f1a62948:ProjectNode" />
-                <item name="microservices" type="2d1252cf:ModuleNode" />
+                <item name="itp-micro-learning" type="f1a62948:ProjectNode" />
               </path>
             </expand>
             <select />
@@ -50,17 +331,22 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Enum" />
-        <option value="Exception" />
         <option value="com.intellij.jpb.JpaLiquibaseChangeLog" />
         <option value="package-info" />
-        <option value="Record" />
         <option value="Interface" />
+        <option value="Exception" />
+        <option value="Record" />
         <option value="Class" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="jar://C:/Program Files/Java/jdk-21/lib/src.zip!/java.base/java/lang/Class.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.20.2/4c7180c5e4b02b001574da82949cf106e4ef44b0/jackson-dataformat-xml-2.20.2.jar!/com/fasterxml/jackson/dataformat/xml/XmlMapper.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.liquibase/liquibase-core/5.0.1/1e4e697eaf3baaff887fb7e45acf4a01bb770bad/liquibase-core-5.0.1.jar!/liquibase/exception/DatabaseException.class" root0="SKIP_INSPECTION" />
   </component>
   <component name="KubernetesApiPersistence">{}</component>
   <component name="KubernetesApiProvider">{
@@ -77,7 +363,10 @@
   &quot;keyToString&quot;: {
     &quot;Gradle.Build itp-banking.executor&quot;: &quot;Run&quot;,
     &quot;Gradle.Build itp-ebanking.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Build itp-identity-service.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Build itp-micro-learning.executor&quot;: &quot;Run&quot;,
     &quot;Gradle.Download Sources.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'itp-banking.spring-cloud.configserver'.executor&quot;: &quot;Run&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
     &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
@@ -98,10 +387,10 @@
     &quot;Spring Boot.GatewayServerApplication.executor&quot;: &quot;Run&quot;,
     &quot;Spring Boot.IamServiceApplication.executor&quot;: &quot;Run&quot;,
     &quot;Spring Boot.PipelineServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/CSTADPreUniversityTraining/ITP/spring/itp-banking&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/CSTADPreUniversityTraining/ITP/a8s-microservice/a8s-platform&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -111,12 +400,14 @@
     &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
     &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.project.gradle&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
   &quot;keyToStringList&quot;: {
     &quot;DatabaseDriversLRU&quot;: [
-      &quot;postgresql&quot;
+      &quot;postgresql&quot;,
+      &quot;redis&quot;,
+      &quot;oracle&quot;
     ]
   }
 }</component>
@@ -153,9 +444,31 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.AccountServiceApplication">
+  <component name="RunManager" selected="Spring Boot.CustomerServiceApplication">
+    <configuration name="Tests in 'itp-banking.spring-cloud.configserver'" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":spring-cloud:configserver:test" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <method v="2" />
+    </configuration>
     <configuration name="AccountQueryServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <module name="itp-banking.microservices.account-query-service.main" />
+      <module name="itp-micro-learning.microservices.account-query-service.main" />
       <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="dara.istad.co.account_query_service.AccountQueryServiceApplication" />
       <method v="2">
@@ -163,7 +476,7 @@
       </method>
     </configuration>
     <configuration name="AccountServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <module name="itp-banking.microservices.account-service.main" />
+      <module name="itp-micro-learning.microservices.account-service.main" />
       <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.account_service.AccountServiceApplication" />
       <method v="2">
@@ -171,49 +484,47 @@
       </method>
     </configuration>
     <configuration name="AdminBffApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <module name="itp-banking.spring-cloud.admin-bff.main" />
+      <module name="itp-micro-learning.spring-cloud.admin-bff.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.admin_bff.AdminBffApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="CommonApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <module name="itp-ebanking.common.main" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.common.CommonApplication" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="ConfigserverApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <module name="itp-banking.spring-cloud.configserver.main" />
+      <module name="itp-micro-learning.spring-cloud.configserver.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.configserver.ConfigserverApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <configuration name="CustomerServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <module name="itp-banking.microservices.customer-service.main" />
+      <module name="itp-micro-learning.microservices.customer-service.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.customer_service.CustomerServiceApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <configuration name="EurekaserverApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <module name="itp-banking.spring-cloud.eurekaserver.main" />
+      <module name="itp-micro-learning.spring-cloud.eurekaserver.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.eurekaserver.EurekaserverApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <configuration name="FrontBffApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <module name="itp-banking.spring-cloud.front-bff.main" />
+      <module name="itp-micro-learning.spring-cloud.front-bff.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.ebanking.FrontBffApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <configuration name="GatewayServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <module name="itp-banking.spring-cloud.gateway-server.main" />
+      <module name="itp-micro-learning.spring-cloud.gateway-server.main" />
       <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.itp_gateway.GatewayServerApplication" />
       <method v="2">
@@ -221,14 +532,15 @@
       </method>
     </configuration>
     <configuration name="IamServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <module name="itp-banking.spring-cloud.iam-service.main" />
+      <module name="itp-micro-learning.spring-cloud.iam-service.main" />
+      <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.itpidentityservice.IamServiceApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <configuration name="PipelineServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <module name="itp-banking.microservices.pipeline-service.main" />
+      <module name="itp-micro-learning.microservices.pipeline-service.main" />
       <option name="SHORTEN_COMMAND_LINE" value="ARGS_FILE" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="co.istad.dara.pipeline_service.PipelineServiceApplication" />
       <method v="2">
@@ -241,6 +553,24 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <list>
+      <item itemvalue="Gradle.Tests in 'itp-banking.spring-cloud.configserver'" />
+      <item itemvalue="Spring Boot.AccountQueryServiceApplication" />
+      <item itemvalue="Spring Boot.AccountServiceApplication" />
+      <item itemvalue="Spring Boot.AdminBffApplication" />
+      <item itemvalue="Spring Boot.ConfigserverApplication" />
+      <item itemvalue="Spring Boot.CustomerServiceApplication" />
+      <item itemvalue="Spring Boot.EurekaserverApplication" />
+      <item itemvalue="Spring Boot.FrontBffApplication" />
+      <item itemvalue="Spring Boot.GatewayServerApplication" />
+      <item itemvalue="Spring Boot.IamServiceApplication" />
+      <item itemvalue="Spring Boot.PipelineServiceApplication" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gradle.Tests in 'itp-banking.spring-cloud.configserver'" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -314,11 +644,64 @@
       <workItem from="1775625469233" duration="845000" />
       <workItem from="1775655128036" duration="23000" />
       <workItem from="1776655816231" duration="3778000" />
+      <workItem from="1777863714957" duration="1732000" />
+      <workItem from="1778205004474" duration="1473000" />
+      <workItem from="1790453736248" duration="358000" />
+      <workItem from="1790454118308" duration="307000" />
+      <workItem from="1790514439923" duration="2987000" />
+      <workItem from="1790664441411" duration="75000" />
+      <workItem from="1792607476411" duration="2205000" />
+      <workItem from="1792609713742" duration="4816000" />
+      <workItem from="1792639033573" duration="5534000" />
+      <workItem from="1792691762690" duration="10933000" />
+      <workItem from="1792727219187" duration="30013000" />
+      <workItem from="1792782581578" duration="231000" />
+      <workItem from="1792817929748" duration="34973000" />
+      <workItem from="1792901358672" duration="27477000" />
+      <workItem from="1792991904977" duration="401000" />
+      <workItem from="1792992324119" duration="2424000" />
+      <workItem from="1793038134856" duration="8781000" />
+      <workItem from="1793087044582" duration="5141000" />
+      <workItem from="1793177317630" duration="26996000" />
+      <workItem from="1793428770313" duration="18877000" />
+      <workItem from="1793509626255" duration="17160000" />
+      <workItem from="1793815554929" duration="5679000" />
+      <workItem from="1793855636286" duration="6857000" />
+      <workItem from="1793894974887" duration="6168000" />
+      <workItem from="1793955901484" duration="12793000" />
+      <workItem from="1794028573122" duration="5602000" />
+      <workItem from="1794071342766" duration="11082000" />
+      <workItem from="1794112293319" duration="8880000" />
+      <workItem from="1794208316901" duration="14410000" />
+      <workItem from="1794279923122" duration="6203000" />
+      <workItem from="1794311244755" duration="70000" />
+      <workItem from="1794311377990" duration="18000" />
+      <workItem from="1794311509613" duration="12532000" />
+      <workItem from="1794371000358" duration="3233000" />
+      <workItem from="1794398777955" duration="3946000" />
+      <workItem from="1794411153674" duration="6000" />
+      <workItem from="1794415978929" duration="802000" />
+      <workItem from="1794479054441" duration="66000" />
+      <workItem from="1794480178609" duration="13000" />
+      <workItem from="1794480754351" duration="1651000" />
+      <workItem from="1794508966547" duration="10000" />
+      <workItem from="1794509195544" duration="24000" />
+      <workItem from="1794509353362" duration="23000" />
+      <workItem from="1794509955460" duration="19000" />
+      <workItem from="1794510349340" duration="19000" />
+      <workItem from="1794510843938" duration="12000" />
+      <workItem from="1794512557547" duration="605000" />
+      <workItem from="1794541935245" duration="1483000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+    <option name="exactExcludedFiles">
+      <list>
+        <option value="$PROJECT_DIR$/e-banking-admin/next.config.mjs" />
+      </list>
+    </option>
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

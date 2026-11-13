@@ -13,10 +13,12 @@ import java.util.UUID;
 
 @RestController
 @RequiredArgsConstructor
-@RequestMapping("/api/customers")
+@RequestMapping("/api/v1/customers")
 @Slf4j
 public class CustomerQueryController {
 
+    // This the way we get Data from AXon gateway
+    //  private final QueryGateway queryGateway;
     private final CustomerQueryService customerQueryService;
 
     @GetMapping("/{customerId}/history")

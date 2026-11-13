@@ -14,6 +14,15 @@ java {
 	}
 }
 
+// Since common is a shared library and has no main class:
+bootJar {
+	enabled = false // 1. "Do NOT look for a main() method; common is NOT an executable app"
+}
+
+jar {
+	enabled = true // 2. "Produce a standard library JAR so other microservices can import its DTOs"
+}
+
 configurations {
 	compileOnly {
 		extendsFrom annotationProcessor

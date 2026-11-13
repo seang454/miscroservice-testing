@@ -23,6 +23,10 @@ public class SecurityConfig {
         http.httpBasic(AbstractHttpConfigurer::disable);
         http.formLogin(AbstractHttpConfigurer::disable);
 
+        // OAUTH2 RESOURCE SERVER (JWT Validation):
+        // Microservices only act as Resource Servers. They do not initiate user logins.
+        // This configuration validates incoming Bearer JWT tokens against the IAM public key (JWKS)
+        // using the 'issuer-uri' configured in application.yaml.
         http.oauth2ResourceServer(oauth2 -> oauth2
                 .jwt(Customizer.withDefaults()));
 

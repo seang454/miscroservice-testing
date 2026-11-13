@@ -23,16 +23,23 @@ spring:
         webflux:
           discovery:
             locator:
+#              With enabled: true, the Gateway will automatically generate routes using the Eureka service name:
+#              http://localhost:9999/customer/**              → routes to customer
+#              http://localhost:9999/account/**             → routes to account
               enabled: false
               lower-case-service-id: true
+
+
           httpclient:
+            # What it does: Measures how long the Gateway waits to establish the initial network connection (TCP handshake) with the microservice.
             connect-timeout: 1000
+            # What it does: Measures how long the Gateway waits for the microservice to finish processing and send the response back after the connection is established.
             response-timeout: 5s
           routes:
             - id: pipeline
               uri: lb://pipeline
               predicates:
-              - Path=/pipeline/**
+              - Path=/pipeline/**  # we go to /pipeline/** it will go to pipeline service
               filters:
                 - RewritePath=/pipeline/(?<segment>.*), /$\{segment}
                 - name: RequestRateLimiter
@@ -49,12 +56,20 @@ spring:
 #                      firstBackoff: 10ms
 #                      maxBackoff: 50ms
 #                      factor: 2
-#                      basedOnPreviousValue: false
+#                      basedOnPreviousValue: false # when this true it will tackPrev value * 2
 
-#              - name: CircuitBreaker
-#                args:
-#                  name: pipelineCircuitBreaker
-#                  fallbackUri: forward:/fallback/pipeline/client/accounts/secured
+#                - name: CircuitBreaker
+#                  args:
+#                    name: pipelineCircuitBreaker
+#                    fallbackUri: forward:/fallback/pipeline/client/accounts/secured # will follBack this  URI on the gateway
+
+#                    # This mean that if any services that pipeline service communicated having any issuers on those service with status list below
+#                    # it will do fallbackUri
+#                    # We statusCodes way if you do not want to configure other CircuitBreaker on other server
+#                    statusCodes:
+#                      - 503
+#                      - 500
+#                      - 404
             - id: account
               uri: lb://account
               predicates:
@@ -65,6 +80,7 @@ spring:
                   args:
                     name: accountCircuitBreaker
                     fallbackUri: forward:/fallback/account
+
             - id: customer
               uri: lb://customer
               predicates:
@@ -80,6 +96,12 @@ spring:
 
   security:
     oauth2:
+      # ==============================================================================
+      # 1. OAUTH2 CLIENT CONFIGURATION
+      # ==============================================================================
+      # Gateway acts as an OAuth2 Client to authenticate users with the IAM server.
+      # It uses the authorization_code grant type, client_id, and client_secret
+      # to perform user logins and exchange authorization codes for access tokens.
       client:
         provider:
           itp-standard:
@@ -87,17 +109,25 @@ spring:
         registration:
           itp-standard:
             provider: itp-standard
-            client-id: itp-standard
-            client-secret: qwerqwer
+            client-id: itp-standard               # Gateway application identity registered in IAM
+            client-secret: qwerqwer               # Gateway credentials/password to talk to IAM
             redirect-uri: http://localhost:9999/login/oauth2/code/itp-standard
-            authorization-grant-type: authorization_code
+            authorization-grant-type:
+              - authorization_code                # Flow used to log in human users
             scope:
-              - openid # Auto issue access token
-              - profile # Get profile
-              - email # Get email
+              - openid                            # Auto issue access token & OIDC ID token
+              - profile                           # Get profile attributes
+              - email                             # Get email address
+
+      # ==============================================================================
+      # 2. OAUTH2 RESOURCE SERVER CONFIGURATION (JWT Validation)
+      # ==============================================================================
+      # Gateway also acts as a Resource Server to inspect incoming requests.
+      # It validates that the 'Authorization: Bearer <token>' header contains a valid,
+      # non-expired JWT signed by the IAM issuer before forwarding traffic downstream.
       resourceserver:
         jwt:
-          issuer-uri: http://localhost:9090
+          issuer-uri: http://localhost:9090       # IAM server public key / JWKS provider
   # Keep the edge open only for health checks; everything else requires a valid JWT.
   # This makes the gateway actually enforce the security layer instead of bypassing it.
 
@@ -106,15 +136,15 @@ resilience4j:
   circuitbreaker:
     configs:
       default:
-        sliding-window-size: 10 # Number of requests
-        failure-rate-threshold: 50 # Percentage of 50%
+        sliding-window-size: 10 # Number of requests to test with service to make sure it is still available or not
+        failure-rate-threshold: 50 # Percentage of 50% , that it mean if 50% fail what we  change from closed state to open state
         permitted-number-of-calls-in-half-open-state: 2 # Number of requests before change ot half-open
-        wait-duration-in-open-state: 10000
+        wait-duration-in-open-state: 10000 # wait 10000 before change to half-open
 #    instances:
 #      pipelineCircuitBreaker: # Added: matches the name in your gateway route
 #        base-config: default
 
-# Actuator
+# Actuator : is used for expose any information
 management:
   endpoints:
     web:

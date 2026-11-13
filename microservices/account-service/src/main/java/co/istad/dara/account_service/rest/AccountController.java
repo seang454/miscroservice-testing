@@ -10,15 +10,22 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.List;
+import java.util.Map;
 import java.util.UUID;
 
 @RestController
 @RequiredArgsConstructor
-@RequestMapping("/api/accounts")
+@RequestMapping("/api/v1/accounts")
 @Slf4j
 public class AccountController {
     private final AccountService accountService;
 
+    @ResponseStatus(HttpStatus.OK)
+    @GetMapping
+    public Map<String, String> getAllAccounts() {
+        return Map.of("message", "Welcome to Dara Account Service!");
+    }
     @ResponseStatus(HttpStatus.CREATED)
     @PostMapping
     public CreateAccountResponse createAccount (@Valid @RequestBody CreateAccountRequest createAccountRequest){

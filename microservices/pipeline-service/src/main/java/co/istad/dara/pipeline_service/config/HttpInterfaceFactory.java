@@ -12,12 +12,16 @@ import org.springframework.web.service.invoker.HttpServiceProxyFactory;
 @Component
 @RequiredArgsConstructor
 public class HttpInterfaceFactory {
+    // we inject this bean cuz we have already configured this bean in OAuth2AuthorizedClientManagerConfig file
     private final OAuth2AuthorizedClientManager oAuth2AuthorizedClientManager;
+
+    // we inject this created bean from "WebClientBuilderConfig file"
     private final WebClient.Builder loadBalanceWebClientBuilder;
     @Value("${spring.security.oauth2.client.registration.itp-standard.provider}")
-    String clientRegistrationId;
+    String clientRegistrationId; // this id must be the same as we configure in application.yaml "itp-standard"
 
 
+    // do not use loadBalance
     public <T> T createNormalClient(String baseUrl, Class<T> interfaceClass){
                 WebClient webClient = WebClient.builder()
                 .baseUrl(baseUrl)
@@ -34,7 +38,7 @@ public class HttpInterfaceFactory {
         );
         oauth2.setDefaultClientRegistrationId(clientRegistrationId);
 
-        // For client hostname
+        // For client hostname , that we do not using loadBalance like we type this URL "http://localhost:20261/api/"
 //        WebClient webClient = WebClient.builder()
 //                .baseUrl(baseUrl)
 //                .apply(oauth2.oauth2Configuration())

@@ -1,6 +1,8 @@
 axon:
   axonserver:
     enabled: false
+    # false mean it do not let this current service using axon server ,
+    #so it will automatically fall back to JPA that will get axon database in our configured  datasource (postgrest,MongoDB,....)
   serializer:
     general: jackson
     events: jackson
@@ -31,3 +33,29 @@ spring:
           issuer-uri: http://localhost:9090
 server:
   port: 20260
+
+logging:
+  level:
+    # =========================================================================
+    # Axon Framework CommandBus Logging Levels:
+    # -------------------------------------------------------------------------
+    # trace : Insane detail: logs every internal byte & thread hop (floods console).
+    # debug : Troubleshooting: logs command names, payloads, and routing decisions.
+    # info  : Normal operations: logs startup & basic lifecycle events (DEFAULT).
+    # warn  : Potential issues: logs slow commands + retries + errors.
+    # error : Failures: only logs when commands fail (prints stack traces).
+    # fatal : System disaster: only logs if the JVM / engine dies.
+    # off   : Completely Muted: silences terminal stack traces (use if handled by @RestControllerAdvice).
+    # =========================================================================
+
+    # 1. Base level for Spring Boot & third-party libraries:
+    root: info
+    # 2. Your company's code (Logs business info):
+    co.istad.dara: info
+    # 3. Axon CommandBus: MUTE IT!
+    # Because your @RestControllerAdvice handles 404s and 400s cleanly:
+    org.axonframework.commandhandling.SimpleCommandBus: off
+    org.axonframework.modelling.command: off
+    # 4. Axon Event Processors: KEEP WARN/ERROR!
+    # (So you are alerted if an event handler or DeadLetterQueue fails):
+    org.axonframework.eventhandling: warn
